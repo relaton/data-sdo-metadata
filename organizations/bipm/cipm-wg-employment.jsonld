@@ -1,0 +1,55 @@
+{
+  "@context": "https://commonprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/bipm/cipm-wg-employment",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "CIPM ad hoc Working Group on Conditions of Employment",
+        "@language": "en"
+      },
+      "abbrevName": {
+        "@value": "CIPM-WG-EMPLOYMENT",
+        "@language": "en"
+      },
+      "type": "group"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/units/bipm/cipm"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "bipm-abbreviation",
+      "notation": "CIPM-WG-EMPLOYMENT"
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "CIPM ad hoc Working Group",
+    "shared": "working-group",
+    "duration": "time-bound",
+    "scheme": "bipm"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "validity": {
+        "@type": "Validity",
+        "validFrom": "2026-12-06T07:40:07Z"
+      },
+      "certainty": "inferred"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "bipm-cipm",
+      "page": "https://www.bipm.org/en/committees/ci/cipm",
+      "at": "2026-12-06T07:40:07Z",
+      "sha256": "f442c9d9df853eaf6fb9548ad5623570ff3043119b24fb329f9ce1da3376c4bc"
+    }
+  ]
+}

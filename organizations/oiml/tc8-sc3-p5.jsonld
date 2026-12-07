@@ -1,0 +1,76 @@
+{
+  "@context": "https://commonprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/oiml/tc8-sc3-p5",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": "TC8/SC3/p5",
+      "description": {
+        "@value": "Narrow scope revision of R 117:2019",
+        "@language": "en"
+      },
+      "type": "group"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/units/oiml/tc8-sc3"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "oiml-tc-path",
+      "notation": "TC8/SC3/p5",
+      "canonical": true
+    },
+    {
+      "@type": "Identifier",
+      "scheme": "oiml-tc",
+      "notation": "TC8"
+    },
+    {
+      "@type": "Identifier",
+      "scheme": "oiml-sc",
+      "notation": "SC3"
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Project Group",
+    "shared": "project-group",
+    "duration": "time-bound",
+    "scheme": "oiml"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "validity": {
+        "@type": "Validity",
+        "validFrom": "2026-12-06T07:46:58Z"
+      },
+      "certainty": "inferred"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "oiml-tc-sc-register",
+      "page": "https://www.oiml.org/en/tc-sc-pg/tc-sc",
+      "at": "2026-12-06T07:46:58Z",
+      "sha256": "00d404403b1af0c4e0770e21cf4b84a2499edd6e6657904b659114071adf142d"
+    },
+    {
+      "@type": "Source",
+      "feed": "oiml-structure-tc-sc",
+      "page": "https://www.oiml.org/en/structure/tc-sc",
+      "at": "2026-12-06T07:46:55Z",
+      "sha256": "5edae9941c2154bf4292cc60fdb22d7b201455a4803796dcf7eccbc0e644edf7"
+    },
+    {
+      "@type": "Source",
+      "feed": "org-units-research oiml.md",
+      "page": "https://www.oiml.org/en/structure/tc-sc",
+      "at": "2026-12-05"
+    }
+  ]
+}

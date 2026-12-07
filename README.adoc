@@ -1,3 +1,104 @@
-= SDO Register
+= Standards bodies and their organizational units, as Common Profile resources
 
-The data repository for the SDO metadata.
+This repository is a directory of the standards bodies and of the organizational units they constitute — the technical committees, subcommittees, working groups, study groups, advisory groups and boards that develop standards — held as resources of the _Common Profile_ (CalConnect CC/WD 36031), the reference model for directories of persons and organizations that succeeds vCard 4.0. Each resource is one JSON-LD document. A consumer resolves any organization by its identifier, reads what it is called and how it presents itself at a given date, the organizations it is a part of, its status and its history, and the source every fact was read from.
+
+The repository holds no software. The model, the parsers that read what each body publishes, the converters that write the documents here, and the validator are code of the `relaton` gem (https://github.com/relaton/relaton[relaton/relaton]), and this repository is the data that code produces and that people maintain. The sections below state how the whole pipeline works, so that another directory of organizations can be built the same way.
+
+== The model
+
+Every document is a resource of the Common Profile (https://github.com/CalConnect/cc-common-profile[CC/WD 36031]). The classes this directory holds are:
+
+* `Organization` — a standards body or one of its units. It carries its identifier, the information it presents itself with, the organizations it is a part of, the means of contacting it at present, and its memorable dates.
+* `OrganizationalInformation` — one period of the presentation of an organization: its name, legal name, abbreviation, description, type, logos, location, the means of contact of that period, and the `Validity` the information applies for. An organization that changes its name, its logo, its address or its means of contact opens a new entry and keeps the one before; the entry that applies at present is the first.
+* `Contact` — the means of contact: `Email`, `PhoneNumber`, `Website`, `PresenceMessaging` and `LocatingAddress`, each with its `Availability`.
+* `Validity`, `Image`, `GeographicLocation`, `MemorableDate` and the localized text types.
+
+The profile does not model the facts a register of standards bodies keeps, and the documents carry them as members whose names carry the prefix `relaton:`. A consumer of the profile that does not know the extension ignores them:
+
+[cols="28%,72%",options="header"]
+|===
+| Member | What it states
+
+| `relaton:identifiers` | The identifiers the body gives the unit, each with its scheme and the notation kept whole as the body writes it (`ISO/TC 1`, `TC8/SC1/p12`, `quic`), and whether the body names it the primary one.
+| `relaton:kind` | What the unit is: the body's own term for it, the shared concept of the relaton kinds scheme that term maps to (`technical-committee`, `working-group`, `study-group`…), and how long a unit of that kind stands.
+| `relaton:status` | The status of the unit over time, each assignment with its `Validity` and its certainty: `stated` by the body, or `inferred` by the register from a snapshot that no longer states the unit.
+| `relaton:successor`, `relaton:predecessor` | The units a merger, a split or a renaming joined, formed or replaced, by identifier.
+| `relaton:dissolvedOn`, `relaton:renamedTo` | The date a unit concluded, and the unit a renaming renamed it to.
+| `relaton:sources` | The provenance of the facts: for each, the feed or the page it was read from, the time of the fetch and the SHA-256 digest of what was read.
+|===
+
+== Identity
+
+The `@id` of a document is the `uid` of the resource, an absolute URI that the directory mints once, never changes and never reuses:
+
+* a standards body is `https://relaton.org/orgs/<body>` — `https://relaton.org/orgs/iso`, `https://relaton.org/orgs/itu-t`;
+* a unit of a body is `https://relaton.org/units/<body>/<key>`, where the key is the body's own number or acronym — `https://relaton.org/units/iso/45432`, `https://relaton.org/units/ietf/quic`, `https://relaton.org/units/itu-t/sg15`.
+
+A document refers to another by writing its identifier: `parentOrganization` holds the identifiers of the organizations a unit is a part of, and an organization that several bodies establish jointly, as ISO/IEC JTC 1, states each of them. Nothing else in a document is an identity: a name, a notation and a file path all may change.
+
+== Layout
+
+The path of a file is for people; the identifier inside it is for machines. Directories group the organizations of one body for convenience, and the name of a directory or of a file carries no meaning a consumer may rely on.
+
+```
+├── README.adoc                   This document
+├── organizations/
+│   ├── MANIFEST.jsonld           The snapshot: per directory, the document count, the organizations among them, the feeds, the latest fetch time, the generator
+│   ├── iso/
+│   │   ├── main.jsonld           ISO itself: the standards body, its logos, address and contacts, one information entry per era
+│   │   ├── 45432.jsonld          ISO/TC 1
+│   │   └── …                     one file per unit
+│   ├── ietf/
+│   │   ├── main.jsonld
+│   │   └── quic.jsonld
+│   ├── ogc/tc/main.jsonld        an organization a unit names as a parent, at the path its identifier states
+│   └── …                         one directory per body
+└── evidence/                     The retained copies of the sources a fact cites that are expected to disappear, keyed by host and digest
+```
+
+The directory holds 4,515 documents at this snapshot: 27 organizations that are bodies or organs of bodies, and the units of twenty bodies. The members, posts, liaisons, charters and secretariats the unit records hold are not carried yet; the persons wave carries them.
+
+`main.jsonld` is the one convention: inside the directory of a body, it is the body itself. Every other file is one unit, named by the body's own key. A file is moved or renamed whenever that reads better; a unit is reparented by editing its document, and no file moves.
+
+The previous form of this data — the vCard 4.0 records in `input.vcf` and the Paneron dataset under `sdo-metadata/` — stays in the repository until the site that serves it is retired; the documents under `organizations/` are the data.
+
+== How the data is produced
+
+The pipeline has five stages, each a task of the `relaton` gem run against this repository's checkout. A directory of any other organizations is built by the same five stages.
+
+=== Read what the body publishes
+
+A body is read from what it publishes: the register it serves as a feed (ISO Open Data, the IETF datatracker), the pages that state its structure (ITU, 3GPP, OGC), or its documents. The reading records, for every fact, the feed or the page it was read from, the time of the fetch and the digest of what was read. Where a page is expected to disappear, the reading is retained under `evidence/`.
+
+=== Parse the reading into unit records
+
+The parsers of the gem, one per body, read the published feed and write a unit record per unit: `rake "org:parse:iso[,,iso]"`, `rake "org:parse:ietf[,,ietf]"`, `rake "org:parse:itu[,,itu-t]"`. A record states the unit's identifiers, its names, its kind, its status assignments with their certainty, its parents, its posts and members where the body states them, its events, and the source of every fact. A run that no longer states a unit keeps its record with a `conclusion` event and a `concluded` status, both with the certainty `inferred` and dated by the snapshot that first missed it; nothing a body states is ever rewritten by an inference.
+
+=== Convert the records into Common Profile documents
+
+Two converters write the documents held here:
+
+* `rake "cp:from-vcf[input.vcf,organizations]"` reads the vCard 4.0 records of the bodies and writes each body's `main.jsonld`: the names in every language the card states, the logo, the address and the means of contact, and the validity of the card's period as the `Validity` of its information entry. The identifier it mints is `https://relaton.org/orgs/<body>`, which is the identifier the unit records already state for their parent.
+* `rake "cp:from-register[<register>,organizations]"` reads a directory of unit records and writes one document per unit: the names and the abbreviations as the information of the first entry, the scope as the description, the type by the kind of the unit, the parents, and the extension members — the identifiers, the kind, the status, the successors and predecessors the events state, and the sources.
+
+=== State the snapshot
+
+`rake "cp:manifest[organizations]"` writes `organizations/MANIFEST.jsonld`: the documents each directory holds, the organizations among them, the feeds the documents cite and the latest time any of them was read, and the version of the gem that wrote the documents. A consumer pins a snapshot by it.
+
+=== Validate
+
+Every document is validated against the model on every change: the cardinalities and the enumerations of the Common Profile, the identifiers unique across the directory, the `parent` graph free of cycles, and every reference resolving to a document the directory holds. A change that fails a check is not merged.
+
+== How to change the data
+
+* *A body's presentation* — a new logo, a new address, a renamed body — is an edit of its `main.jsonld`: a new `information` entry whose `Validity` starts at the change, and a `validTo` on the entry it replaces. These documents are maintained by hand.
+* *A unit's facts* — a new committee, a changed parent, a merger — are made by re-running the body's parser and the converter, never by editing a generated document; the pull request that carries the run states what the new snapshot changed.
+* *A body not held yet* — a parser in the `relaton` gem for a body that publishes a register, or the readings of its pages for a body that publishes none, then the two converters. The body's directory is created by the run.
+
+== How it is served
+
+The repository is served as it is: every document at its path with the content type `application/ld+json`, and the identifiers under `https://relaton.org/` resolving to the documents they name. The JSON-LD contexts the documents name are served by the programme that publishes the Common Profile, at `https://commonprofile.org/jsonld/profile/<class>` (https://github.com/CalConnect/cc-common-profile[CalConnect/cc-common-profile], under `jsonld/profile/`).
+
+== Provenance
+
+Every fact names where it was read. The logos are the organizations' own artwork, referenced by the address at which the organization publishes them; the documents hold the reference and not the artwork.

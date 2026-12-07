@@ -1,0 +1,55 @@
+{
+  "@context": "https://commonprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/iho/hdcg",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": "HDCG",
+      "description": {
+        "@value": "The HDCG is tasked with reviewing and updating the content of the reference version of the IHO Hydrographic Dictionary, currently available in Chinese, English, French, Indonesian, and Spanish, whilst maintaining close liaison with the IHO GI Registry and nationally developed language versions of the Hydrographic Dictionary maintained by individual or groups of Member States.",
+        "@language": "en"
+      },
+      "type": "group"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/units/iho/hssc"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "iho-abbreviation",
+      "notation": "HDCG"
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Working Group",
+    "shared": "working-group",
+    "duration": "standing",
+    "scheme": "iho"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "certainty": "inferred"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "iho-web",
+      "page": "https://iho.int/en/hdcg",
+      "at": "2026-12-06T07:40:29Z",
+      "sha256": "3c9a840d54139753304ff9dea22902d610f1fbdf993cfe4fd63c6e118ba0c524"
+    },
+    {
+      "@type": "Source",
+      "feed": "iho-web",
+      "page": "https://iho.int/en/hssc",
+      "at": "2026-12-06T07:32:38Z",
+      "sha256": "ecd1a7f344e1bb413194e6133d416fd006c263bc70695eabd4c0871c82d57042"
+    }
+  ]
+}

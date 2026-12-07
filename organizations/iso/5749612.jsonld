@@ -1,0 +1,58 @@
+{
+  "@context": "https://commonprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/iso/5749612",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": [
+        {
+          "@value": "Production, transport and storage facilities for cryogenic liquefied gases",
+          "@language": "en"
+        },
+        {
+          "@value": "Installations de production, de transport et de stockage de gaz liquéfiés cryogéniques",
+          "@language": "fr"
+        }
+      ],
+      "type": "group"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/units/iso/49506"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "iso-reference",
+      "notation": "ISO/TC 67/SC 9",
+      "canonical": true
+    },
+    {
+      "@type": "Identifier",
+      "scheme": "iso-id",
+      "notation": "5749612"
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Subcommittee",
+    "shared": "subcommittee",
+    "duration": "standing",
+    "scheme": "iso"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "certainty": "stated"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "iso-open-data",
+      "at": "2026-12-06T04:38:51Z",
+      "sha256": "07707787ba0426efcdb5f193a727361f154ca395b1b63c474ec41c925d099348"
+    }
+  ]
+}

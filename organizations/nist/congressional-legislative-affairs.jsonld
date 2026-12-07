@@ -1,0 +1,56 @@
+{
+  "@context": "https://commonprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/nist/congressional-legislative-affairs",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "Congressional & Legislative Affairs",
+        "@language": "en"
+      },
+      "type": "group"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/units/nist/office-of-the-director"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "nist-path",
+      "notation": "director/congressional-and-legislative-affairs"
+    },
+    {
+      "@type": "Identifier",
+      "scheme": "nist-unit-name",
+      "notation": "Congressional & Legislative Affairs"
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Office",
+    "shared": "office",
+    "duration": "standing",
+    "scheme": "nist"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "validity": {
+        "@type": "Validity",
+        "validFrom": "2026-12-06T07:38:37Z"
+      },
+      "certainty": "inferred"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "nist-organization-structure",
+      "page": "https://www.nist.gov/director/nist-organization-structure",
+      "at": "2026-12-06T07:38:37Z",
+      "sha256": "27596d206cd54ce095dcd2d2f18010798838b76b75abf3572cc06c7ad0e3cb63"
+    }
+  ]
+}

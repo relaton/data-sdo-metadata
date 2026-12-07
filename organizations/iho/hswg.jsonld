@@ -1,0 +1,58 @@
+{
+  "@context": "https://commonprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/iho/hswg",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "Hydrographic Surveys Working Group",
+        "@language": "en"
+      },
+      "abbrevName": {
+        "@value": "HSWG",
+        "@language": "en"
+      },
+      "type": "group"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/units/iho/hssc"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "iho-abbreviation",
+      "notation": "HSWG"
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Working Group",
+    "shared": "working-group",
+    "duration": "standing",
+    "scheme": "iho"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "certainty": "inferred"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "iho-web",
+      "page": "https://iho.int/en/hswg",
+      "at": "2026-12-06T07:40:32Z",
+      "sha256": "5f91d3db269005a8f75a8f23982e8794c2b4493ff592533a9484774e45acae1c"
+    },
+    {
+      "@type": "Source",
+      "feed": "iho-web",
+      "page": "https://iho.int/en/hssc",
+      "at": "2026-12-06T07:32:38Z",
+      "sha256": "ecd1a7f344e1bb413194e6133d416fd006c263bc70695eabd4c0871c82d57042"
+    }
+  ]
+}

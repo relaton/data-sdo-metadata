@@ -1,0 +1,56 @@
+{
+  "@context": "https://commonprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/iala/arm",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "Aids to Navigation Requirements and Management",
+        "@language": "en"
+      },
+      "abbrevName": {
+        "@value": "ARM",
+        "@language": "en"
+      },
+      "description": {
+        "@value": "The AtoN Requirements and Management Committee (ARM) is structured into three Working Groups to deliver the 2023 – 2027 work plan. The Committee works to a Work Programme agreed by the Policy Advisory Panel (PAP) and reports its progress to PAP and Council at regular intervals.",
+        "@language": "en"
+      },
+      "type": "group"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/units/iala/council"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "iala-committee",
+      "notation": "ARM",
+      "canonical": true
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Technical committee",
+    "shared": "technical-committee",
+    "duration": "standing",
+    "scheme": "iala"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "certainty": "inferred"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "iala-web",
+      "page": "https://www.iala.int/about-iala/committees/arm",
+      "at": "2026-12-06T07:43:37Z",
+      "sha256": "ff2a261cf399f5daca0607c8144db408c34b118030bbc0d9296f71dd8b1f35d0"
+    }
+  ]
+}

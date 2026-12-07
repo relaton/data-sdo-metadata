@@ -1,0 +1,59 @@
+{
+  "@context": "https://commonprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/iho/swphc",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "South West Pacific Hydrographic Commission",
+        "@language": "en"
+      },
+      "abbrevName": {
+        "@value": "SWPHC",
+        "@language": "en"
+      },
+      "type": "group"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/units/iho/ircc"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "iho-abbreviation",
+      "notation": "SWPHC",
+      "canonical": true
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Regional Hydrographic Commission",
+    "shared": "regional-commission",
+    "duration": "standing",
+    "scheme": "iho"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "certainty": "inferred"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "iho-web",
+      "page": "https://iho.int/en/swphc",
+      "at": "2026-12-06T07:37:34Z",
+      "sha256": "d7b55fa9c296cf11bcae7a951d66d69f930462562156513025968138ca31c88b"
+    },
+    {
+      "@type": "Source",
+      "feed": "iho-web",
+      "page": "https://iho.int/en/rhcs",
+      "at": "2026-12-06T07:32:39Z",
+      "sha256": "62cebbcff6ab5d106e15d6e9e654b4fbb90f52e69046f0188b4358c4ce5058d1"
+    }
+  ]
+}

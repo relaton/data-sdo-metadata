@@ -1,0 +1,65 @@
+{
+  "@context": "https://commonprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/oiml/tc10",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "Instruments for measuring pressure, force and associated quantities",
+        "@language": "en"
+      },
+      "type": "group"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/units/oiml/ciml"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "oiml-tc-path",
+      "notation": "TC10",
+      "canonical": true
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Technical Committee",
+    "shared": "technical-committee",
+    "duration": "standing",
+    "scheme": "oiml"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "validity": {
+        "@type": "Validity",
+        "validFrom": "2026-12-06T07:46:58Z"
+      },
+      "certainty": "inferred"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "oiml-tc-sc-register",
+      "page": "https://www.oiml.org/en/tc-sc-pg/tc-sc",
+      "at": "2026-12-06T07:46:58Z",
+      "sha256": "00d404403b1af0c4e0770e21cf4b84a2499edd6e6657904b659114071adf142d"
+    },
+    {
+      "@type": "Source",
+      "feed": "oiml-structure-tc-sc",
+      "page": "https://www.oiml.org/en/structure/tc-sc",
+      "at": "2026-12-06T07:46:55Z",
+      "sha256": "5edae9941c2154bf4292cc60fdb22d7b201455a4803796dcf7eccbc0e644edf7"
+    },
+    {
+      "@type": "Source",
+      "feed": "org-units-research oiml.md",
+      "page": "https://www.oiml.org/en/structure/tc-sc",
+      "at": "2026-12-05"
+    }
+  ]
+}

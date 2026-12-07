@@ -1,0 +1,17 @@
+{
+  "@context": "https://commonprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/orgs/oiml",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": "OIML",
+      "type": "standards-body",
+      "contacts": [
+        {
+          "@type": "Website",
+          "uri": "https://www.oiml.org"
+        }
+      ]
+    }
+  ]
+}

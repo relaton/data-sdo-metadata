@@ -1,0 +1,36 @@
+{
+  "@context": "https://commonprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/calconnect/pc-qr",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": "PC-QR",
+      "type": "group"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/orgs/calconnect"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "calconnect",
+      "notation": "PC-QR",
+      "canonical": true
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Provisional Committee",
+    "shared": "ad-hoc-group",
+    "duration": "time-bound",
+    "scheme": "calconnect"
+  },
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "org-units-research calconnect.md",
+      "at": "2026-12-05"
+    }
+  ]
+}

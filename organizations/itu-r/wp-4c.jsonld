@@ -1,0 +1,61 @@
+{
+  "@context": "https://commonprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/itu-r/wp-4c",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "Efficient orbit/spectrum utilization for MSS and RDSS *",
+        "@language": "en"
+      },
+      "abbrevName": {
+        "@value": "WP 4C",
+        "@language": "en"
+      },
+      "type": "group",
+      "validity": {
+        "@type": "Validity",
+        "validFrom": "2023",
+        "validTo": "2027"
+      }
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/units/itu-r/sg4"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "itu-r-wp",
+      "notation": "WP 4C"
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Working Party",
+    "shared": "working-party",
+    "duration": "period-bound",
+    "scheme": "itu"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "validity": {
+        "@type": "Validity",
+        "validFrom": "2023",
+        "validTo": "2027"
+      },
+      "certainty": "stated"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "itu-r-studygroups",
+      "page": "https://www.itu.int/en/ITU-R/study-groups/rsg4",
+      "at": "2026-12-07T15:28:22Z",
+      "sha256": "c7cf814d5c6842c1431b8d9c20989aa6a804854c184e98e6451168faa8ebfdb9"
+    }
+  ]
+}

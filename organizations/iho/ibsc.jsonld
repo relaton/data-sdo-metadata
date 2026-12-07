@@ -1,0 +1,58 @@
+{
+  "@context": "https://commonprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/iho/ibsc",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "FIG/IHO/ICA International Board on Standards of Competence for Hydrographic Surveyors and Nautical Cartographers",
+        "@language": "en"
+      },
+      "abbrevName": {
+        "@value": "IBSC",
+        "@language": "en"
+      },
+      "type": "division"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/units/iho/ircc"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "iho-abbreviation",
+      "notation": "IBSC"
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Board / Guiding Committee",
+    "shared": "board",
+    "duration": "standing",
+    "scheme": "iho"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "certainty": "inferred"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "iho-web",
+      "page": "https://iho.int/en/ibsc",
+      "at": "2026-12-06T07:40:14Z",
+      "sha256": "ed881c086c7d457e881cafc6dde65f499665eb7a05100214482295767e9eefa6"
+    },
+    {
+      "@type": "Source",
+      "feed": "iho-web",
+      "page": "https://iho.int/en/ircc",
+      "at": "2026-12-06T07:32:36Z",
+      "sha256": "af8d1f96c101cc7e9894d898ac30aee23355314cfbb905f784e8cd89c345a22c"
+    }
+  ]
+}

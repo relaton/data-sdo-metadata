@@ -1,0 +1,63 @@
+{
+  "@context": "https://commonprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/3gpp/T3",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "Universal Subscriber Identity Module (USIM)",
+        "@language": "en"
+      },
+      "abbrevName": {
+        "@value": "T3",
+        "@language": "en"
+      },
+      "type": "group"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/units/3gpp/T"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "3gpp-wg-code",
+      "notation": "T3"
+    },
+    {
+      "@type": "Identifier",
+      "scheme": "3gpp-url-code",
+      "notation": "TSG-WG--T3"
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Working Group",
+    "shared": "working-group",
+    "duration": "standing",
+    "scheme": "3gpp"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "concluded",
+      "certainty": "stated"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "3gpp-groups-page",
+      "page": "https://www.3gpp.org/3gpp-groups/closed-groups",
+      "at": "2026-12-06T06:17:19Z",
+      "sha256": "14d915f7318064091d03ca1e4b00335aa924dd2da041e38691c75fc67e5fd0ab"
+    },
+    {
+      "@type": "Source",
+      "feed": "3gpp-officials-history",
+      "page": "https://www.3gpp.org/dynareport?code=TSG-WG--T3--officialsHistory.htm",
+      "at": "2026-12-06T06:17:19Z",
+      "sha256": "90f8a305f29a54f337c73ff56cd91a83fbe0c4b6cb87db9be9d7024d228ac9c7"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "@context": "https://commonprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/calconnect/board-of-directors",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "Board of Directors",
+        "@language": "en"
+      },
+      "description": {
+        "@value": "The affairs of the Corporation are managed by a Board of Directors. The primary purpose of the Board of Directors is to manage the affairs of the Corporation as a corporate entity. The Board of Directors is currently a maximum of seven members elected members.",
+        "@language": "en"
+      },
+      "type": "division"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/orgs/calconnect"
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Board of Directors",
+    "shared": "board",
+    "duration": "standing",
+    "scheme": "calconnect"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "validity": {
+        "@type": "Validity",
+        "validFrom": "2026-12-06T07:53:51Z"
+      },
+      "certainty": "inferred"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "calconnect-structure-page",
+      "page": "https://www.calconnect.org/about/structure/",
+      "at": "2026-12-06T07:53:51Z",
+      "sha256": "194909a3f062406042c99a38801bc60a1df04dde8fc102861ef5be3e97ef418b"
+    },
+    {
+      "@type": "Source",
+      "feed": "org-units-research calconnect.md",
+      "at": "2026-12-05"
+    }
+  ]
+}

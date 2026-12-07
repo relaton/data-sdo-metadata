@@ -1,0 +1,51 @@
+{
+  "@context": "https://commonprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/wmo/ra-v",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "Region V (South-West Pacific)",
+        "@language": "en"
+      },
+      "abbrevName": {
+        "@value": "RA V",
+        "@language": "en"
+      },
+      "type": "group"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/units/wmo/congress"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "wmo-abbreviation",
+      "notation": "RA V"
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Regional Association",
+    "shared": "regional-association",
+    "duration": "standing",
+    "scheme": "wmo"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "certainty": "inferred"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "wmo-web",
+      "page": "https://wmo.int/about-us/governance",
+      "at": "2026-12-06T07:43:59Z",
+      "sha256": "0fb97af305ccfc6dfa6ae55deb2d87376f3e539c5a5376dfdc32e76623d848e5"
+    }
+  ]
+}

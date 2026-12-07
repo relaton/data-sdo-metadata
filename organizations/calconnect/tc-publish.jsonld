@@ -1,0 +1,65 @@
+{
+  "@context": "https://commonprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/calconnect/tc-publish",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "Document publication",
+        "@language": "en"
+      },
+      "abbrevName": {
+        "@value": "TC-PUBLISH",
+        "@language": "en"
+      },
+      "description": {
+        "@value": "Develop and maintain CalConnect document requirements and publication processes for CalConnect Standards and other public documents.",
+        "@language": "en"
+      },
+      "type": "group"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/units/calconnect/tcc"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "calconnect",
+      "notation": "TC-PUBLISH",
+      "canonical": true
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Technical Committee",
+    "shared": "technical-committee",
+    "duration": "time-bound",
+    "scheme": "calconnect"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "validity": {
+        "@type": "Validity",
+        "validFrom": "2026-12-06T07:53:51Z"
+      },
+      "certainty": "inferred"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "calconnect-technical-committees-page",
+      "page": "https://www.calconnect.org/about/technical-committees/",
+      "at": "2026-12-06T07:53:51Z",
+      "sha256": "436fef847e299250b3b7f1919a22a8a265bf6688bcf11f5555ee947325cb1fed"
+    },
+    {
+      "@type": "Source",
+      "feed": "org-units-research calconnect.md",
+      "at": "2026-12-05"
+    }
+  ]
+}

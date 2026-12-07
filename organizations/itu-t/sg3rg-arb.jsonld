@@ -1,0 +1,94 @@
+{
+  "@context": "https://commonprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/itu-t/sg3rg-arb",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "ITU-T SG3 Regional Group for the Arab Region",
+        "@language": "en"
+      },
+      "abbrevName": {
+        "@value": "SG3RG-ARB",
+        "@language": "en"
+      },
+      "type": "group",
+      "validity": {
+        "@type": "Validity",
+        "validFrom": "2025",
+        "validTo": "2028"
+      }
+    },
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "SG3 Regional Group for the Arab Region",
+        "@language": "en"
+      },
+      "abbrevName": {
+        "@value": "SG3RG-ARB",
+        "@language": "en"
+      },
+      "type": "group",
+      "validity": {
+        "@type": "Validity",
+        "validFrom": "2022",
+        "validTo": "2024"
+      }
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/units/itu-t/sg3"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "notation": "SG3RG-ARB"
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "RG",
+    "shared": "regional-group",
+    "duration": "standing",
+    "scheme": "itu"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "validity": {
+        "@type": "Validity",
+        "validFrom": "2022",
+        "validTo": "2024"
+      },
+      "certainty": "stated"
+    },
+    {
+      "@type": "Status",
+      "value": "active",
+      "validity": {
+        "@type": "Validity",
+        "validFrom": "2025",
+        "validTo": "2028"
+      },
+      "certainty": "stated"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "itu-list-sgstructure",
+      "page": "https://www.itu.int/net4/ITU-T/lists/sgstructure.aspx?Group=03&Period=18",
+      "at": "2026-12-07T03:02:34Z",
+      "sha256": "6e3488a8750f0718d2e860d2ca8b4fda795aaf3e108eb3403c1651c62a6f66d7"
+    },
+    {
+      "@type": "Source",
+      "feed": "itu-list-sgstructure",
+      "page": "https://www.itu.int/net4/ITU-T/lists/sgstructure.aspx?Group=03&Period=17",
+      "at": "2026-12-07T03:02:34Z",
+      "sha256": "2aaae49cb87e10bd059213595fa336703188038819e185313ffa62b71b8b8c73"
+    }
+  ]
+}

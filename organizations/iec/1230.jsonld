@@ -1,0 +1,53 @@
+{
+  "@context": "https://commonprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/iec/1230",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "Overhead electrical conductors",
+        "@language": "en"
+      },
+      "type": "group"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/orgs/iec"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "iec-reference",
+      "notation": "TC 7",
+      "canonical": true
+    },
+    {
+      "@type": "Identifier",
+      "scheme": "iec-org-id",
+      "notation": "1230"
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Technical committee",
+    "shared": "technical-committee",
+    "duration": "standing",
+    "scheme": "iec"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "certainty": "stated"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "iec-committee-list",
+      "page": "https://www.iec.ch/technical-committees-and-subcommittees",
+      "at": "2026-12-06T06:33:34Z",
+      "sha256": "2a138241657bf89733eb3bd42723a8fb792ef02d26a3acecf185010ade53c777"
+    }
+  ]
+}

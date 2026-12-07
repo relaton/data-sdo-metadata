@@ -1,0 +1,51 @@
+{
+  "@context": "https://commonprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/orgs/calconnect",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "The Calendaring and Scheduling Consortium",
+        "@language": "en"
+      },
+      "abbrevName": "CalConnect",
+      "type": "standards-body",
+      "logo": [
+        {
+          "@type": "Image",
+          "uri": "https://www.calconnect.org/images/CalCo_horz_logo_500px.png"
+        }
+      ],
+      "contacts": [
+        {
+          "@type": "LocatingAddress",
+          "profileId": "https://www.rfc-editor.org/rfc/rfc6350#ADR",
+          "address": "P.O. Box 23572, Anchorage, AK, 99523, USA"
+        },
+        {
+          "@type": "PhoneNumber",
+          "number": "tel:+1-202-870-5939"
+        },
+        {
+          "@type": "Email",
+          "email": "mailto:manager@calconnect.org"
+        },
+        {
+          "@type": "Website",
+          "uri": "https://www.calconnect.org/"
+        }
+      ],
+      "validity": {
+        "@type": "Validity",
+        "validFrom": "2004-01-01"
+      }
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "CalConnect Website",
+      "page": "https://www.calconnect.org/"
+    }
+  ]
+}

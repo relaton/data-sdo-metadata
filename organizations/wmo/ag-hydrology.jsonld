@@ -1,0 +1,40 @@
+{
+  "@context": "https://commonprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/wmo/ag-hydrology",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "Advisory Group on the Hydrology",
+        "@language": "en"
+      },
+      "type": "group"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/units/wmo/infcom"
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Advisory Group",
+    "shared": "advisory-group",
+    "duration": "standing",
+    "scheme": "wmo"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "certainty": "inferred"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "wmo-web",
+      "page": "https://community.wmo.int/site/knowledge-hub/governance/infcom",
+      "at": "2026-12-06T07:44:08Z",
+      "sha256": "c2e891f48225658fd8d6ef3ab713a11104b797cdba481e133e8ba5513c1c435a"
+    }
+  ]
+}

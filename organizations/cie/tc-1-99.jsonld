@@ -1,0 +1,48 @@
+{
+  "@context": "https://commonprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/cie/tc-1-99",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "Modelling Two-Dimensional Colour Appearance Scales",
+        "@language": "en"
+      },
+      "type": "group"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/units/cie/div-1"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "cie-tc",
+      "notation": "1-99",
+      "canonical": true
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Technical Committee",
+    "shared": "technical-committee",
+    "duration": "time-bound",
+    "scheme": "cie"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "certainty": "inferred"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "cie-web",
+      "page": "https://www.cie.co.at/technical-work/division/div1/technical-committees",
+      "at": "2026-12-06T07:44:51Z",
+      "sha256": "e31b8436389c990b1913c4e1d3e0f1a9c4418876650d66729578dd755d25266a"
+    }
+  ]
+}

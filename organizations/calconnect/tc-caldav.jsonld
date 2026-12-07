@@ -1,0 +1,58 @@
+{
+  "@context": "https://commonprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/calconnect/tc-caldav",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": "TC-CALDAV",
+      "description": {
+        "@value": "TC-CALDAV was chartered to develop CalDAV and related specifications including but not limited to submitting specifications to the IETF to become internet standards. It was also responsible for producing test cases for CalDAV testing at the Interoperability Test Events. TC-CALDAV was closed in 2017 and its remaining work program and responsibility for its outstanding specifications transferred to TC-CALENDAR.",
+        "@language": "en"
+      },
+      "type": "group"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/units/calconnect/tcc"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "calconnect",
+      "notation": "TC-CALDAV",
+      "canonical": true
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Technical Committee",
+    "shared": "technical-committee",
+    "duration": "time-bound",
+    "scheme": "calconnect"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "concluded",
+      "validity": {
+        "@type": "Validity",
+        "validFrom": "2017"
+      },
+      "certainty": "stated"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "calconnect-closed-tcs-page",
+      "page": "https://www.calconnect.org/about/technical-committees/closed-tcs/",
+      "at": "2026-12-06T07:53:52Z",
+      "sha256": "2c901cab12afc5c59732970148e5b3f0a8748e0cfaf30f483af9795898b86bff"
+    },
+    {
+      "@type": "Source",
+      "feed": "org-units-research calconnect.md",
+      "at": "2026-12-05"
+    }
+  ]
+}

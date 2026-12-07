@@ -1,0 +1,63 @@
+{
+  "@context": "https://commonprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/3gpp/CT3",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "Network Capability Exposure, Policy and Charging Control, Artificial Intelligence, Interworking with External Networks",
+        "@language": "en"
+      },
+      "abbrevName": {
+        "@value": "CT3",
+        "@language": "en"
+      },
+      "type": "group"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/units/3gpp/CT"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "3gpp-wg-code",
+      "notation": "C3"
+    },
+    {
+      "@type": "Identifier",
+      "scheme": "3gpp-url-code",
+      "notation": "TSG-WG--C3"
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Working Group",
+    "shared": "working-group",
+    "duration": "standing",
+    "scheme": "3gpp"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "certainty": "stated"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "3gpp-groups-page",
+      "page": "https://www.3gpp.org/3gpp-groups/core-network-terminals-ct",
+      "at": "2026-12-06T06:17:19Z",
+      "sha256": "7921fac4ee69e96aeb09aac9b62977279401f192fd89a69f807943bc82a679f2"
+    },
+    {
+      "@type": "Source",
+      "feed": "3gpp-officials-history",
+      "page": "https://www.3gpp.org/dynareport?code=TSG-WG--C3--officialsHistory.htm",
+      "at": "2026-12-06T06:17:19Z",
+      "sha256": "5c4a68211af8ebfe15d6a7911515083ed5d01c09040a8045f789c375f10e9ea1"
+    }
+  ]
+}

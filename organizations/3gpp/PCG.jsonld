@@ -1,0 +1,63 @@
+{
+  "@context": "https://commonprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/3gpp/PCG",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "Project Coordination Group",
+        "@language": "en"
+      },
+      "abbrevName": {
+        "@value": "PCG",
+        "@language": "en"
+      },
+      "type": "division"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/orgs/3gpp"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "3gpp-wg-code",
+      "notation": "PCG"
+    },
+    {
+      "@type": "Identifier",
+      "scheme": "3gpp-url-code",
+      "notation": "TSG-WG--PCG"
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Project Coordination Group",
+    "shared": "board",
+    "duration": "standing",
+    "scheme": "3gpp"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "certainty": "stated"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "3gpp-groups-page",
+      "page": "https://www.3gpp.org/about-us/project-coordination-group",
+      "at": "2026-12-06T06:17:19Z",
+      "sha256": "d1940b38f973ebd8c247773de1d8b1608c4c2d755f7c95bb22ed86f7f000a327"
+    },
+    {
+      "@type": "Source",
+      "feed": "3gpp-officials-history",
+      "page": "https://www.3gpp.org/dynareport?code=TSG-WG--PCG--officialsHistory.htm",
+      "at": "2026-12-06T06:17:19Z",
+      "sha256": "d0256bbca7b7a7a3277b80a0ce17a55220b64cfc0f4f15e2bcc864e1c4286ad2"
+    }
+  ]
+}

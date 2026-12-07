@@ -1,0 +1,58 @@
+{
+  "@context": "https://commonprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/iso/48474",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": [
+        {
+          "@value": "Noise",
+          "@language": "en"
+        },
+        {
+          "@value": "Bruit",
+          "@language": "fr"
+        }
+      ],
+      "type": "group"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/units/iso/48458"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "iso-reference",
+      "notation": "ISO/TC 43/SC 1",
+      "canonical": true
+    },
+    {
+      "@type": "Identifier",
+      "scheme": "iso-id",
+      "notation": "48474"
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Subcommittee",
+    "shared": "subcommittee",
+    "duration": "standing",
+    "scheme": "iso"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "certainty": "stated"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "iso-open-data",
+      "at": "2026-12-06T04:38:51Z",
+      "sha256": "07707787ba0426efcdb5f193a727361f154ca395b1b63c474ec41c925d099348"
+    }
+  ]
+}

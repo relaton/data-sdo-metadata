@@ -1,0 +1,43 @@
+{
+  "@context": "https://commonprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/itu-r/sc",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": "SC",
+      "type": "division"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/orgs/itu-r"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "notation": "SC"
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Special Committee",
+    "shared": "committee",
+    "duration": "standing",
+    "scheme": "itu"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "concluded",
+      "certainty": "stated"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "itu-r-disbanded-groups",
+      "page": "https://www.itu.int/en/ITU-R/study-groups/Pages/Disbanded-Groups.aspx",
+      "at": "2026-12-07T15:28:22Z",
+      "sha256": "81c4b4154e3c9a63a2ed9484c1a553654982d7ab6201cf0b9acd38116d416a78"
+    }
+  ]
+}

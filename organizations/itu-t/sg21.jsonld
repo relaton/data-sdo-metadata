@@ -1,0 +1,72 @@
+{
+  "@context": "https://commonprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/itu-t/sg21",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "Multimedia, content delivery & cable TV",
+        "@language": "en"
+      },
+      "abbrevName": {
+        "@value": "SG21",
+        "@language": "en"
+      },
+      "type": "group",
+      "validity": {
+        "@type": "Validity",
+        "validFrom": "2025",
+        "validTo": "2028"
+      }
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/orgs/itu-t"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "itu-t-sg",
+      "notation": "SG21"
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Study Group",
+    "shared": "study-group",
+    "duration": "period-bound",
+    "scheme": "itu"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "validity": {
+        "@type": "Validity",
+        "validFrom": "2025",
+        "validTo": "2028"
+      },
+      "certainty": "stated"
+    }
+  ],
+  "relaton:predecessor": [
+    "https://relaton.org/units/itu-t/sg16",
+    "https://relaton.org/units/itu-t/sg9"
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "itu-t-studygroups",
+      "page": "https://www.itu.int/en/ITU-T/studygroups/Pages/default.aspx",
+      "at": "2026-12-07T03:02:34Z",
+      "sha256": "421b86bf05766f5cdede1eb0246bbd02ecf8c22b001700266ddf7e240ec64318"
+    },
+    {
+      "@type": "Source",
+      "feed": "itu-list-mgmt",
+      "page": "https://www.itu.int/net4/ITU-T/lists/mgmt.aspx?Group=21&Period=18",
+      "at": "2026-12-07T03:02:34Z",
+      "sha256": "d3226b9e51b19990aa46c2876b9ad5523a866ece7cf76e2ce38882207cb827b2"
+    }
+  ]
+}

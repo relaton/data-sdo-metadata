@@ -1,0 +1,56 @@
+{
+  "@context": "https://commonprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/bipm/cctf-wgtwstft",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "CCTF Working Group on Two-Way Satellite Time and Frequency Transfer",
+        "@language": "en"
+      },
+      "abbrevName": {
+        "@value": "CCTF-WGTWSTFT",
+        "@language": "en"
+      },
+      "type": "group"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/units/bipm/cctf"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "bipm-abbreviation",
+      "notation": "CCTF-WGTWSTFT",
+      "canonical": true
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "CC Working Group / Task Group",
+    "shared": "working-group",
+    "duration": "time-bound",
+    "scheme": "bipm"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "validity": {
+        "@type": "Validity",
+        "validFrom": "2026-12-06T07:40:03Z"
+      },
+      "certainty": "inferred"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "bipm-cctf",
+      "page": "https://www.bipm.org/en/committees/cc/cctf",
+      "at": "2026-12-06T07:40:03Z",
+      "sha256": "0d3c453fe61c39c1fa16ed042b238361042b7f23471806a23335628a53569e21"
+    }
+  ]
+}

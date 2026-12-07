@@ -1,0 +1,51 @@
+{
+  "@context": "https://commonprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/wmo/sc-mmo",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "Standing Committee on Marine Meteorological and Oceanographic Services",
+        "@language": "en"
+      },
+      "abbrevName": {
+        "@value": "SC-MMO",
+        "@language": "en"
+      },
+      "type": "division"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/units/wmo/sercom"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "wmo-abbreviation",
+      "notation": "SC-MMO"
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Standing Committee",
+    "shared": "standing-committee",
+    "duration": "standing",
+    "scheme": "wmo"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "certainty": "inferred"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "wmo-web",
+      "page": "https://community.wmo.int/site/knowledge-hub/governance/sercom",
+      "at": "2026-12-06T07:44:11Z",
+      "sha256": "7ff2024822ebffb866d4d3d788a7b4c32b521d33c98a4229a8b837d4221682f0"
+    }
+  ]
+}

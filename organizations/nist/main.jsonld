@@ -1,0 +1,17 @@
+{
+  "@context": "https://commonprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/orgs/nist",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": "NIST",
+      "type": "standards-body",
+      "contacts": [
+        {
+          "@type": "Website",
+          "uri": "https://www.nist.gov"
+        }
+      ]
+    }
+  ]
+}

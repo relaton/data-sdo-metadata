@@ -1,0 +1,61 @@
+{
+  "@context": "https://commonprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/itu-r/wp-1c",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "Spectrum monitoring",
+        "@language": "en"
+      },
+      "abbrevName": {
+        "@value": "WP 1C",
+        "@language": "en"
+      },
+      "type": "group",
+      "validity": {
+        "@type": "Validity",
+        "validFrom": "2023",
+        "validTo": "2027"
+      }
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/units/itu-r/sg1"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "itu-r-wp",
+      "notation": "WP 1C"
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Working Party",
+    "shared": "working-party",
+    "duration": "period-bound",
+    "scheme": "itu"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "validity": {
+        "@type": "Validity",
+        "validFrom": "2023",
+        "validTo": "2027"
+      },
+      "certainty": "stated"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "itu-r-studygroups",
+      "page": "https://www.itu.int/en/ITU-R/study-groups/rsg1",
+      "at": "2026-12-07T15:28:22Z",
+      "sha256": "4b95d29cdf5b9d82b53f66cd6a0bacd8968ce254f962248e8c5f5f9efa3d0ec4"
+    }
+  ]
+}

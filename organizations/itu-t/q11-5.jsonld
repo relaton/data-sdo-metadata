@@ -1,0 +1,78 @@
+{
+  "@context": "https://commonprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/itu-t/q11-5",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "Climate change mitigation and smart energy solutions",
+        "@language": "en"
+      },
+      "abbrevName": {
+        "@value": "Q11/5",
+        "@language": "en"
+      },
+      "type": "group",
+      "validity": {
+        "@type": "Validity",
+        "validFrom": "2025",
+        "validTo": "2028"
+      }
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/units/itu-t/wp3-5"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "itu-t-q",
+      "notation": "Q11/5"
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Q",
+    "shared": "question",
+    "duration": "time-bound",
+    "scheme": "itu"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "validity": {
+        "@type": "Validity",
+        "validFrom": "2022",
+        "validTo": "2024"
+      },
+      "certainty": "stated"
+    },
+    {
+      "@type": "Status",
+      "value": "active",
+      "validity": {
+        "@type": "Validity",
+        "validFrom": "2025",
+        "validTo": "2028"
+      },
+      "certainty": "stated"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "itu-list-sgstructure",
+      "page": "https://www.itu.int/net4/ITU-T/lists/sgstructure.aspx?Group=05&Period=18",
+      "at": "2026-12-07T03:02:34Z",
+      "sha256": "7e414b382e6bcb49a750672cf22fbcb30079ce088517215f4ce11df92eafd465"
+    },
+    {
+      "@type": "Source",
+      "feed": "itu-list-sgstructure",
+      "page": "https://www.itu.int/net4/ITU-T/lists/sgstructure.aspx?Group=05&Period=17",
+      "at": "2026-12-07T03:02:34Z",
+      "sha256": "6589e7f72e49103e523a3d62d2b8a742966d8745177e48e1ae0d3db721579940"
+    }
+  ]
+}

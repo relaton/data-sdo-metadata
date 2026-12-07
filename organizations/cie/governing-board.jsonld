@@ -1,0 +1,44 @@
+{
+  "@context": "https://commonprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/cie/governing-board",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "CIE Governing Board",
+        "@language": "en"
+      },
+      "description": {
+        "@value": "Between the meetings of the General Assembly the administrative responsibility and the technical activities are delegated to the CIE Governing Board. This Board consists of the President, the President Elect, Treasurer and Secretary General and an appropriate number of Vice Presidents, and the Division Directors. These officers are elected for a 4 year term by the National Committees (General Assembly).",
+        "@language": "en"
+      },
+      "type": "division"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/units/cie/general-assembly"
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Governing Board",
+    "shared": "governing-board",
+    "duration": "standing",
+    "scheme": "cie"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "certainty": "inferred"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "cie-web",
+      "page": "https://www.cie.co.at/about-cie/how-it-organized",
+      "at": "2026-12-06T07:44:41Z",
+      "sha256": "d2001141bc7c76beca5f0ba516c9c88c1a9b38219d6a1d6fe6a07443c2eb820a"
+    }
+  ]
+}

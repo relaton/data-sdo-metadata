@@ -1,0 +1,18 @@
+{
+  "@context": "https://commonprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/orgs/wmo",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": "World Meteorological Organization",
+      "abbrevName": "WMO",
+      "type": "standards-body",
+      "contacts": [
+        {
+          "@type": "Website",
+          "uri": "https://wmo.int"
+        }
+      ]
+    }
+  ]
+}

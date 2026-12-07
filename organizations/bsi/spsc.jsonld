@@ -1,0 +1,65 @@
+{
+  "@context": "https://commonprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/bsi/spsc",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "Standards Policy and Strategy Committee",
+        "@language": "en"
+      },
+      "abbrevName": {
+        "@value": "SPSC",
+        "@language": "en"
+      },
+      "description": {
+        "@value": "SPSC is responsible for advising and reporting to the Board on the preparation of British Standards. It encourages the participation of stakeholders in standardization and provides advice on: active stakeholder involvement in committees; priorities for standards development; processes for standards facilitation; ancillary products and services to enhance use of standards; priority areas and new solutions to meet stakeholder needs; and changes in business or society which could imply changes to the National Standards Body. It seeks active communication with stakeholders to understand their views and provide appreciation of BSI’s added value. It recommends to the Board candidates for SPSC membership and establishes supporting sector, policy and strategy or technical committees, approves their constitutions and terms of reference, appoints their chairmen, and gives direction on items of common interest. It resolves disputes in BSI’s standards development field.",
+        "@language": "en"
+      },
+      "type": "division"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/orgs/bsi"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "bsi-committee-reference",
+      "notation": "SPSC",
+      "canonical": true
+    },
+    {
+      "@type": "Identifier",
+      "scheme": "bsi-portal-id",
+      "notation": "50002034"
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Standards Policy and Strategy Committee",
+    "shared": "policy-level-committee",
+    "duration": "standing",
+    "scheme": "bsi"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "validity": {
+        "@type": "Validity",
+        "validFrom": "2026-12-06T07:35:20Z"
+      },
+      "certainty": "inferred"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "bsi-standardsdevelopment-committee-page",
+      "page": "https://standardsdevelopment.bsigroup.com/committees/50002034",
+      "at": "2026-12-06T07:35:20Z",
+      "sha256": "cee99eecca490756839a79073c755b013070c5f41b914fbaa597022c6deac63b"
+    }
+  ]
+}

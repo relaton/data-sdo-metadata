@@ -1,0 +1,61 @@
+{
+  "@context": "https://commonprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/bipm/ccqm",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "Consultative Committee for Amount of Substance: Metrology in Chemistry and Biology",
+        "@language": "en"
+      },
+      "abbrevName": {
+        "@value": "CCQM",
+        "@language": "en"
+      },
+      "type": "group"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/units/bipm/cipm"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "bipm-abbreviation",
+      "notation": "CCQM"
+    },
+    {
+      "@type": "Identifier",
+      "scheme": "bipm-url",
+      "notation": "https://www.bipm.org/en/committees/cc/ccqm",
+      "canonical": true
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Consultative Committee",
+    "shared": "technical-committee",
+    "duration": "standing",
+    "scheme": "bipm"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "validity": {
+        "@type": "Validity",
+        "validFrom": "2026-12-06T07:40:00Z"
+      },
+      "certainty": "inferred"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "bipm-cc-index",
+      "page": "https://www.bipm.org/en/committees/cc",
+      "at": "2026-12-06T07:40:00Z",
+      "sha256": "0244303dfaf4a9e2f9a31d39aa2593c7d0b2dafb6375353d4ed24b0691b803d9"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "@context": "https://commonprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/wmo/research-board",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "Research Board",
+        "@language": "en"
+      },
+      "abbrevName": {
+        "@value": "RB",
+        "@language": "en"
+      },
+      "description": {
+        "@value": "The role of the Research Board (RB) is to translate the strategic aims of WMO and the decisions of the Executive Council and World Meteorological Congress into overarching research priorities and to mobilize research internationally to achieve these priorities.",
+        "@language": "en"
+      },
+      "type": "group"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/units/wmo/congress"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "wmo-abbreviation",
+      "notation": "RB"
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Research Board",
+    "shared": "advisory-board",
+    "duration": "standing",
+    "scheme": "wmo"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "certainty": "inferred"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "wmo-web",
+      "page": "https://community.wmo.int/site/knowledge-hub/governance/research-board",
+      "at": "2026-12-06T07:44:15Z",
+      "sha256": "743e5f87040b9f122660d4ca619a214894563f8a8aca488b835997841a1ec2a7"
+    },
+    {
+      "@type": "Source",
+      "feed": "wmo-web",
+      "page": "https://wmo.int/about-us/governance",
+      "at": "2026-12-06T07:43:59Z",
+      "sha256": "0fb97af305ccfc6dfa6ae55deb2d87376f3e539c5a5376dfdc32e76623d848e5"
+    }
+  ]
+}

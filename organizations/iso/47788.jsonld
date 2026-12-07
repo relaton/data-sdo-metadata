@@ -1,0 +1,58 @@
+{
+  "@context": "https://commonprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/iso/47788",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": [
+        {
+          "@value": "Cycle, moped, motorcycle tyres and rims",
+          "@language": "en"
+        },
+        {
+          "@value": "Pneus et jantes pour cycles, cyclomoteurs et motocycles",
+          "@language": "fr"
+        }
+      ],
+      "type": "group"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/units/iso/47670"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "iso-reference",
+      "notation": "ISO/TC 31/SC 10",
+      "canonical": true
+    },
+    {
+      "@type": "Identifier",
+      "scheme": "iso-id",
+      "notation": "47788"
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Subcommittee",
+    "shared": "subcommittee",
+    "duration": "standing",
+    "scheme": "iso"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "certainty": "stated"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "iso-open-data",
+      "at": "2026-12-06T04:38:51Z",
+      "sha256": "07707787ba0426efcdb5f193a727361f154ca395b1b63c474ec41c925d099348"
+    }
+  ]
+}

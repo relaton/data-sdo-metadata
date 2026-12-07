@@ -1,0 +1,51 @@
+{
+  "@context": "https://commonprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/jisc/基本政策部会",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "基本政策部会",
+        "@language": "ja",
+        "@script": "Jpan"
+      },
+      "type": "group"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/units/jisc/日本産業標準調査会"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "jis-unit-name",
+      "notation": "基本政策部会"
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "部会",
+    "shared": "division",
+    "duration": "standing",
+    "scheme": "jis"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "validity": {
+        "@type": "Validity",
+        "validFrom": "2026-12-05"
+      },
+      "certainty": "inferred"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "org-units-research jis.md",
+      "page": "https://www.meti.go.jp/policy/economy/hyojun-kijun/maintenance/document.html",
+      "at": "2026-12-05"
+    }
+  ]
+}

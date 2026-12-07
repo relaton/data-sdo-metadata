@@ -1,0 +1,61 @@
+{
+  "@context": "https://commonprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/itu-t/wp4-11",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "Combating counterfeit telecommunication/ICT devices/software and mobile device theft",
+        "@language": "en"
+      },
+      "abbrevName": {
+        "@value": "WP4/11",
+        "@language": "en"
+      },
+      "type": "group",
+      "validity": {
+        "@type": "Validity",
+        "validFrom": "2022",
+        "validTo": "2024"
+      }
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/units/itu-t/sg11"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "itu-t-wp",
+      "notation": "WP4/11"
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "WP",
+    "shared": "working-party",
+    "duration": "period-bound",
+    "scheme": "itu"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "validity": {
+        "@type": "Validity",
+        "validFrom": "2022",
+        "validTo": "2024"
+      },
+      "certainty": "stated"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "itu-list-sgstructure",
+      "page": "https://www.itu.int/net4/ITU-T/lists/sgstructure.aspx?Group=11&Period=17",
+      "at": "2026-12-07T03:02:34Z",
+      "sha256": "341fd97cdd8b2b0f08719341592ce8d600bd1a25504cb90f8fe9a78f4b643fdb"
+    }
+  ]
+}

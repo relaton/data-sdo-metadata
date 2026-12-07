@@ -1,0 +1,17 @@
+{
+  "@context": "https://commonprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/orgs/csa",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": "CSA Group",
+      "type": "standards-body",
+      "contacts": [
+        {
+          "@type": "Website",
+          "uri": "https://www.csagroup.org"
+        }
+      ]
+    }
+  ]
+}

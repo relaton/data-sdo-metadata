@@ -1,0 +1,17 @@
+{
+  "@context": "https://commonprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/orgs/itu-r",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": "ITU",
+      "type": "standards-body",
+      "contacts": [
+        {
+          "@type": "Website",
+          "uri": "https://www.itu.int"
+        }
+      ]
+    }
+  ]
+}

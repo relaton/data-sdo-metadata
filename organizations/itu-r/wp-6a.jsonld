@@ -1,0 +1,61 @@
+{
+  "@context": "https://commonprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/itu-r/wp-6a",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "Terrestrial broadcasting delivery",
+        "@language": "en"
+      },
+      "abbrevName": {
+        "@value": "WP 6A",
+        "@language": "en"
+      },
+      "type": "group",
+      "validity": {
+        "@type": "Validity",
+        "validFrom": "2023",
+        "validTo": "2027"
+      }
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/units/itu-r/sg6"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "itu-r-wp",
+      "notation": "WP 6A"
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Working Party",
+    "shared": "working-party",
+    "duration": "period-bound",
+    "scheme": "itu"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "validity": {
+        "@type": "Validity",
+        "validFrom": "2023",
+        "validTo": "2027"
+      },
+      "certainty": "stated"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "itu-r-studygroups",
+      "page": "https://www.itu.int/en/ITU-R/study-groups/rsg6",
+      "at": "2026-12-07T15:28:22Z",
+      "sha256": "0fbd04dc6b4bc4cab1e2def4a582e2e869eb72163da8a1b060541907f7ede1a1"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "@context": "https://commonprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/calconnect/tc-usecase",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": "TC-USECASE",
+      "description": {
+        "@value": "TC-USECASE was chartered to develop use cases and recommendations for areas of calendaring on behalf of Technical Committees, in particular from the perspective of the user community. In particular its early work focused on the concept of a \"Minimum Interoperable Subset\" - the minimum set of functionality which must interoperate between two separate implementations to allow an organization deploying both implementations to successfully function. TC-USECASE also developed and published the first version of the Calendaring and Scheduling Glossary of Terms. TC-USECASE was closed in 2013 and its mandate assigned to the CalConnect Steering Committee.",
+        "@language": "en"
+      },
+      "type": "group"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/units/calconnect/tcc"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "calconnect",
+      "notation": "TC-USECASE",
+      "canonical": true
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Technical Committee",
+    "shared": "technical-committee",
+    "duration": "time-bound",
+    "scheme": "calconnect"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "concluded",
+      "validity": {
+        "@type": "Validity",
+        "validFrom": "2013"
+      },
+      "certainty": "stated"
+    }
+  ],
+  "relaton:dissolvedOn": "2013",
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "calconnect-closed-tcs-page",
+      "page": "https://www.calconnect.org/about/technical-committees/closed-tcs/",
+      "at": "2026-12-06T07:53:52Z",
+      "sha256": "2c901cab12afc5c59732970148e5b3f0a8748e0cfaf30f483af9795898b86bff"
+    },
+    {
+      "@type": "Source",
+      "feed": "org-units-research calconnect.md",
+      "at": "2026-12-05"
+    }
+  ]
+}

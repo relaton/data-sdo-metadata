@@ -1,0 +1,81 @@
+{
+  "@context": "https://commonprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/iho/cbsc",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "Capacity Development Sub-Committee",
+        "@language": "en"
+      },
+      "abbrevName": [
+        {
+          "@value": "CDSC",
+          "@language": "en"
+        },
+        {
+          "@value": "CBSC",
+          "@language": "en"
+        }
+      ],
+      "description": {
+        "@value": "Continuously assess the status of hydrographic surveying, nautical charting and maritime safety information worldwide, establish and maintain close relationships with national agencies and international organizations which may provide funding or other support for developing countries, and cooperate with Regional Hydrographic Commissions in the assessment of needs, in raising awareness on the importance of hydrography and in the provision of education and training.",
+        "@language": "en"
+      },
+      "type": "group"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/units/iho/ircc"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "iho-abbreviation",
+      "notation": "CDSC",
+      "canonical": true
+    },
+    {
+      "@type": "Identifier",
+      "scheme": "iho-abbreviation",
+      "notation": "CBSC",
+      "canonical": false
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Sub-Committee",
+    "shared": "subcommittee",
+    "duration": "standing",
+    "scheme": "iho"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "certainty": "inferred"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "iho-web",
+      "page": "https://iho.int/en/cbsc",
+      "at": "2026-12-06T07:39:58Z",
+      "sha256": "ec9433039d7ab443725a764e180b8b8511fcea9e81882081ba5a4200615c3b8c"
+    },
+    {
+      "@type": "Source",
+      "feed": "iho-web",
+      "page": "https://iho.int/en/ircc",
+      "at": "2026-12-06T07:32:36Z",
+      "sha256": "af8d1f96c101cc7e9894d898ac30aee23355314cfbb905f784e8cd89c345a22c"
+    },
+    {
+      "@type": "Source",
+      "feed": "org-units-research iho.md",
+      "page": "https://github.com/relaton/relaton-iho/blob/main/lib/relaton_iho/eg.yml",
+      "at": "2026-12-05"
+    }
+  ]
+}

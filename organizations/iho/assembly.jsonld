@@ -1,0 +1,44 @@
+{
+  "@context": "https://commonprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/iho/assembly",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "IHO Assembly",
+        "@language": "en"
+      },
+      "description": {
+        "@value": "The Assembly as the main organ of the Organization is formed by the representatives of the Member States. It meets every three years to provide general guidance on the functioning and work of the Organization, as well as taking decisions of technical and administrative nature.",
+        "@language": "en"
+      },
+      "type": "division"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/orgs/iho"
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Assembly",
+    "shared": "general-assembly",
+    "duration": "standing",
+    "scheme": "iho"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "certainty": "inferred"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "iho-web",
+      "page": "https://iho.int/en/iho-assembly",
+      "at": "2026-12-06T07:32:32Z",
+      "sha256": "ccceef77ceaf203ba06c84ca650983ea1a716d7f1d2e59d43155fd0db4b58b45"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "@context": "https://commonprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/iala/general-assembly",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "General Assembly",
+        "@language": "en"
+      },
+      "description": {
+        "@value": "The General Assembly meets after the Convention's entry into force. Its first session was held in Singapore in February 2025.",
+        "@language": "en"
+      },
+      "type": "division"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/orgs/iala"
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "General Assembly",
+    "shared": "general-assembly",
+    "duration": "standing",
+    "scheme": "iala"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "certainty": "inferred"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "iala-web",
+      "page": "https://www.iala.int/about-iala/council",
+      "at": "2026-12-06T07:43:29Z",
+      "sha256": "097917159f6a298354c0a294fbb2315baaefd38fab6a62ac3bd617715fc77240"
+    },
+    {
+      "@type": "Source",
+      "feed": "iala-web",
+      "page": "https://www.iala.int/the-igo-project",
+      "at": "2026-12-06T07:43:26Z",
+      "sha256": "337bf549a00389836c2b42e7b9e1d77db45a12fecaa2f320337d16483da21f46"
+    }
+  ]
+}

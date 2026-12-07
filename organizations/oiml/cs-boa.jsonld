@@ -1,0 +1,54 @@
+{
+  "@context": "https://commonprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/oiml/cs-boa",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "OIML-CS Board of Appeal",
+        "@language": "en"
+      },
+      "abbrevName": {
+        "@value": "BoA",
+        "@language": "en"
+      },
+      "type": "group"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/units/oiml/ciml"
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "OIML-CS Board of Appeal",
+    "shared": "review-body",
+    "duration": "standing",
+    "scheme": "oiml"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "validity": {
+        "@type": "Validity",
+        "validFrom": "2026-12-06T07:47:10Z"
+      },
+      "certainty": "inferred"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "oiml-cs-management-structure",
+      "page": "https://www.oiml.org/en/oiml-cs/management-structure",
+      "at": "2026-12-06T07:47:10Z",
+      "sha256": "728064a095eec6b4557ecde3191ed050c1b350e289cdc63dd68b75ecfa0c52c8"
+    },
+    {
+      "@type": "Source",
+      "feed": "org-units-research oiml.md",
+      "page": "https://www.oiml.org/en/oiml-cs/management-structure",
+      "at": "2026-12-05"
+    }
+  ]
+}

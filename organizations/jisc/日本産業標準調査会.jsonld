@@ -1,0 +1,91 @@
+{
+  "@context": "https://commonprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/jisc/日本産業標準調査会",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": [
+        {
+          "@value": "日本産業標準調査会",
+          "@language": "ja",
+          "@script": "Jpan"
+        },
+        {
+          "@value": "日本工業標準調査会",
+          "@language": "ja",
+          "@script": "Jpan"
+        },
+        {
+          "@value": "Japanese Industrial Standards Committee",
+          "@language": "en"
+        }
+      ],
+      "abbrevName": {
+        "@value": "JISC",
+        "@language": "en"
+      },
+      "description": {
+        "@value": "調査会は、この法律によりその権限に属させられた事項を調査審議するほか、産業標準化及び国際標準化の促進に関し、関係各大臣の諮問に応じて答申し、又は関係各大臣に対し建議することができる。",
+        "@language": "ja"
+      },
+      "type": "division"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/orgs/jisc"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "jis-unit-name",
+      "notation": "日本産業標準調査会"
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "調査会",
+    "shared": "council",
+    "duration": "standing",
+    "scheme": "jis"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "validity": {
+        "@type": "Validity",
+        "validFrom": "2026-12-06T07:50:04Z"
+      },
+      "certainty": "inferred"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "jisc-meti-documents",
+      "page": "https://www.meti.go.jp/policy/economy/hyojun-kijun/maintenance/document.html",
+      "at": "2026-12-06T07:50:04Z",
+      "sha256": "3ef9c74171f7408eddf2e7e7f1ffe4282d5466fd5e254225c307f99e5a9e862b"
+    },
+    {
+      "@type": "Source",
+      "feed": "jisc-industrial-standardization-act",
+      "page": "https://laws.e-gov.go.jp/api/1/lawdata/324AC0000000185",
+      "at": "2026-12-06T07:49:58Z",
+      "sha256": "600328eef995da6959d635ec5b8edb65899b93431d7fb025dc55ceb64712ef10"
+    },
+    {
+      "@type": "Source",
+      "feed": "jisc-rules",
+      "page": "https://laws.e-gov.go.jp/api/1/lawdata/413M60000400002",
+      "at": "2026-12-06T07:50:01Z",
+      "sha256": "3d1397874a2c868b168cbff1358a8cd663135bb1497e4e0a8c923a6095e72074"
+    },
+    {
+      "@type": "Source",
+      "feed": "org-units-research jis.md",
+      "page": "https://www.meti.go.jp/policy/economy/hyojun-kijun/maintenance/document.html",
+      "at": "2026-12-05"
+    }
+  ]
+}

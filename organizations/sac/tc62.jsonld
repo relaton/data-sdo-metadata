@@ -1,0 +1,59 @@
+{
+  "@context": "https://commonprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/sac/tc62",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "语言与术语",
+        "@language": "zh",
+        "@script": "Hans"
+      },
+      "type": "group"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/orgs/sac"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "sac-reference",
+      "notation": "TC62",
+      "canonical": true
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "全国专业标准化技术委员会",
+    "shared": "technical-committee",
+    "duration": "standing",
+    "scheme": "gb"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "validity": {
+        "@type": "Validity",
+        "validFrom": "2026-12-05"
+      },
+      "certainty": "inferred"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "org-units-research gb.md",
+      "page": "https://std.samr.gov.cn/org",
+      "at": "2026-12-05"
+    },
+    {
+      "@type": "Source",
+      "feed": "sac-measures",
+      "page": "https://www.moj.gov.cn/pub/sfbgw/flfggz/flfggzbmgz/201711/t20171129_146068.html",
+      "at": "2026-12-06T07:52:08Z",
+      "sha256": "e30b6cfcf037c4c5b409a41770f8f54e8a3ce1aca564d539f25555847d76cbe3"
+    }
+  ]
+}

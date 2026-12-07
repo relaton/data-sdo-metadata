@@ -1,0 +1,54 @@
+{
+  "@context": "https://commonprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/oiml/dtg-sg-smart-documents",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "Smart documents",
+        "@language": "en"
+      },
+      "abbrevName": {
+        "@value": "SG",
+        "@language": "en"
+      },
+      "type": "group"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/units/oiml/dtg"
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Subgroup",
+    "shared": "working-group",
+    "duration": "time-bound",
+    "scheme": "oiml"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "validity": {
+        "@type": "Validity",
+        "validFrom": "2026-12-06T07:46:58Z"
+      },
+      "certainty": "inferred"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "oiml-tc-sc-register",
+      "page": "https://www.oiml.org/en/tc-sc-pg/tc-sc",
+      "at": "2026-12-06T07:46:58Z",
+      "sha256": "00d404403b1af0c4e0770e21cf4b84a2499edd6e6657904b659114071adf142d"
+    },
+    {
+      "@type": "Source",
+      "feed": "org-units-research oiml.md",
+      "page": "https://www.oiml.org/en/structure",
+      "at": "2026-12-05"
+    }
+  ]
+}

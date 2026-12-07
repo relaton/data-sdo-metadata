@@ -1,0 +1,56 @@
+{
+  "@context": "https://commonprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/iala/vts",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "Vessel Traffic Services",
+        "@language": "en"
+      },
+      "abbrevName": {
+        "@value": "VTS",
+        "@language": "en"
+      },
+      "description": {
+        "@value": "The VTS Committee produces a range of recommendations, guidelines and model courses related to the IALA Standards and is structured into three working groups (WG) to deliver the work plan. Its output documents include draft standards, recommendations, guidelines and other documents for submission to Council for approval before they can be published or forwarded to external organisations.",
+        "@language": "en"
+      },
+      "type": "group"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/units/iala/council"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "iala-committee",
+      "notation": "VTS",
+      "canonical": true
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Technical committee",
+    "shared": "technical-committee",
+    "duration": "standing",
+    "scheme": "iala"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "certainty": "inferred"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "iala-web",
+      "page": "https://www.iala.int/about-iala/committees/vts",
+      "at": "2026-12-06T07:43:42Z",
+      "sha256": "6370122c562ecdeef87290a4d6412ce3264e4d4a33bc046cc2d367adcad84587"
+    }
+  ]
+}

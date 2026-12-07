@@ -1,0 +1,58 @@
+{
+  "@context": "https://commonprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/calconnect/tc-imip",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": "TC-IMIP",
+      "description": {
+        "@value": "iMIP (RFC 6047) defines how iCalendar based scheduling is done using email messages to transport the iCalendar data. iMIP has been in use for quite some time and is the only standards-based solution for scheduling between different calendar systems and service providers. However, interoperability problems do exist in iMIP causing scheduling messages to be not automatically delivered, or fail to be recognized. Since iMIP will likely continue to be used for quite some time, it is imperative that these interoperability issues be identified and fixed. TC-IMIP was tasked with identifying and categorizing problems in the use of iMIP in existing calendaring and scheduling products and services. As issues are found, their impact should be considered and where appropriate, fixes proposed to address the problem. Given the current wide deployment of iMIP, changes to the protocol need to be carefully managed to prevent adding more interoperability problems. In 2017 TC-IMIP was closed and its program of work transferred to TC-CALENDAR.",
+        "@language": "en"
+      },
+      "type": "group"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/units/calconnect/tcc"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "calconnect",
+      "notation": "TC-IMIP",
+      "canonical": true
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Technical Committee",
+    "shared": "technical-committee",
+    "duration": "time-bound",
+    "scheme": "calconnect"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "concluded",
+      "validity": {
+        "@type": "Validity",
+        "validFrom": "2017"
+      },
+      "certainty": "stated"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "calconnect-closed-tcs-page",
+      "page": "https://www.calconnect.org/about/technical-committees/closed-tcs/",
+      "at": "2026-12-06T07:53:52Z",
+      "sha256": "2c901cab12afc5c59732970148e5b3f0a8748e0cfaf30f483af9795898b86bff"
+    },
+    {
+      "@type": "Source",
+      "feed": "org-units-research calconnect.md",
+      "at": "2026-12-05"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "@context": "https://commonprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/calconnect/tc-freebusy",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "FREEBUSY Technical Committee",
+        "@language": "en"
+      },
+      "abbrevName": {
+        "@value": "TC-FREEBUSY",
+        "@language": "en"
+      },
+      "description": {
+        "@value": "The FREEBUSY Technical Committee was originally chartered to collaborate with The Open Group on their \"Federated FREEBUSY Vendor Challenge\", to produce a working, standards-based solution, using current products, to the problem of determining a mutually agreeable time for online meetings spanning many timezones. This concentrated on the delivery of freebusy information across platforms and systems. Subsequent experience demonstrated that freebusy information is inadequate for this purpose and the committee concentrated on other solutions, such as identifying available times through VAVAILABILITY and a standardization of the popular consensus scheduling approach taken by services such as Doodle and Timetrade, in order to integrate those capabilities into mainstream calendaring and scheduling and enable interoperability. TC-FREEBUSY was closed in 2017 and responsibility for its outstanding specification (VPOLL) transferred to the new TC-CALENDAR.",
+        "@language": "en"
+      },
+      "type": "group"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/units/calconnect/tcc"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "calconnect",
+      "notation": "TC-FREEBUSY",
+      "canonical": true
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Technical Committee",
+    "shared": "technical-committee",
+    "duration": "time-bound",
+    "scheme": "calconnect"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "concluded",
+      "validity": {
+        "@type": "Validity",
+        "validFrom": "2017"
+      },
+      "certainty": "stated"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "calconnect-closed-tcs-page",
+      "page": "https://www.calconnect.org/about/technical-committees/closed-tcs/",
+      "at": "2026-12-06T07:53:52Z",
+      "sha256": "2c901cab12afc5c59732970148e5b3f0a8748e0cfaf30f483af9795898b86bff"
+    },
+    {
+      "@type": "Source",
+      "feed": "org-units-research calconnect.md",
+      "at": "2026-12-05"
+    }
+  ]
+}
