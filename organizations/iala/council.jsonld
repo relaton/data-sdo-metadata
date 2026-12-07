@@ -1,0 +1,52 @@
+{
+  "@context": "https://commonprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/iala/council",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "IALA Council",
+        "@language": "en"
+      },
+      "description": {
+        "@value": "The Council is the governing body of IALA, comprising 23 elected members, a President and a Vice President. The Council is elected by the Member States of the Organization during a General Assembly and meets twice a year.",
+        "@language": "en"
+      },
+      "type": "division"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/orgs/iala"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "iala-abbreviation",
+      "notation": "Council",
+      "canonical": true
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Council",
+    "shared": "council",
+    "duration": "standing",
+    "scheme": "iala"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "certainty": "inferred"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "iala-web",
+      "page": "https://www.iala.int/about-iala/council",
+      "at": "2026-12-06T07:43:29Z",
+      "sha256": "097917159f6a298354c0a294fbb2315baaefd38fab6a62ac3bd617715fc77240"
+    }
+  ]
+}

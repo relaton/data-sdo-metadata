@@ -1,0 +1,44 @@
+{
+  "@context": "https://commonprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/wmo/congress",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "World Meteorological Congress",
+        "@language": "en"
+      },
+      "description": {
+        "@value": "The World Meteorological Congress is the Organization's highest decision-making body. The Officers of WMO are a President and three Vice-Presidents, who are also chair and vice-chairs of Congress and the Executive Council, and who in the performance of their duties act as representatives of the Organization and not of particular Members.",
+        "@language": "en"
+      },
+      "type": "division"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/orgs/wmo"
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "World Meteorological Congress",
+    "shared": "general-assembly",
+    "duration": "standing",
+    "scheme": "wmo"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "certainty": "inferred"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "wmo-web",
+      "page": "https://wmo.int/about-us/governance",
+      "at": "2026-12-06T07:43:59Z",
+      "sha256": "0fb97af305ccfc6dfa6ae55deb2d87376f3e539c5a5376dfdc32e76623d848e5"
+    }
+  ]
+}

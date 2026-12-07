@@ -1,0 +1,79 @@
+{
+  "@context": "https://commonprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/calconnect/tcc",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "Technical Coordination Committee",
+        "@language": "en"
+      },
+      "abbrevName": {
+        "@value": "TCC",
+        "@language": "en"
+      },
+      "description": {
+        "@value": "The TCC consists of the Chairs of the active Technical Committees and Provisional Committees, and functions as an ongoing status and coordination group for the Technical Committees under the guidance of the Board of Directors or its representative.",
+        "@language": "en"
+      },
+      "type": "group"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/units/calconnect/board-of-directors"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "calconnect",
+      "notation": "TCC",
+      "canonical": true
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Technical Coordination Committee",
+    "shared": "coordination-committee",
+    "duration": "standing",
+    "scheme": "calconnect"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "validity": {
+        "@type": "Validity",
+        "validFrom": "2026-12-06T07:53:51Z"
+      },
+      "certainty": "inferred"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "calconnect-structure-page",
+      "page": "https://www.calconnect.org/about/structure/",
+      "at": "2026-12-06T07:53:51Z",
+      "sha256": "194909a3f062406042c99a38801bc60a1df04dde8fc102861ef5be3e97ef418b"
+    },
+    {
+      "@type": "Source",
+      "feed": "calconnect-tcc-page",
+      "page": "https://www.calconnect.org/about/technical-committees/tcc/",
+      "at": "2026-12-06T07:53:53Z",
+      "sha256": "89a60246df1b846658bc6e2ceaa9c120f03bd0526fe2b9b0429f763e3f488102"
+    },
+    {
+      "@type": "Source",
+      "feed": "calconnect-liaisons-page",
+      "page": "https://www.calconnect.org/about/liaisons-and-relationships/",
+      "at": "2026-12-06T07:53:52Z",
+      "sha256": "b6620b7a9fb3a5f56c00a636785ccba0695ebb42f970ed857cebf30c67bee9e5"
+    },
+    {
+      "@type": "Source",
+      "feed": "org-units-research calconnect.md",
+      "at": "2026-12-05"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "@context": "https://commonprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/bsi/gel-9",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "Railway Electrotechnical Applications",
+        "@language": "en"
+      },
+      "description": {
+        "@value": "Under the direction of the Standards Policy and Strategy Committee, is responsible for the UK input into CENELEC/TC 9X and IEC/TC 9, for standards relating to railway electrotechnical applications.",
+        "@language": "en"
+      },
+      "type": "group"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/units/bsi/spsc"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "bsi-committee-reference",
+      "notation": "GEL/9",
+      "canonical": true
+    },
+    {
+      "@type": "Identifier",
+      "scheme": "bsi-portal-id",
+      "notation": "50001569"
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Technical committee",
+    "shared": "technical-committee",
+    "duration": "standing",
+    "scheme": "bsi"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "validity": {
+        "@type": "Validity",
+        "validFrom": "2026-12-06T07:34:46Z"
+      },
+      "certainty": "inferred"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "bsi-standardsdevelopment-committee-page",
+      "page": "https://standardsdevelopment.bsigroup.com/committees/50001569",
+      "at": "2026-12-06T07:34:46Z",
+      "sha256": "204eb93a9c9f2e4eb07c025f6eed401ea927e383d0d485f795c3470f76f216fd"
+    },
+    {
+      "@type": "Source",
+      "feed": "org-units-research bsi.md",
+      "at": "2026-12-05"
+    }
+  ]
+}

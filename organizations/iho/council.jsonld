@@ -1,0 +1,44 @@
+{
+  "@context": "https://commonprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/iho/council",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "IHO Council",
+        "@language": "en"
+      },
+      "description": {
+        "@value": "During the inter-Assembly period, the Council coordinates the activities of the Organization within the framework of the strategy, work programme and financial arrangements; it prepares proposals concerning the overall strategy and the work programme, considers the financial statements and budget estimates, reviews proposals submitted to it by subsidiary organs, proposes the establishment of new subsidiary organs, and reviews draft agreements between the Organization and other organizations.",
+        "@language": "en"
+      },
+      "type": "division"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/orgs/iho"
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Council",
+    "shared": "council",
+    "duration": "standing",
+    "scheme": "iho"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "certainty": "inferred"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "iho-web",
+      "page": "https://iho.int/en/iho-council",
+      "at": "2026-12-06T07:32:33Z",
+      "sha256": "3c38d4a1a397d364e456010cbf6e048c89cb6cc5d4d5f482d77e3ed1aef0b86b"
+    }
+  ]
+}

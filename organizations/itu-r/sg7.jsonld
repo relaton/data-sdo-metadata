@@ -1,0 +1,61 @@
+{
+  "@context": "https://commonprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/itu-r/sg7",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "Science services",
+        "@language": "en"
+      },
+      "abbrevName": {
+        "@value": "SG 7",
+        "@language": "en"
+      },
+      "type": "group",
+      "validity": {
+        "@type": "Validity",
+        "validFrom": "2023",
+        "validTo": "2027"
+      }
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/orgs/itu-r"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "itu-r-sg",
+      "notation": "SG 7"
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Study Group",
+    "shared": "study-group",
+    "duration": "period-bound",
+    "scheme": "itu"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "validity": {
+        "@type": "Validity",
+        "validFrom": "2023",
+        "validTo": "2027"
+      },
+      "certainty": "stated"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "itu-r-studygroups",
+      "page": "https://www.itu.int/en/ITU-R/study-groups/Pages/default.aspx",
+      "at": "2026-12-07T15:28:22Z",
+      "sha256": "2e79a0d18ce100455c21e3f5bda7d028e8b1b5845a05db4ecb5a3c0fb17dc58a"
+    }
+  ]
+}

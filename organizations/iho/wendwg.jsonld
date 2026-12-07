@@ -1,0 +1,55 @@
+{
+  "@context": "https://commonprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/iho/wendwg",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "Worldwide ENC Database Working Group",
+        "@language": "en"
+      },
+      "abbrevName": {
+        "@value": "WENDWG",
+        "@language": "en"
+      },
+      "description": {
+        "@value": "The WENDWG is in charge of monitoring and advising on the development of a world-wide consistent level of high-quality, updated official S-57 / S-101 ENCs and ENDS (as well as other S-100 products and services), through integrated services that support chart carriage requirements of SOLAS Chapter V, and the requirements of the IMO Performance Standards for ECDIS.",
+        "@language": "en"
+      },
+      "type": "group"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/units/iho/ircc"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "iho-abbreviation",
+      "notation": "WENDWG"
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Working Group",
+    "shared": "working-group",
+    "duration": "standing",
+    "scheme": "iho"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "certainty": "inferred"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "iho-web",
+      "page": "https://iho.int/en/wendwg",
+      "at": "2026-12-06T07:40:06Z",
+      "sha256": "b6e2e3b2665e9fceb3c4611a19133b3d70bd19bcd9ce3ce67fb51d839c4868b9"
+    }
+  ]
+}

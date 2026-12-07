@@ -1,0 +1,54 @@
+{
+  "@context": "https://commonprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/iec/iso-iec-jpc-2",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "Energy efficiency and renewable energy sources - Common international terminology",
+        "@language": "en"
+      },
+      "type": "group"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/orgs/iso",
+    "https://relaton.org/orgs/iec"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "iec-reference",
+      "notation": "ISO/IEC JPC 2",
+      "canonical": true
+    },
+    {
+      "@type": "Identifier",
+      "scheme": "iso-reference",
+      "notation": "ISO/IEC JPC 2"
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Joint Project Committee (JPC)",
+    "shared": "joint-project-committee",
+    "duration": "time-bound",
+    "scheme": "iec"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "concluded",
+      "certainty": "stated"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "iec-committee-list",
+      "page": "https://www.iec.ch/technical-committees-and-subcommittees",
+      "at": "2026-12-06T06:33:34Z",
+      "sha256": "2a138241657bf89733eb3bd42723a8fb792ef02d26a3acecf185010ade53c777"
+    }
+  ]
+}

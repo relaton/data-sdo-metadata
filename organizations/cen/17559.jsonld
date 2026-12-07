@@ -1,0 +1,53 @@
+{
+  "@context": "https://commonprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/cen/17559",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "Information Technology - Multilingual European Subsets of ISO/IEC 10646-1",
+        "@language": "en"
+      },
+      "type": "group"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/orgs/cen"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "cen-reference",
+      "notation": "CEN/WS MES",
+      "canonical": true
+    },
+    {
+      "@type": "Identifier",
+      "scheme": "cen-org-id",
+      "notation": "17559"
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "CEN Workshop",
+    "shared": "workshop",
+    "duration": "time-bound",
+    "scheme": "cen"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "concluded",
+      "certainty": "stated"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "cen-apex-register-disbanded",
+      "page": "https://standards.cencenelec.eu/ords/f?p=205:6:::::FSP_DISB,FSP_LANG_ID:YES,25",
+      "at": "2026-12-06T06:11:27Z",
+      "sha256": "9a81a911ae9323dfd41dd26318504dc082bef4ace4a18859970270bfcacfd3fe"
+    }
+  ]
+}

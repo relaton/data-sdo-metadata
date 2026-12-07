@@ -1,0 +1,69 @@
+{
+  "@context": "https://commonprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/wmo/sercom",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": [
+        {
+          "@value": "Commission for Weather, Climate, Hydrological, Marine, and Related Environmental Services and Applications",
+          "@language": "en"
+        },
+        {
+          "@value": "Services Commission",
+          "@language": "en"
+        }
+      ],
+      "abbrevName": {
+        "@value": "SERCOM",
+        "@language": "en"
+      },
+      "description": {
+        "@value": "SERCOM supports the WMO Strategic Plan by developing and implementing globally harmonized services and applications related to weather, climate, hydrological, marine, cryosphere, and environmental services. The Commission is composed of technical experts designated by WMO Members; the members of the Commission elect its president and vice-president over a four-year term of service.",
+        "@language": "en"
+      },
+      "type": "group"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/units/wmo/congress"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "wmo-abbreviation",
+      "notation": "SERCOM",
+      "canonical": true
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Technical Commission",
+    "shared": "technical-committee",
+    "duration": "standing",
+    "scheme": "wmo"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "certainty": "inferred"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "wmo-web",
+      "page": "https://community.wmo.int/site/knowledge-hub/governance/sercom",
+      "at": "2026-12-06T07:44:11Z",
+      "sha256": "7ff2024822ebffb866d4d3d788a7b4c32b521d33c98a4229a8b837d4221682f0"
+    },
+    {
+      "@type": "Source",
+      "feed": "wmo-web",
+      "page": "https://wmo.int/main-bodies/services-commission-sercom",
+      "at": "2026-12-06T07:44:04Z",
+      "sha256": "3d7bfc988b78671b7661c3ccaa8125c86a576ace283ab483c81d81c5b13f2c46"
+    }
+  ]
+}

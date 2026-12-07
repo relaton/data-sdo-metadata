@@ -1,0 +1,57 @@
+{
+  "@context": "https://commonprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/orgs/iso",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": [
+        {
+          "@value": "International Organization for Standardization",
+          "@language": "en"
+        },
+        {
+          "@value": "Organisation internationale de normalisation",
+          "@language": "fr"
+        }
+      ],
+      "abbrevName": "ISO",
+      "type": "standards-body",
+      "logo": [
+        {
+          "@type": "Image",
+          "uri": "https://www.iso.org/files/live/sites/isoorg/files/store/en/PUB100360.png"
+        }
+      ],
+      "contacts": [
+        {
+          "@type": "LocatingAddress",
+          "profileId": "https://www.rfc-editor.org/rfc/rfc6350#ADR",
+          "address": "Chemin de Blandonnet 8, CP 401, Vernier, Geneva, 1214, Switzerland"
+        },
+        {
+          "@type": "PhoneNumber",
+          "number": "tel:+41227490111"
+        },
+        {
+          "@type": "Email",
+          "email": "mailto:central@iso.org"
+        },
+        {
+          "@type": "Website",
+          "uri": "https://www.iso.org"
+        }
+      ],
+      "validity": {
+        "@type": "Validity",
+        "validFrom": "2000-01-01"
+      }
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "ISO Website",
+      "page": "https://www.iso.org"
+    }
+  ]
+}

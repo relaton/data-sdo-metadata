@@ -1,0 +1,47 @@
+{
+  "@context": "https://commonprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/bsi/gel-3",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": "GEL/3",
+      "type": "group"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/orgs/bsi"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "bsi-committee-reference",
+      "notation": "GEL/3",
+      "canonical": true
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Technical committee",
+    "shared": "technical-committee",
+    "duration": "standing",
+    "scheme": "bsi"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "validity": {
+        "@type": "Validity",
+        "validFrom": "2026-12-05"
+      },
+      "certainty": "inferred"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "org-units-research bsi.md",
+      "at": "2026-12-05"
+    }
+  ]
+}

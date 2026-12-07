@@ -1,0 +1,59 @@
+{
+  "@context": "https://commonprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/cie/div-3",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "Division 3: Interior Environment and Lighting Design",
+        "@language": "en"
+      },
+      "description": {
+        "@value": "Each National Committee is entitled to have one voting member in each Division. The CIE Governing Board appoints the Director based on recommendations from the Division.",
+        "@language": "en"
+      },
+      "type": "group"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/units/cie/governing-board"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "cie-division",
+      "notation": "3",
+      "canonical": true
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Division",
+    "shared": "division",
+    "duration": "standing",
+    "scheme": "cie"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "certainty": "inferred"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "cie-web",
+      "page": "https://www.cie.co.at/technical-work",
+      "at": "2026-12-06T07:44:48Z",
+      "sha256": "690c38964447240b2714511719491e93565155e2fdfc6a2158ea180916cab153"
+    },
+    {
+      "@type": "Source",
+      "feed": "cie-web",
+      "page": "https://www.cie.co.at/about-cie/how-it-organized",
+      "at": "2026-12-06T07:44:41Z",
+      "sha256": "d2001141bc7c76beca5f0ba516c9c88c1a9b38219d6a1d6fe6a07443c2eb820a"
+    }
+  ]
+}

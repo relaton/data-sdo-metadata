@@ -1,0 +1,51 @@
+{
+  "@context": "https://commonprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/itu-r/tg-1-7",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "studies for WRC-03 Agenda item 1.8.2 on protection of passive services from unwanted emissions",
+        "@language": "en"
+      },
+      "abbrevName": {
+        "@value": "TG 1/7",
+        "@language": "en"
+      },
+      "type": "group"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/units/itu-r/sg1"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "itu-r-tg",
+      "notation": "TG 1/7"
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Task Group",
+    "shared": "task-group",
+    "duration": "time-bound",
+    "scheme": "itu"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "concluded",
+      "certainty": "stated"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "itu-r-disbanded-groups",
+      "page": "https://www.itu.int/en/ITU-R/study-groups/Pages/Disbanded-Groups.aspx",
+      "at": "2026-12-07T15:28:22Z",
+      "sha256": "81c4b4154e3c9a63a2ed9484c1a553654982d7ab6201cf0b9acd38116d416a78"
+    }
+  ]
+}

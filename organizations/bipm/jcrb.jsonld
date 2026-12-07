@@ -1,0 +1,61 @@
+{
+  "@context": "https://commonprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/bipm/jcrb",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "Joint Committee of the Regional Metrology Organizations and the BIPM",
+        "@language": "en"
+      },
+      "abbrevName": {
+        "@value": "JCRB",
+        "@language": "en"
+      },
+      "type": "group"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/orgs/bipm"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "bipm-abbreviation",
+      "notation": "JCRB"
+    },
+    {
+      "@type": "Identifier",
+      "scheme": "bipm-url",
+      "notation": "https://www.bipm.org/en/committees/jc/jcrb",
+      "canonical": true
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Joint Committee",
+    "shared": "joint-committee",
+    "duration": "standing",
+    "scheme": "bipm"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "validity": {
+        "@type": "Validity",
+        "validFrom": "2026-12-06T07:40:16Z"
+      },
+      "certainty": "inferred"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "bipm-jc",
+      "page": "https://www.bipm.org/en/committees/jc",
+      "at": "2026-12-06T07:40:16Z",
+      "sha256": "9790056aa21db33601f29d370d142a62cb6bf5a6b5a43a226d865e8efae5eab1"
+    }
+  ]
+}

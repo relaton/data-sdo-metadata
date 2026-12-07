@@ -1,0 +1,55 @@
+{
+  "@context": "https://commonprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/cie/tmb",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "Technical Management Board",
+        "@language": "en"
+      },
+      "abbrevName": {
+        "@value": "TMB",
+        "@language": "en"
+      },
+      "description": {
+        "@value": "The Technical Management Board (TMB) is coordinating the technical work of the Commission, including the approval of the creation or disbanding of Technical Committees, the approval of the appointment of chairs of Technical Committees and the approval of technical publications. It consists of the Division Directors, the Vice-President Technical, the Vice-President Standards, and the Secretary General (ex-officio) and is chaired by the Vice-President Technical.",
+        "@language": "en"
+      },
+      "type": "division"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/units/cie/governing-board"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "cie-abbreviation",
+      "notation": "TMB"
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Technical Management Board",
+    "shared": "technical-management-board",
+    "duration": "standing",
+    "scheme": "cie"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "certainty": "inferred"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "cie-web",
+      "page": "https://www.cie.co.at/about-cie/how-it-organized/technical-management-board",
+      "at": "2026-12-06T07:44:44Z",
+      "sha256": "41c85ea9d91a3719e74bcf97d0ff53a8e8e136051885efd9bea960d879f841ea"
+    }
+  ]
+}

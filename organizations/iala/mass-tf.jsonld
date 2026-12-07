@@ -1,0 +1,45 @@
+{
+  "@context": "https://commonprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/iala/mass-tf",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": "MASS-TF",
+      "type": "group"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/orgs/iala"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "iala-abbreviation",
+      "notation": "MASS-TF",
+      "canonical": true
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Task Force",
+    "shared": "task-group",
+    "duration": "time-bound",
+    "scheme": "iala"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "certainty": "inferred"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "iala-web",
+      "page": "https://www.iala.int/committee-dashboards/committee-structure",
+      "at": "2026-12-06T07:43:31Z",
+      "sha256": "d66200414c9b6d6b1e86e528e92a21e9fd497d8c1482a6518b7f39905974aade"
+    }
+  ]
+}

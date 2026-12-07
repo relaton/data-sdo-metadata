@@ -1,0 +1,48 @@
+{
+  "@context": "https://commonprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/cie/dr-1-73",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "Modelling contrast sensitivity functions across a large parameter space",
+        "@language": "en"
+      },
+      "type": "group"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/units/cie/div-1"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "cie-dr",
+      "notation": "DR 1-73",
+      "canonical": true
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Reportership",
+    "shared": "reportership",
+    "duration": "time-bound",
+    "scheme": "cie"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "certainty": "inferred"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "cie-web",
+      "page": "https://www.cie.co.at/technical-work/divisions/division1/reporters",
+      "at": "2026-12-06T07:44:53Z",
+      "sha256": "0a62cf220d80627efdd12ec8bd3fd6b7747fc7b34a1656d1809887b8fbd69958"
+    }
+  ]
+}

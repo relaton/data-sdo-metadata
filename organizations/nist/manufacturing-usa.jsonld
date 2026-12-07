@@ -1,0 +1,56 @@
+{
+  "@context": "https://commonprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/nist/manufacturing-usa",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "Manufacturing USA",
+        "@language": "en"
+      },
+      "type": "group"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/orgs/nist"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "nist-unit-name",
+      "notation": "Manufacturing USA"
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Major Program",
+    "shared": "program",
+    "duration": "time-bound",
+    "scheme": "nist"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "validity": {
+        "@type": "Validity",
+        "validFrom": "2026-12-06T07:38:38Z"
+      },
+      "certainty": "inferred"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "nist-itl",
+      "page": "https://www.nist.gov/itl",
+      "at": "2026-12-06T07:38:38Z",
+      "sha256": "6243c85fe1246e5db726ee0448054c11250b1f487b8bcf34920ffe6c670fb8ad"
+    },
+    {
+      "@type": "Source",
+      "feed": "org-units-research nist.md",
+      "at": "2026-12-05"
+    }
+  ]
+}

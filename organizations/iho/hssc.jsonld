@@ -1,0 +1,61 @@
+{
+  "@context": "https://commonprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/iho/hssc",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "Hydrographic Services and Standards Committee",
+        "@language": "en"
+      },
+      "abbrevName": {
+        "@value": "HSSC",
+        "@language": "en"
+      },
+      "description": {
+        "@value": "The HSSC is in charge of promoting and coordinating the development of standards, specifications and guidelines for official products and services to meet the requirements of mariners and other users of hydrographic information. Its range of activities, i.e. IHO WP Programme 2, focuses on the implementation of the strategic direction of developing, improving, promulgating and promoting clear, uniform, global hydrographic standards.",
+        "@language": "en"
+      },
+      "type": "group"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/orgs/iho"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "iho-abbreviation",
+      "notation": "HSSC"
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Hydrographic Services and Standards Committee",
+    "shared": "standards-committee",
+    "duration": "standing",
+    "scheme": "iho"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "certainty": "inferred"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "iho-web",
+      "page": "https://iho.int/en/hssc",
+      "at": "2026-12-06T07:32:38Z",
+      "sha256": "ecd1a7f344e1bb413194e6133d416fd006c263bc70695eabd4c0871c82d57042"
+    },
+    {
+      "@type": "Source",
+      "feed": "org-units-research iho.md",
+      "page": "https://github.com/relaton/relaton-iho/blob/main/lib/relaton_iho/eg.yml",
+      "at": "2026-12-05"
+    }
+  ]
+}

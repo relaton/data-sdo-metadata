@@ -1,0 +1,55 @@
+{
+  "@context": "https://commonprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/bipm/wg-ms",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "Working Group of Member State Representatives",
+        "@language": "en"
+      },
+      "abbrevName": {
+        "@value": "WG-MS",
+        "@language": "en"
+      },
+      "type": "group"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/units/bipm/cgpm"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "bipm-abbreviation",
+      "notation": "WG-MS"
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "CGPM Working Group",
+    "shared": "working-group",
+    "duration": "time-bound",
+    "scheme": "bipm"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "validity": {
+        "@type": "Validity",
+        "validFrom": "2026-12-06T07:40:12Z"
+      },
+      "certainty": "inferred"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "bipm-cgpm",
+      "page": "https://www.bipm.org/en/committees/cg/cgpm",
+      "at": "2026-12-06T07:40:12Z",
+      "sha256": "fba428fca879c16a9020b1fb35b6a1c983f2ec3a890060703a39ce4485fb94a3"
+    }
+  ]
+}

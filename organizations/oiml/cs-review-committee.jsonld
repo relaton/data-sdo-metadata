@@ -1,0 +1,44 @@
+{
+  "@context": "https://commonprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/oiml/cs-review-committee",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "OIML-CS Review Committee",
+        "@language": "en"
+      },
+      "type": "group"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/units/oiml/cs-mc"
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "OIML-CS Review Committee",
+    "shared": "subcommittee",
+    "duration": "standing",
+    "scheme": "oiml"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "validity": {
+        "@type": "Validity",
+        "validFrom": "2026-12-06T07:47:10Z"
+      },
+      "certainty": "inferred"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "oiml-cs-management-structure",
+      "page": "https://www.oiml.org/en/oiml-cs/management-structure",
+      "at": "2026-12-06T07:47:10Z",
+      "sha256": "728064a095eec6b4557ecde3191ed050c1b350e289cdc63dd68b75ecfa0c52c8"
+    }
+  ]
+}

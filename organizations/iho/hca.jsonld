@@ -1,0 +1,58 @@
+{
+  "@context": "https://commonprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/iho/hca",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "IHO Hydrographic Commission on Antarctica",
+        "@language": "en"
+      },
+      "abbrevName": {
+        "@value": "HCA",
+        "@language": "en"
+      },
+      "type": "group"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/units/iho/ircc"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "iho-abbreviation",
+      "notation": "HCA"
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Hydrographic Commission on Antarctica",
+    "shared": "regional-commission",
+    "duration": "standing",
+    "scheme": "iho"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "certainty": "inferred"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "iho-web",
+      "page": "https://iho.int/en/hca",
+      "at": "2026-12-06T07:40:03Z",
+      "sha256": "01d143d58a3b9596cd5b442b62c74fe6299b0ed06994a5e3684a2056da82812a"
+    },
+    {
+      "@type": "Source",
+      "feed": "iho-web",
+      "page": "https://iho.int/en/ircc",
+      "at": "2026-12-06T07:32:36Z",
+      "sha256": "af8d1f96c101cc7e9894d898ac30aee23355314cfbb905f784e8cd89c345a22c"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "@context": "https://commonprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/cie/general-assembly",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "General Assembly",
+        "@language": "en"
+      },
+      "description": {
+        "@value": "The affairs of the CIE are discussed and decided by the General Assembly, consisting of the Presidents of the National Committees. The General Assembly meets at least every four years during the Quadrennial Sessions of the CIE but usually also holds a Midterm Meeting between the Sessions. During the Session the General Assembly meets to review and discuss the administrative and technical affairs of the CIE, make plans for the future, and elect the officers for the coming quadrennium.",
+        "@language": "en"
+      },
+      "type": "division"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/orgs/cie"
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "General Assembly",
+    "shared": "general-assembly",
+    "duration": "standing",
+    "scheme": "cie"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "certainty": "inferred"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "cie-web",
+      "page": "https://www.cie.co.at/about-cie/how-it-organized",
+      "at": "2026-12-06T07:44:41Z",
+      "sha256": "d2001141bc7c76beca5f0ba516c9c88c1a9b38219d6a1d6fe6a07443c2eb820a"
+    }
+  ]
+}

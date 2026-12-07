@@ -1,0 +1,55 @@
+{
+  "@context": "https://commonprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/bipm/ec",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "Election Commission",
+        "@language": "en"
+      },
+      "abbrevName": {
+        "@value": "EC",
+        "@language": "en"
+      },
+      "type": "division"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/units/bipm/cgpm"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "bipm-abbreviation",
+      "notation": "EC"
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Election Commission",
+    "shared": "committee",
+    "duration": "standing",
+    "scheme": "bipm"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "validity": {
+        "@type": "Validity",
+        "validFrom": "2026-12-06T07:40:12Z"
+      },
+      "certainty": "inferred"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "bipm-cgpm",
+      "page": "https://www.bipm.org/en/committees/cg/cgpm",
+      "at": "2026-12-06T07:40:12Z",
+      "sha256": "fba428fca879c16a9020b1fb35b6a1c983f2ec3a890060703a39ce4485fb94a3"
+    }
+  ]
+}

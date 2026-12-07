@@ -1,0 +1,58 @@
+{
+  "@context": "https://commonprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/iso/52012",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": [
+        {
+          "@value": "Respiratory devices and related equipment used for patient care",
+          "@language": "en"
+        },
+        {
+          "@value": "Appareils respiratoires et équipements connexes utilisés pour les soins aux patients",
+          "@language": "fr"
+        }
+      ],
+      "type": "group"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/units/iso/51984"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "iso-reference",
+      "notation": "ISO/TC 121/SC 3",
+      "canonical": true
+    },
+    {
+      "@type": "Identifier",
+      "scheme": "iso-id",
+      "notation": "52012"
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Subcommittee",
+    "shared": "subcommittee",
+    "duration": "standing",
+    "scheme": "iso"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "certainty": "stated"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "iso-open-data",
+      "at": "2026-12-06T04:38:51Z",
+      "sha256": "07707787ba0426efcdb5f193a727361f154ca395b1b63c474ec41c925d099348"
+    }
+  ]
+}

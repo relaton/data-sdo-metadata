@@ -1,0 +1,54 @@
+{
+  "@context": "https://commonprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/nist/office-of-weights-and-measures",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "Office of Weights and Measures",
+        "@language": "en"
+      },
+      "type": "group"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/orgs/nist"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "nist-path",
+      "notation": "pml/owm"
+    },
+    {
+      "@type": "Identifier",
+      "scheme": "nist-unit-name",
+      "notation": "Office of Weights and Measures"
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Office",
+    "shared": "office",
+    "duration": "standing",
+    "scheme": "nist"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "validity": {
+        "@type": "Validity",
+        "validFrom": "2026-12-05"
+      },
+      "certainty": "inferred"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "org-units-research nist.md",
+      "at": "2026-12-05"
+    }
+  ]
+}

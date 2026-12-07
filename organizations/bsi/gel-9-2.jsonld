@@ -1,0 +1,66 @@
+{
+  "@context": "https://commonprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/bsi/gel-9-2",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "Railway Electrotechnical Applications - Rolling stock",
+        "@language": "en"
+      },
+      "description": {
+        "@value": "Under the direction of GEL/9, is responsible for the UK input to CLC/SC 9XB and IEC/TC 9 for standards relating to all electromechanical equipment used on rolling stock, excluding electronic control and power electronics.",
+        "@language": "en"
+      },
+      "type": "group"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/units/bsi/gel-9"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "bsi-committee-reference",
+      "notation": "GEL/9/2",
+      "canonical": true
+    },
+    {
+      "@type": "Identifier",
+      "scheme": "bsi-portal-id",
+      "notation": "50002309"
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Subcommittee / lower tier",
+    "shared": "subcommittee",
+    "duration": "standing",
+    "scheme": "bsi"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "validity": {
+        "@type": "Validity",
+        "validFrom": "2026-12-06T07:34:58Z"
+      },
+      "certainty": "inferred"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "bsi-standardsdevelopment-committee-page",
+      "page": "https://standardsdevelopment.bsigroup.com/committees/50002309",
+      "at": "2026-12-06T07:34:58Z",
+      "sha256": "f61dbce6442485564434979bff44930dcdf612c061d9af83a9d4784c18e50130"
+    },
+    {
+      "@type": "Source",
+      "feed": "org-units-research bsi.md",
+      "at": "2026-12-05"
+    }
+  ]
+}

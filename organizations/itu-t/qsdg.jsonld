@@ -1,0 +1,77 @@
+{
+  "@context": "https://commonprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/itu-t/qsdg",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "Quality of Service Development Group",
+        "@language": "en"
+      },
+      "abbrevName": {
+        "@value": "QSDG",
+        "@language": "en"
+      },
+      "type": "group",
+      "validity": {
+        "@type": "Validity",
+        "validFrom": "2025",
+        "validTo": "2028"
+      }
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/units/itu-t/sg12"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "notation": "QSDG"
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "QSDG",
+    "shared": "working-group",
+    "duration": "time-bound",
+    "scheme": "itu"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "validity": {
+        "@type": "Validity",
+        "validFrom": "2022",
+        "validTo": "2024"
+      },
+      "certainty": "stated"
+    },
+    {
+      "@type": "Status",
+      "value": "active",
+      "validity": {
+        "@type": "Validity",
+        "validFrom": "2025",
+        "validTo": "2028"
+      },
+      "certainty": "stated"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "itu-list-sgstructure",
+      "page": "https://www.itu.int/net4/ITU-T/lists/sgstructure.aspx?Group=12&Period=18",
+      "at": "2026-12-07T03:02:34Z",
+      "sha256": "ca331f22e11f34947b79a1f258b09b781b77477cc97a4835e1abd4f1179ec9b6"
+    },
+    {
+      "@type": "Source",
+      "feed": "itu-list-sgstructure",
+      "page": "https://www.itu.int/net4/ITU-T/lists/sgstructure.aspx?Group=12&Period=17",
+      "at": "2026-12-07T03:02:34Z",
+      "sha256": "0c20ca6fa332c12163d900067449d38eb888f3db59b7e3c0b827382be5b2e1c9"
+    }
+  ]
+}

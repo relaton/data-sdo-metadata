@@ -1,0 +1,69 @@
+{
+  "@context": "https://commonprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/wmo/infcom",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": [
+        {
+          "@value": "Commission for Observation, Infrastructure and Information Systems",
+          "@language": "en"
+        },
+        {
+          "@value": "Infrastructure Commission",
+          "@language": "en"
+        }
+      ],
+      "abbrevName": {
+        "@value": "INFCOM",
+        "@language": "en"
+      },
+      "description": {
+        "@value": "INFCOM is one of WMO's two technical commissions. It develops and oversees globally coordinated systems for observing, processing, and exchanging Earth system data across weather, climate, water, and related environmental domains, ensuring interoperability through common standards, supporting data quality and information management, and advancing technological innovation via its standing committees on observing systems, instrumentation, data processing, and information management.",
+        "@language": "en"
+      },
+      "type": "group"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/units/wmo/congress"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "wmo-abbreviation",
+      "notation": "INFCOM",
+      "canonical": true
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Technical Commission",
+    "shared": "technical-committee",
+    "duration": "standing",
+    "scheme": "wmo"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "certainty": "inferred"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "wmo-web",
+      "page": "https://community.wmo.int/site/knowledge-hub/governance/infcom",
+      "at": "2026-12-06T07:44:08Z",
+      "sha256": "c2e891f48225658fd8d6ef3ab713a11104b797cdba481e133e8ba5513c1c435a"
+    },
+    {
+      "@type": "Source",
+      "feed": "wmo-web",
+      "page": "https://wmo.int/main-bodies/infrastructure-commission-infcom",
+      "at": "2026-12-06T07:44:02Z",
+      "sha256": "7885fe570279bf8ee3846b5003271bd953a815d6a4c4925849b3b2861889c3ea"
+    }
+  ]
+}

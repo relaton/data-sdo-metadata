@@ -1,0 +1,61 @@
+{
+  "@context": "https://commonprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/itu-t/q2-21",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "Multimedia framework for digital health applications",
+        "@language": "en"
+      },
+      "abbrevName": {
+        "@value": "Q2/21",
+        "@language": "en"
+      },
+      "type": "group",
+      "validity": {
+        "@type": "Validity",
+        "validFrom": "2025",
+        "validTo": "2028"
+      }
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/units/itu-t/wp2-21"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "itu-t-q",
+      "notation": "Q2/21"
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Q",
+    "shared": "question",
+    "duration": "time-bound",
+    "scheme": "itu"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "validity": {
+        "@type": "Validity",
+        "validFrom": "2025",
+        "validTo": "2028"
+      },
+      "certainty": "stated"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "itu-list-sgstructure",
+      "page": "https://www.itu.int/net4/ITU-T/lists/sgstructure.aspx?Group=21&Period=18",
+      "at": "2026-12-07T03:02:34Z",
+      "sha256": "9bfa231ebe85fde7c2d7af19d859a05156fe9e30f6e757adfe49242e00b5ff29"
+    }
+  ]
+}

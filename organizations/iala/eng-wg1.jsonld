@@ -1,0 +1,52 @@
+{
+  "@context": "https://commonprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/iala/eng-wg1",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "Physical AtoN",
+        "@language": "en"
+      },
+      "abbrevName": {
+        "@value": "WG1",
+        "@language": "en"
+      },
+      "type": "group"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/units/iala/eng"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "iala-working-group",
+      "notation": "ENG/WG1",
+      "canonical": false
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Working Group",
+    "shared": "working-group",
+    "duration": "standing",
+    "scheme": "iala"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "certainty": "inferred"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "iala-web",
+      "page": "https://www.iala.int/about-iala/committees/eng",
+      "at": "2026-12-06T07:43:40Z",
+      "sha256": "47e7021bee56f83f912f19df9b835910572398ea8f61bfd605f868d13671d521"
+    }
+  ]
+}

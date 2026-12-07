@@ -1,0 +1,55 @@
+{
+  "@context": "https://commonprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/iho/ircc",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "Inter-Regional Coordination Committee",
+        "@language": "en"
+      },
+      "abbrevName": {
+        "@value": "IRCC",
+        "@language": "en"
+      },
+      "description": {
+        "@value": "The Inter-Regional Coordination Committee (Programme 3 of the IHO Work Programme) is the steering committee of the IHO for inter-regional coordination and support. It supervises the IHO Capacity Development Strategy, promotes the wider use and collection of marine data and is responsible for the policy matters related to the Worldwide Electronic Navigational Chart Database (WEND), unless otherwise instructed by the Council.",
+        "@language": "en"
+      },
+      "type": "group"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/orgs/iho"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "iho-abbreviation",
+      "notation": "IRCC"
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Inter-Regional Coordination Committee",
+    "shared": "coordination-committee",
+    "duration": "standing",
+    "scheme": "iho"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "certainty": "inferred"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "iho-web",
+      "page": "https://iho.int/en/ircc",
+      "at": "2026-12-06T07:32:36Z",
+      "sha256": "af8d1f96c101cc7e9894d898ac30aee23355314cfbb905f784e8cd89c345a22c"
+    }
+  ]
+}

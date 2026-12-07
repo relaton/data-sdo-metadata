@@ -1,0 +1,57 @@
+{
+  "@context": "https://commonprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/csa/strategic-steering-committee-on-health-care-technology-and-systems",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": [
+        {
+          "@value": "Strategic Steering Committee on Health Care Technology and Systems",
+          "@language": "en"
+        },
+        {
+          "@value": "Comité directeur stratégique sur la technologie des soins de santé",
+          "@language": "fr"
+        }
+      ],
+      "type": "division"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/orgs/csa"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "csa-committee-name",
+      "notation": "Strategic Steering Committee on Health Care Technology and Systems"
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Strategic Steering Committee",
+    "shared": "steering-committee",
+    "duration": "standing",
+    "scheme": "csa"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "validity": {
+        "@type": "Validity",
+        "validFrom": "2026-12-06T07:52:08Z"
+      },
+      "certainty": "inferred"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "csa-scc-standardsdb-record",
+      "page": "https://scc-ccn.ca/standardsdb/standards/4027804",
+      "at": "2026-12-06T07:52:08Z",
+      "sha256": "aa8f637ca2d2ba0e8b97a871ba5a6371631acbbd4d3da26650027c1a5f1389b0"
+    }
+  ]
+}

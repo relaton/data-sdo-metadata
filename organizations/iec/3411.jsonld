@@ -1,0 +1,58 @@
+{
+  "@context": "https://commonprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/iec/3411",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "Telecommunications and information exchange between systems",
+        "@language": "en"
+      },
+      "type": "group"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/units/iec/3387"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "iec-reference",
+      "notation": "ISO/IEC JTC 1/SC 6",
+      "canonical": true
+    },
+    {
+      "@type": "Identifier",
+      "scheme": "iso-reference",
+      "notation": "ISO/IEC JTC 1/SC 6"
+    },
+    {
+      "@type": "Identifier",
+      "scheme": "iec-org-id",
+      "notation": "3411"
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Subcommittee",
+    "shared": "subcommittee",
+    "duration": "standing",
+    "scheme": "iec"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "certainty": "stated"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "iec-committee-list",
+      "page": "https://www.iec.ch/technical-committees-and-subcommittees",
+      "at": "2026-12-06T06:33:34Z",
+      "sha256": "2a138241657bf89733eb3bd42723a8fb792ef02d26a3acecf185010ade53c777"
+    }
+  ]
+}

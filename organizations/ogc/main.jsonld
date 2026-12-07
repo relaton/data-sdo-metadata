@@ -1,0 +1,17 @@
+{
+  "@context": "https://commonprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/orgs/ogc",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": "Open Geospatial Consortium",
+      "type": "standards-body",
+      "contacts": [
+        {
+          "@type": "Website",
+          "uri": "https://www.ogc.org"
+        }
+      ]
+    }
+  ]
+}

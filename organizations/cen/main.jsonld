@@ -1,0 +1,17 @@
+{
+  "@context": "https://commonprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/orgs/cen",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": "CEN",
+      "type": "standards-body",
+      "contacts": [
+        {
+          "@type": "Website",
+          "uri": "https://www.cencenelec.eu"
+        }
+      ]
+    }
+  ]
+}

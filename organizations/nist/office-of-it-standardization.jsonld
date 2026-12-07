@@ -1,0 +1,56 @@
+{
+  "@context": "https://commonprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/nist/office-of-it-standardization",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "Office of IT Standardization",
+        "@language": "en"
+      },
+      "type": "group"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/units/nist/information-technology-laboratory"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "nist-unit-name",
+      "notation": "Office of IT Standardization"
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Office",
+    "shared": "office",
+    "duration": "standing",
+    "scheme": "nist"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "validity": {
+        "@type": "Validity",
+        "validFrom": "2026-12-06T07:38:39Z"
+      },
+      "certainty": "inferred"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "nist-itl-leadership",
+      "page": "https://www.nist.gov/itl/about-itl/itl-leadership",
+      "at": "2026-12-06T07:38:39Z",
+      "sha256": "abd7e0d515124f39ea8a917272d69c84001ee04db0f2f65f224b4cdadb3f0478"
+    },
+    {
+      "@type": "Source",
+      "feed": "org-units-research nist.md",
+      "at": "2026-12-05"
+    }
+  ]
+}

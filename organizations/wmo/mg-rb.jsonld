@@ -1,0 +1,40 @@
+{
+  "@context": "https://commonprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/wmo/mg-rb",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "Research Board Management Group",
+        "@language": "en"
+      },
+      "type": "division"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/units/wmo/research-board"
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Management Group",
+    "shared": "management-group",
+    "duration": "standing",
+    "scheme": "wmo"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "certainty": "inferred"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "wmo-web",
+      "page": "https://community.wmo.int/site/knowledge-hub/governance/research-board",
+      "at": "2026-12-06T07:44:15Z",
+      "sha256": "743e5f87040b9f122660d4ca619a214894563f8a8aca488b835997841a1ec2a7"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "@context": "https://commonprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/iso/270590",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": [
+        {
+          "@value": "Geosynthetics",
+          "@language": "en"
+        },
+        {
+          "@value": "Produits géosynthétiques",
+          "@language": "fr"
+        }
+      ],
+      "type": "group"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/orgs/iso"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "iso-reference",
+      "notation": "ISO/TC 221",
+      "canonical": true
+    },
+    {
+      "@type": "Identifier",
+      "scheme": "iso-id",
+      "notation": "270590"
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Technical committee",
+    "shared": "technical-committee",
+    "duration": "standing",
+    "scheme": "iso"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "certainty": "stated"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "iso-open-data",
+      "at": "2026-12-06T04:38:51Z",
+      "sha256": "07707787ba0426efcdb5f193a727361f154ca395b1b63c474ec41c925d099348"
+    }
+  ]
+}

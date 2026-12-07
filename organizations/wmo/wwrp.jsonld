@@ -1,0 +1,51 @@
+{
+  "@context": "https://commonprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/wmo/wwrp",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "World Weather Research Programme",
+        "@language": "en"
+      },
+      "abbrevName": {
+        "@value": "WWRP",
+        "@language": "en"
+      },
+      "type": "group"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/units/wmo/research-board"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "wmo-abbreviation",
+      "notation": "WWRP"
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Affiliated Research Programme",
+    "shared": "program",
+    "duration": "standing",
+    "scheme": "wmo"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "certainty": "inferred"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "wmo-web",
+      "page": "https://community.wmo.int/site/knowledge-hub/governance/research-board",
+      "at": "2026-12-06T07:44:15Z",
+      "sha256": "743e5f87040b9f122660d4ca619a214894563f8a8aca488b835997841a1ec2a7"
+    }
+  ]
+}

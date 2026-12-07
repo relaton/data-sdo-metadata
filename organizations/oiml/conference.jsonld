@@ -1,0 +1,51 @@
+{
+  "@context": "https://commonprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/oiml/conference",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "International Conference on Legal Metrology",
+        "@language": "en"
+      },
+      "type": "division"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/orgs/oiml"
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "International Conference on Legal Metrology",
+    "shared": "general-assembly",
+    "duration": "standing",
+    "scheme": "oiml"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "validity": {
+        "@type": "Validity",
+        "validFrom": "2026-12-06T07:47:07Z"
+      },
+      "certainty": "inferred"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "oiml-structure",
+      "page": "https://www.oiml.org/en/structure",
+      "at": "2026-12-06T07:46:52Z",
+      "sha256": "65f2ee562a499ecfb64a6bd4ee62f4afd8f13d4917d9e404c3849406e77f906c"
+    },
+    {
+      "@type": "Source",
+      "feed": "oiml-structure-conference",
+      "page": "https://www.oiml.org/en/structure/conference",
+      "at": "2026-12-06T07:47:07Z",
+      "sha256": "c1c956076af3b8f06b51b2e56571517de6c1bba17ff3a520a3c409e21ef482b4"
+    }
+  ]
+}

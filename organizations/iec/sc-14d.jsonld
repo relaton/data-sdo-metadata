@@ -1,0 +1,48 @@
+{
+  "@context": "https://commonprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/iec/sc-14d",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "Small power transformers and reactors and special transformers and reactors",
+        "@language": "en"
+      },
+      "type": "group"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/units/iec/1224"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "iec-reference",
+      "notation": "SC 14D",
+      "canonical": true
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Subcommittee",
+    "shared": "subcommittee",
+    "duration": "standing",
+    "scheme": "iec"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "concluded",
+      "certainty": "stated"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "iec-committee-list",
+      "page": "https://www.iec.ch/technical-committees-and-subcommittees",
+      "at": "2026-12-06T06:33:34Z",
+      "sha256": "2a138241657bf89733eb3bd42723a8fb792ef02d26a3acecf185010ade53c777"
+    }
+  ]
+}

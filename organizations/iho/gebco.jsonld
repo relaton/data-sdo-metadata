@@ -1,0 +1,69 @@
+{
+  "@context": "https://commonprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/iho/gebco",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "Joint IHO-IOC Guiding Committee for the General Bathymetric Chart of the Oceans",
+        "@language": "en"
+      },
+      "abbrevName": {
+        "@value": "GEBCO",
+        "@language": "en"
+      },
+      "description": {
+        "@value": "The Joint IHO-IOC Guiding Committee for the General Bathymetric Chart of the Oceans (GEBCO) guides the GEBCO Programme, an IHO and IOC joint Programme that since 1903 has been collecting bathymetric data and mapping the Earth's oceans. It comprises 5 representatives from the IHO Member States and 5 representatives from the IOC Member States.",
+        "@language": "en"
+      },
+      "type": "division"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/units/iho/ircc"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "iho-abbreviation",
+      "notation": "GEBCO",
+      "canonical": true
+    },
+    {
+      "@type": "Identifier",
+      "scheme": "iho-abbreviation",
+      "notation": "GGC",
+      "canonical": false
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Board / Guiding Committee",
+    "shared": "board",
+    "duration": "standing",
+    "scheme": "iho"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "certainty": "inferred"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "iho-web",
+      "page": "https://iho.int/en/gebco",
+      "at": "2026-12-06T07:40:19Z",
+      "sha256": "78b1bb504d8589624c3c24a1d300e8d8ea434dfa3df452197c1ca59bf67d2aa2"
+    },
+    {
+      "@type": "Source",
+      "feed": "iho-web",
+      "page": "https://iho.int/en/ircc",
+      "at": "2026-12-06T07:32:36Z",
+      "sha256": "af8d1f96c101cc7e9894d898ac30aee23355314cfbb905f784e8cd89c345a22c"
+    }
+  ]
+}

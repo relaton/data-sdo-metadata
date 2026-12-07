@@ -1,0 +1,61 @@
+{
+  "@context": "https://commonprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/itu-r/wp-3j",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "Fundamentals of radio-wave propagation in non-ionized media",
+        "@language": "en"
+      },
+      "abbrevName": {
+        "@value": "WP 3J",
+        "@language": "en"
+      },
+      "type": "group",
+      "validity": {
+        "@type": "Validity",
+        "validFrom": "2023",
+        "validTo": "2027"
+      }
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/units/itu-r/sg3"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "itu-r-wp",
+      "notation": "WP 3J"
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Working Party",
+    "shared": "working-party",
+    "duration": "period-bound",
+    "scheme": "itu"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "validity": {
+        "@type": "Validity",
+        "validFrom": "2023",
+        "validTo": "2027"
+      },
+      "certainty": "stated"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "itu-r-studygroups",
+      "page": "https://www.itu.int/en/ITU-R/study-groups/rsg3",
+      "at": "2026-12-07T15:28:22Z",
+      "sha256": "67f0264654dfb44ecc0a73feded2b57e6ce0bbc771aba3898d4825e73a17e117"
+    }
+  ]
+}

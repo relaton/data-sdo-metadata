@@ -1,0 +1,43 @@
+{
+  "@context": "https://commonprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/iho/scufn",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": "SCUFN",
+      "type": "division"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/units/iho/gebco"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "iho-abbreviation",
+      "notation": "SCUFN"
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Board / Guiding Committee",
+    "shared": "board",
+    "duration": "standing",
+    "scheme": "iho"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "certainty": "inferred"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "org-units-research iho.md",
+      "page": "https://github.com/relaton/relaton-iho/blob/main/lib/relaton_iho/eg.yml",
+      "at": "2026-12-05"
+    }
+  ]
+}

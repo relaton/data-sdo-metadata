@@ -1,0 +1,17 @@
+{
+  "@context": "https://commonprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/orgs/bsi",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": "BSI",
+      "type": "standards-body",
+      "contacts": [
+        {
+          "@type": "Website",
+          "uri": "https://www.bsigroup.com"
+        }
+      ]
+    }
+  ]
+}

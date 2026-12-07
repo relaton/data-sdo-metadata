@@ -1,0 +1,73 @@
+{
+  "@context": "https://commonprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/ogc/ogc-api-common-swg-ogc-api-common",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "OGC API – Common SWG (OGC API-Common)",
+        "@language": "en"
+      },
+      "description": {
+        "@value": "OGC API",
+        "@language": "en"
+      },
+      "type": "group"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/orgs/ogc/tc"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "ogc-slug",
+      "notation": "ogc-api-common-swg-ogc-api-common",
+      "canonical": true
+    },
+    {
+      "@type": "Identifier",
+      "scheme": "ogc-wg-abbrev",
+      "notation": "OGC API-Common"
+    },
+    {
+      "@type": "Identifier",
+      "scheme": "ogc-rest-id",
+      "notation": "19875"
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Standards Working Group",
+    "shared": "standards-working-group",
+    "duration": "standing",
+    "scheme": "ogc"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "validity": {
+        "@type": "Validity",
+        "validFrom": "2026-12-06T06:28:04Z"
+      },
+      "certainty": "inferred"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "ogc-rest-swg",
+      "page": "https://www.ogc.org/wp-json/wp/v2/standards-working-gr",
+      "at": "2026-12-06T06:28:04Z",
+      "sha256": "a4102e73e396679c23e322b8d5d1ea8908975e716ec2e27074dc116366e5d7d2"
+    },
+    {
+      "@type": "Source",
+      "feed": "ogc-rest-swg-area",
+      "page": "https://www.ogc.org/wp-json/wp/v2/standards-working-groups-tag",
+      "at": "2026-12-06T06:28:04Z",
+      "sha256": "2f8c361defd932313a9326033a9a3bd3191c893a1af267f7566bafc33b3a5c2d"
+    }
+  ]
+}

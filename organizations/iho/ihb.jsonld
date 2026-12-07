@@ -1,0 +1,63 @@
+{
+  "@context": "https://commonprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/iho/ihb",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": [
+        {
+          "@value": "IHO Secretariat",
+          "@language": "en"
+        },
+        {
+          "@value": "International Hydrography Bureau",
+          "@language": "en"
+        }
+      ],
+      "abbrevName": {
+        "@value": "IHB",
+        "@language": "en"
+      },
+      "type": "division"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/orgs/iho"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "iho-abbreviation",
+      "notation": "IHB"
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Bureau",
+    "shared": "secretariat",
+    "duration": "standing",
+    "scheme": "iho"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "certainty": "inferred"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "iho-web",
+      "page": "https://iho.int/en/iho-secretariat",
+      "at": "2026-12-06T07:40:45Z",
+      "sha256": "42e7934b218a444ba2aa44cbf9d1eef85faa5770fe0288fe868ef39a5a33b136"
+    },
+    {
+      "@type": "Source",
+      "feed": "org-units-research iho.md",
+      "page": "https://github.com/relaton/relaton-iho/blob/main/lib/relaton_iho/eg.yml",
+      "at": "2026-12-05"
+    }
+  ]
+}

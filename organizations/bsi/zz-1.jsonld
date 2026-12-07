@@ -1,0 +1,66 @@
+{
+  "@context": "https://commonprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/bsi/zz-1",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "Generic committee reference used for BSI Standards Solutions projects",
+        "@language": "en"
+      },
+      "description": {
+        "@value": "Generic committee reference used for BSI Standards Solutions projects",
+        "@language": "en"
+      },
+      "type": "division"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/orgs/bsi"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "bsi-committee-reference",
+      "notation": "ZZ/1",
+      "canonical": true
+    },
+    {
+      "@type": "Identifier",
+      "scheme": "bsi-portal-id",
+      "notation": "50079215"
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Generic committee reference",
+    "shared": "committee",
+    "duration": "standing",
+    "scheme": "bsi"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "validity": {
+        "@type": "Validity",
+        "validFrom": "2026-12-06T07:35:04Z"
+      },
+      "certainty": "inferred"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "bsi-standardsdevelopment-committee-page",
+      "page": "https://standardsdevelopment.bsigroup.com/committees/50079215",
+      "at": "2026-12-06T07:35:04Z",
+      "sha256": "46bff7ba75b652148232da3af258000def2e3dbb797d7d6d04fa28953d765281"
+    },
+    {
+      "@type": "Source",
+      "feed": "org-units-research bsi.md",
+      "at": "2026-12-05"
+    }
+  ]
+}

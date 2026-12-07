@@ -1,0 +1,59 @@
+{
+  "@context": "https://commonprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/calconnect/tc-timezone",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": "TC-TIMEZONE",
+      "description": {
+        "@value": "TC-TIMEZONE was chartered to develop problem statements and recommendations for VTIMEZONE and recommendations for a TIMEZONE Registry and TIMEZONE service. During the course of TC-TIMEZONE’s initial work, the proposal for and adoption of Extended Daylight Savings Time by the United States Congress led to the formation of the DST Ad Hoc Committee within. After TC-TIMEZONE finished its original scope of work and closed, the DST Ad Hoc continued with its work of reporting on the implications of EDST and links, advisories and changes for organizations affected by EDST. The work of the DST Ad Hoc is reported as part of TC-TIMEZONE.",
+        "@language": "en"
+      },
+      "type": "group"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/units/calconnect/tcc"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "calconnect",
+      "notation": "TC-TIMEZONE",
+      "canonical": true
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Technical Committee",
+    "shared": "technical-committee",
+    "duration": "time-bound",
+    "scheme": "calconnect"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "concluded",
+      "validity": {
+        "@type": "Validity",
+        "validFrom": "2016-04"
+      },
+      "certainty": "stated"
+    }
+  ],
+  "relaton:dissolvedOn": "2016-04",
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "calconnect-closed-tcs-page",
+      "page": "https://www.calconnect.org/about/technical-committees/closed-tcs/",
+      "at": "2026-12-06T07:53:52Z",
+      "sha256": "2c901cab12afc5c59732970148e5b3f0a8748e0cfaf30f483af9795898b86bff"
+    },
+    {
+      "@type": "Source",
+      "feed": "org-units-research calconnect.md",
+      "at": "2026-12-05"
+    }
+  ]
+}
