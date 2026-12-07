@@ -2,8 +2,8 @@
   "@context": "https://relaton.org/jsonld/manifest",
   "@id": "https://relaton.org/manifest",
   "generated_by": {
-    "relaton": "3.1.27",
-    "at": "2026-12-07T15:33:50Z"
+    "relaton": "3.1.29",
+    "at": "2026-12-07T15:53:59Z"
   },
   "documents": 4515,
   "directories": [

@@ -64,7 +64,7 @@ The previous form of this data — the vCard 4.0 records in `input.vcf` and the 
 
 == How the data is produced
 
-The pipeline has five stages, each a task of the `relaton` gem run against this repository's checkout. A directory of any other organizations is built by the same five stages.
+The pipeline has five stages, each a task of the `relaton` repository's Rakefile, which carries out the gem's code, run against this repository's checkout. A directory of any other organizations is built by the same five stages.
 
 === Read what the body publishes
 
