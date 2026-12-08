@@ -1,12 +1,12 @@
-= Standards bodies and their organizational units, as Common Profile resources
+= Standards bodies and their organizational units, as vProfile resources
 
-This repository is a directory of the standards bodies and of the organizational units they constitute — the technical committees, subcommittees, working groups, study groups, advisory groups and boards that develop standards — held as resources of the _Common Profile_ (CalConnect CC/WD 36031), the reference model for directories of persons and organizations that succeeds vCard 4.0. Each resource is one JSON-LD document. A consumer resolves any organization by its identifier, reads what it is called and how it presents itself at a given date, the organizations it is a part of, its status and its history, and the source every fact was read from.
+This repository is a directory of the standards bodies and of the organizational units they constitute — the technical committees, subcommittees, working groups, study groups, advisory groups and boards that develop standards — held as resources of the _vProfile_ (CalConnect CC/WD 36031), the reference model for directories of persons and organizations that succeeds vCard 4.0. Each resource is one JSON-LD document. A consumer resolves any organization by its identifier, reads what it is called and how it presents itself at a given date, the organizations it is a part of, its status and its history, and the source every fact was read from.
 
 The repository holds no software. The model, the parsers that read what each body publishes, the converters that write the documents here, and the validator are code of the `relaton` gem (https://github.com/relaton/relaton[relaton/relaton]), and this repository is the data that code produces and that people maintain. The sections below state how the whole pipeline works, so that another directory of organizations can be built the same way.
 
 == The model
 
-Every document is a resource of the Common Profile (https://github.com/CalConnect/cc-common-profile[CC/WD 36031]). The classes this directory holds are:
+Every document is a resource of the vProfile (https://github.com/CalConnect/cc-vprofile[CC/WD 36031]). The classes this directory holds are:
 
 * `Organization` — a standards body or one of its units. It carries its identifier, the information it presents itself with, the organizations it is a part of, the means of contacting it at present, and its memorable dates.
 * `OrganizationalInformation` — one period of the presentation of an organization: its name, legal name, abbreviation, description, type, logos, location, the means of contact of that period, and the `Validity` the information applies for. An organization that changes its name, its logo, its address or its means of contact opens a new entry and keeps the one before; the entry that applies at present is the first.
@@ -74,20 +74,20 @@ A body is read from what it publishes: the register it serves as a feed (ISO Ope
 
 The parsers of the gem, one per body, read the published feed and write a unit record per unit: `rake "org:parse:iso[,,iso]"`, `rake "org:parse:ietf[,,ietf]"`, `rake "org:parse:itu[,,itu-t]"`. A record states the unit's identifiers, its names, its kind, its status assignments with their certainty, its parents, its posts and members where the body states them, its events, and the source of every fact. A run that no longer states a unit keeps its record with a `conclusion` event and a `concluded` status, both with the certainty `inferred` and dated by the snapshot that first missed it; nothing a body states is ever rewritten by an inference.
 
-=== Convert the records into Common Profile documents
+=== Convert the records into vProfile documents
 
 Two converters write the documents held here:
 
-* `rake "cp:from-vcf[input.vcf,organizations]"` reads the vCard 4.0 records of the bodies and writes each body's `main.jsonld`: the names in every language the card states, the logo, the address and the means of contact, and the validity of the card's period as the `Validity` of its information entry. The identifier it mints is `https://relaton.org/orgs/<body>`, which is the identifier the unit records already state for their parent.
-* `rake "cp:from-register[<register>,organizations]"` reads a directory of unit records and writes one document per unit: the names and the abbreviations as the information of the first entry, the scope as the description, the type by the kind of the unit, the parents, and the extension members — the identifiers, the kind, the status, the successors and predecessors the events state, and the sources.
+* `rake "vprofile:from-vcf[input.vcf,organizations]"` reads the vCard 4.0 records of the bodies and writes each body's `main.jsonld`: the names in every language the card states, the logo, the address and the means of contact, and the validity of the card's period as the `Validity` of its information entry. The identifier it mints is `https://relaton.org/orgs/<body>`, which is the identifier the unit records already state for their parent.
+* `rake "vprofile:from-register[<register>,organizations]"` reads a directory of unit records and writes one document per unit: the names and the abbreviations as the information of the first entry, the scope as the description, the type by the kind of the unit, the parents, and the extension members — the identifiers, the kind, the status, the successors and predecessors the events state, and the sources.
 
 === State the snapshot
 
-`rake "cp:manifest[organizations]"` writes `organizations/MANIFEST.jsonld`: the documents each directory holds, the organizations among them, the feeds the documents cite and the latest time any of them was read, and the version of the gem that wrote the documents. A consumer pins a snapshot by it.
+`rake "vprofile:manifest[organizations]"` writes `organizations/MANIFEST.jsonld`: the documents each directory holds, the organizations among them, the feeds the documents cite and the latest time any of them was read, and the version of the gem that wrote the documents. A consumer pins a snapshot by it.
 
 === Validate
 
-Every document is validated against the model on every change: the cardinalities and the enumerations of the Common Profile, the identifiers unique across the directory, the `parent` graph free of cycles, and every reference resolving to a document the directory holds. A change that fails a check is not merged.
+Every document is validated against the model on every change: the cardinalities and the enumerations of the vProfile, the identifiers unique across the directory, the `parent` graph free of cycles, and every reference resolving to a document the directory holds. A change that fails a check is not merged.
 
 == How to change the data
 
@@ -97,7 +97,7 @@ Every document is validated against the model on every change: the cardinalities
 
 == How it is served
 
-The repository is served as it is: every document at its path with the content type `application/ld+json`, and the identifiers under `https://relaton.org/` resolving to the documents they name. The JSON-LD contexts the documents name are served by the programme that publishes the Common Profile, at `https://commonprofile.org/jsonld/profile/<class>` (https://github.com/CalConnect/cc-common-profile[CalConnect/cc-common-profile], under `jsonld/profile/`).
+The repository is served as it is: every document at its path with the content type `application/ld+json`, and the identifiers under `https://relaton.org/` resolving to the documents they name. The JSON-LD contexts the documents name are served by the programme that publishes the vProfile, at `https://vprofile.org/jsonld/profile/<class>` (https://github.com/CalConnect/cc-vprofile[CalConnect/cc-vprofile], under `jsonld/profile/`).
 
 == Provenance
 
