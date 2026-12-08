@@ -1,0 +1,14 @@
+{
+  "@context": "https://vprofile.org/jsonld/profile/personalName",
+  "@id": "https://relaton.org/persons/oiml/alex-winchester/name",
+  "completeName": "Alex Winchester",
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "oiml-cs-management-structure",
+      "page": "https://www.oiml.org/en/oiml-cs/management-structure",
+      "at": "2026-12-06T07:47:10Z",
+      "sha256": "728064a095eec6b4557ecde3191ed050c1b350e289cdc63dd68b75ecfa0c52c8"
+    }
+  ]
+}

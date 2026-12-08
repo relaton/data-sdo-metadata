@@ -1,0 +1,23 @@
+{
+  "@context": "https://vprofile.org/jsonld/profile/affiliation",
+  "@id": "https://relaton.org/persons/3gpp/meredith-john-m/affiliation/RAN5",
+  "roles": [
+    "https://relaton.org/persons/3gpp/meredith-john-m/affiliation/RAN5/secretary"
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "3gpp-groups-page",
+      "page": "https://www.3gpp.org/3gpp-groups/radio-access-networks-ran",
+      "at": "2026-12-06T06:17:19Z",
+      "sha256": "98ddefac7e4109ae87029e832afcce2ec9be4e2263380219ee793c1783ca97bb"
+    },
+    {
+      "@type": "Source",
+      "feed": "3gpp-officials-history",
+      "page": "https://www.3gpp.org/dynareport?code=TSG-WG--R5--officialsHistory.htm",
+      "at": "2026-12-06T06:17:19Z",
+      "sha256": "c40abef47da25b320191588c67f5d3d22132fcac1e53faeac12e13819b12682a"
+    }
+  ]
+}

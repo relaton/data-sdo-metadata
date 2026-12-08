@@ -1,0 +1,21 @@
+{
+  "@context": "https://vprofile.org/jsonld/profile/personalName",
+  "@id": "https://relaton.org/persons/iho/morocco/name",
+  "completeName": "Morocco",
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "iho-web",
+      "page": "https://iho.int/en/eastern-atlantic-hc",
+      "at": "2026-12-06T07:37:29Z",
+      "sha256": "7af94de789007921b40b43f0700544e28c69fd8c11c90d35a204f8afcb0d5057"
+    },
+    {
+      "@type": "Source",
+      "feed": "iho-web",
+      "page": "https://iho.int/en/rhcs",
+      "at": "2026-12-06T07:32:39Z",
+      "sha256": "62cebbcff6ab5d106e15d6e9e654b4fbb90f52e69046f0188b4358c4ce5058d1"
+    }
+  ]
+}

@@ -55,5 +55,87 @@
       "at": "2026-12-06T07:32:39Z",
       "sha256": "62cebbcff6ab5d106e15d6e9e654b4fbb90f52e69046f0188b4358c4ce5058d1"
     }
+  ],
+  "relaton:members": [
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "name": "Belgium"
+      },
+      "role": "member"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "name": "Denmark"
+      },
+      "role": "member"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "name": "France"
+      },
+      "role": "member"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "name": "Germany"
+      },
+      "role": "member"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "name": "Iceland"
+      },
+      "role": "member"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "name": "Ireland"
+      },
+      "role": "member"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "name": "Netherlands"
+      },
+      "role": "member"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "name": "Norway"
+      },
+      "role": "member"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "name": "Sweden"
+      },
+      "role": "member"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "name": "United Kingdom"
+      },
+      "role": "member"
+    }
   ]
 }

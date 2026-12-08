@@ -50,5 +50,13 @@
       "page": "https://www.oiml.org/en/oiml-cs/management-structure",
       "at": "2026-12-05"
     }
-  ]
+  ],
+  "relaton:charter": {
+    "@type": "Charter",
+    "document": {
+      "@type": "DocumentRef",
+      "ref": "https://www.oiml.org/en/oiml-cs/docs/oiml-cs-od-01-edition-5.pdf",
+      "identifier": "OD-01"
+    }
+  }
 }

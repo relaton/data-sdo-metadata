@@ -77,5 +77,16 @@
       "page": "https://github.com/relaton/relaton-iho/blob/main/lib/relaton_iho/eg.yml",
       "at": "2026-12-05"
     }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/iho",
+        "name": "International Hydrographic Organization",
+        "abbreviation": "IHO"
+      }
+    }
   ]
 }

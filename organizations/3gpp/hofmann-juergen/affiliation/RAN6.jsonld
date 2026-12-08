@@ -1,0 +1,25 @@
+{
+  "@context": "https://vprofile.org/jsonld/profile/affiliation",
+  "@id": "https://relaton.org/persons/3gpp/hofmann-juergen/affiliation/RAN6",
+  "roles": [
+    "https://relaton.org/persons/3gpp/hofmann-juergen/affiliation/RAN6/convener",
+    "https://relaton.org/persons/3gpp/hofmann-juergen/affiliation/RAN6/chair",
+    "https://relaton.org/persons/3gpp/hofmann-juergen/affiliation/RAN6/chair-2"
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "3gpp-groups-page",
+      "page": "https://www.3gpp.org/3gpp-groups/closed-groups",
+      "at": "2026-12-06T06:17:19Z",
+      "sha256": "14d915f7318064091d03ca1e4b00335aa924dd2da041e38691c75fc67e5fd0ab"
+    },
+    {
+      "@type": "Source",
+      "feed": "3gpp-officials-history",
+      "page": "https://www.3gpp.org/dynareport?code=TSG-WG--R6--officialsHistory.htm",
+      "at": "2026-12-06T06:17:19Z",
+      "sha256": "fb1144552c03d332272cd5851236cc4fa088c8a647e537790bd7c74f9bee86d7"
+    }
+  ]
+}

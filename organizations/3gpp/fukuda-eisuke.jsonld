@@ -1,0 +1,32 @@
+{
+  "@context": "https://vprofile.org/jsonld/profile/personalProfile",
+  "@id": "https://relaton.org/persons/3gpp/fukuda-eisuke",
+  "name": "https://relaton.org/persons/3gpp/fukuda-eisuke/name",
+  "affiliations": [
+    "https://relaton.org/persons/3gpp/fukuda-eisuke/affiliation/RAN",
+    "https://relaton.org/persons/3gpp/fukuda-eisuke/affiliation/RAN4"
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "3gpp-groups-page",
+      "page": "https://www.3gpp.org/3gpp-groups/radio-access-networks-ran",
+      "at": "2026-12-06T06:17:19Z",
+      "sha256": "98ddefac7e4109ae87029e832afcce2ec9be4e2263380219ee793c1783ca97bb"
+    },
+    {
+      "@type": "Source",
+      "feed": "3gpp-officials-history",
+      "page": "https://www.3gpp.org/dynareport?code=TSG-WG--RP--officialsHistory.htm",
+      "at": "2026-12-06T06:17:19Z",
+      "sha256": "8a382a343a4117a70aad2eec666022fd1b4240c6063dc77058faee20d1589d9d"
+    },
+    {
+      "@type": "Source",
+      "feed": "3gpp-officials-history",
+      "page": "https://www.3gpp.org/dynareport?code=TSG-WG--R4--officialsHistory.htm",
+      "at": "2026-12-06T06:17:19Z",
+      "sha256": "150a61aa070ad6f79316d20df4435ef6acdc10246ede471eaea70d560d167574"
+    }
+  ]
+}

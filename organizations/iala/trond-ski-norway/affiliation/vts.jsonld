@@ -1,0 +1,16 @@
+{
+  "@context": "https://vprofile.org/jsonld/profile/affiliation",
+  "@id": "https://relaton.org/persons/iala/trond-ski-norway/affiliation/vts",
+  "roles": [
+    "https://relaton.org/persons/iala/trond-ski-norway/affiliation/vts/vice-chair"
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "iala-web",
+      "page": "https://www.iala.int/about-iala/committees/vts",
+      "at": "2026-12-06T07:43:42Z",
+      "sha256": "6370122c562ecdeef87290a4d6412ce3264e4d4a33bc046cc2d367adcad84587"
+    }
+  ]
+}

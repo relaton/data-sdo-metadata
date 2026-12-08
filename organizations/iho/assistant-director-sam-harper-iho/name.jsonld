@@ -1,0 +1,35 @@
+{
+  "@context": "https://vprofile.org/jsonld/profile/personalName",
+  "@id": "https://relaton.org/persons/iho/assistant-director-sam-harper-iho/name",
+  "completeName": "Assistant Director Sam HARPER (IHO)",
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "iho-web",
+      "page": "https://iho.int/en/hdcg",
+      "at": "2026-12-06T07:40:29Z",
+      "sha256": "3c9a840d54139753304ff9dea22902d610f1fbdf993cfe4fd63c6e118ba0c524"
+    },
+    {
+      "@type": "Source",
+      "feed": "iho-web",
+      "page": "https://iho.int/en/hssc",
+      "at": "2026-12-06T07:32:38Z",
+      "sha256": "ecd1a7f344e1bb413194e6133d416fd006c263bc70695eabd4c0871c82d57042"
+    },
+    {
+      "@type": "Source",
+      "feed": "iho-web",
+      "page": "https://iho.int/en/twcwg",
+      "at": "2026-12-06T07:40:43Z",
+      "sha256": "3ec0bc0bab821f35a63d0229a724df867ac619825519e8ce51610016e2900739"
+    },
+    {
+      "@type": "Source",
+      "feed": "iho-web",
+      "page": "https://iho.int/en/wwnws",
+      "at": "2026-12-06T07:40:01Z",
+      "sha256": "24bf62b4607a4b90b1a6781cd8f08d59201496ab03e584a69fbc73d51c20d163"
+    }
+  ]
+}

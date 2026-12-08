@@ -55,5 +55,103 @@
       "at": "2026-12-06T07:32:39Z",
       "sha256": "62cebbcff6ab5d106e15d6e9e654b4fbb90f52e69046f0188b4358c4ce5058d1"
     }
+  ],
+  "relaton:members": [
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "name": "Bahrain"
+      },
+      "role": "member"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "name": "IR of Iran"
+      },
+      "role": "member"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "name": "Kuwait"
+      },
+      "role": "member"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "name": "Oman"
+      },
+      "role": "member"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "name": "Pakistan"
+      },
+      "role": "member"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "name": "Qatar"
+      },
+      "role": "member"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "name": "Saudi Arabia"
+      },
+      "role": "member"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "name": "United Arab Emirates"
+      },
+      "role": "member"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "name": "Regional Organization for the Protection of the Marine Environment (ROPME)"
+      },
+      "role": "observer"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "name": "Middle East Navigation Service (MENAS)"
+      },
+      "role": "observer"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "name": "International Association of Marine Aids to Navigation and Lighthouse Authorities (IALA)"
+      },
+      "role": "observer"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "name": "Arabian Maritime and Navigation Aids Services LLC (AMNAS)"
+      },
+      "role": "observer"
+    }
   ]
 }

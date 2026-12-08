@@ -1,0 +1,24 @@
+{
+  "@context": "https://vprofile.org/jsonld/profile/affiliation",
+  "@id": "https://relaton.org/persons/3gpp/tangudu-narendranath-durga/affiliation/CT3",
+  "roles": [
+    "https://relaton.org/persons/3gpp/tangudu-narendranath-durga/affiliation/CT3/vice-chair",
+    "https://relaton.org/persons/3gpp/tangudu-narendranath-durga/affiliation/CT3/vice-chair-2"
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "3gpp-groups-page",
+      "page": "https://www.3gpp.org/3gpp-groups/core-network-terminals-ct",
+      "at": "2026-12-06T06:17:19Z",
+      "sha256": "7921fac4ee69e96aeb09aac9b62977279401f192fd89a69f807943bc82a679f2"
+    },
+    {
+      "@type": "Source",
+      "feed": "3gpp-officials-history",
+      "page": "https://www.3gpp.org/dynareport?code=TSG-WG--C3--officialsHistory.htm",
+      "at": "2026-12-06T06:17:19Z",
+      "sha256": "5c4a68211af8ebfe15d6a7911515083ed5d01c09040a8045f789c375f10e9ea1"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "@context": "https://vprofile.org/jsonld/profile/personalName",
+  "@id": "https://relaton.org/persons/3gpp/hayes-stephen/name",
+  "completeName": "HAYES, Stephen",
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "3gpp-groups-page",
+      "page": "https://www.3gpp.org/3gpp-groups/closed-groups",
+      "at": "2026-12-06T06:17:19Z",
+      "sha256": "14d915f7318064091d03ca1e4b00335aa924dd2da041e38691c75fc67e5fd0ab"
+    },
+    {
+      "@type": "Source",
+      "feed": "3gpp-officials-history",
+      "page": "https://www.3gpp.org/dynareport?code=TSG-WG--NP--officialsHistory.htm",
+      "at": "2026-12-06T06:17:19Z",
+      "sha256": "eb50550964d8f76acfcf5f3170400c4d93528075f9c18ea65eb67cedb79de516"
+    },
+    {
+      "@type": "Source",
+      "feed": "3gpp-groups-page",
+      "page": "https://www.3gpp.org/3gpp-groups/radio-access-networks-ran",
+      "at": "2026-12-06T06:17:19Z",
+      "sha256": "98ddefac7e4109ae87029e832afcce2ec9be4e2263380219ee793c1783ca97bb"
+    },
+    {
+      "@type": "Source",
+      "feed": "3gpp-officials-history",
+      "page": "https://www.3gpp.org/dynareport?code=TSG-WG--RP--officialsHistory.htm",
+      "at": "2026-12-06T06:17:19Z",
+      "sha256": "8a382a343a4117a70aad2eec666022fd1b4240c6063dc77058faee20d1589d9d"
+    },
+    {
+      "@type": "Source",
+      "feed": "3gpp-groups-page",
+      "page": "https://www.3gpp.org/3gpp-groups/service-system-aspects-sa",
+      "at": "2026-12-06T06:17:19Z",
+      "sha256": "df0d53da7fae1bef5978ce5d073cd8a40084da86b2fb465c920284262eacc514"
+    },
+    {
+      "@type": "Source",
+      "feed": "3gpp-officials-history",
+      "page": "https://www.3gpp.org/dynareport?code=TSG-WG--SP--officialsHistory.htm",
+      "at": "2026-12-06T06:17:19Z",
+      "sha256": "63d7c032567710dc3c1e47e9f388a1e3151f751767c49ae297c33dfe3928bb8a"
+    }
+  ]
+}

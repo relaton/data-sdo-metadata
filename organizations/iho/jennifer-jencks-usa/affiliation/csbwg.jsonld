@@ -1,0 +1,23 @@
+{
+  "@context": "https://vprofile.org/jsonld/profile/affiliation",
+  "@id": "https://relaton.org/persons/iho/jennifer-jencks-usa/affiliation/csbwg",
+  "roles": [
+    "https://relaton.org/persons/iho/jennifer-jencks-usa/affiliation/csbwg/chair"
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "iho-web",
+      "page": "https://iho.int/en/csbwg",
+      "at": "2026-12-06T07:40:11Z",
+      "sha256": "8f2fed528052771d3cc2c372c2b81aeb437ece7a7f0aa919cbf4cc3676ea9013"
+    },
+    {
+      "@type": "Source",
+      "feed": "iho-web",
+      "page": "https://iho.int/en/ircc",
+      "at": "2026-12-06T07:32:36Z",
+      "sha256": "af8d1f96c101cc7e9894d898ac30aee23355314cfbb905f784e8cd89c345a22c"
+    }
+  ]
+}

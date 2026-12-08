@@ -10,6 +10,10 @@ Every document is a resource of the vProfile (https://github.com/CalConnect/cc-v
 
 * `Organization` — a standards body or one of its units. It carries its identifier, the information it presents itself with, the organizations it is a part of, the means of contacting it at present, and its memorable dates.
 * `OrganizationalInformation` — one period of the presentation of an organization: its name, legal name, abbreviation, description, type, logos, location, the means of contact of that period, and the `Validity` the information applies for. An organization that changes its name, its logo, its address or its means of contact opens a new entry and keeps the one before; the entry that applies at present is the first.
+* `Person` — a person the register holds, at present the holder of a post of a unit. It carries its identifier and the affiliations that link it to the units it serves.
+* `PersonalName` — the name of a person, stated whole as the body records it, with the components the structured-name model defines for a body that states them.
+* `Affiliation` — the association of a person with a unit, carrying the roles the person holds in it.
+* `AffiliationRole` — one role: its title, the organizations the role is held in, and the `Validity` of the term.
 * `Contact` — the means of contact: `Email`, `PhoneNumber`, `Website`, `PresenceMessaging` and `LocatingAddress`, each with its `Availability`.
 * `Validity`, `Image`, `GeographicLocation`, `MemorableDate` and the localized text types.
 
@@ -24,6 +28,8 @@ The profile does not model the facts a register of standards bodies keeps, and t
 | `relaton:status` | The status of the unit over time, each assignment with its `Validity` and its certainty: `stated` by the body, or `inferred` by the register from a snapshot that no longer states the unit.
 | `relaton:successor`, `relaton:predecessor` | The units a merger, a split or a renaming joined, formed or replaced, by identifier.
 | `relaton:dissolvedOn`, `relaton:renamedTo` | The date a unit concluded, and the unit a renaming renamed it to.
+| `relaton:members` | The member organizations of a unit, each with the member category the unit records it under.
+| `relaton:charter` | The charter document a unit is established by, as a reference the body publishes.
 | `relaton:sources` | The provenance of the facts: for each, the feed or the page it was read from, the time of the fetch and the SHA-256 digest of what was read.
 |===
 
@@ -32,9 +38,10 @@ The profile does not model the facts a register of standards bodies keeps, and t
 The `@id` of a document is the `uid` of the resource, an absolute URI that the directory mints once, never changes and never reuses:
 
 * a standards body is `https://relaton.org/orgs/<body>` — `https://relaton.org/orgs/iso`, `https://relaton.org/orgs/itu-t`;
-* a unit of a body is `https://relaton.org/units/<body>/<key>`, where the key is the body's own number or acronym — `https://relaton.org/units/iso/45432`, `https://relaton.org/units/ietf/quic`, `https://relaton.org/units/itu-t/sg15`.
+* a unit of a body is `https://relaton.org/units/<body>/<key>`, where the key is the body's own number or acronym — `https://relaton.org/units/iso/45432`, `https://relaton.org/units/ietf/quic`, `https://relaton.org/units/itu-t/sg15`;
+* a person of a body is `https://relaton.org/persons/<body>/<key>`, where the key is the recorded holder's name reduced to its letters and digits — `https://relaton.org/persons/iho/mr-sam-harper-iho`. The bodies state no identifier for a post holder, so the name is the only key the register carries; a holder the body records differently names a different person until the body publishes identifiers.
 
-A document refers to another by writing its identifier: `parentOrganization` holds the identifiers of the organizations a unit is a part of, and an organization that several bodies establish jointly, as ISO/IEC JTC 1, states each of them. Nothing else in a document is an identity: a name, a notation and a file path all may change.
+A document refers to another by writing its identifier: `parentOrganization` holds the identifiers of the organizations a unit is a part of, and an organization that several bodies establish jointly, as ISO/IEC JTC 1, states each of them; a person states the identifiers of its affiliations, an affiliation the identifiers of its roles, and a role the identifiers of the organizations the role is held in. Nothing else in a document is an identity: a name, a notation and a file path all may change.
 
 == Layout
 
@@ -56,7 +63,7 @@ The path of a file is for people; the identifier inside it is for machines. Dire
 └── evidence/                     The retained copies of the sources a fact cites that are expected to disappear, keyed by host and digest
 ```
 
-The directory holds 4,515 documents at this snapshot: 27 organizations that are bodies or organs of bodies, and the units of twenty bodies. The members, posts, liaisons, charters and secretariats the unit records hold are not carried yet; the persons wave carries them.
+The directory holds 9,028 documents at this snapshot: the organizations — 27 bodies and organs of bodies, and the units of twenty bodies — and the persons of the register, 856 of them, with the affiliations and the roles their posts state. The liaisons, secretariats and the relations between persons the unit records hold ride on the unit documents as extension members or await the wave that carries them; the register states no identifier for a person, so a person is held by the name its body records.
 
 `main.jsonld` is the one convention: inside the directory of a body, it is the body itself. Every other file is one unit, named by the body's own key. A file is moved or renamed whenever that reads better; a unit is reparented by editing its document, and no file moves.
 
@@ -76,10 +83,11 @@ The parsers of the gem, one per body, read the published feed and write a unit r
 
 === Convert the records into vProfile documents
 
-Two converters write the documents held here:
+Three converters write the documents held here:
 
 * `rake "vprofile:from-vcf[<vcf>,organizations]"` reads the vCard 4.0 records of the bodies and writes each body's `main.jsonld`: the names in every language the card states, the logo, the address and the means of contact, and the validity of the card's period as the `Validity` of its information entry. The identifier it mints is `https://relaton.org/orgs/<body>`, which is the identifier the unit records already state for their parent. A directory that starts from vCard records brings its own file; the body documents of this directory were written by that run from the records the repository carried before the Paneron site was retired, and are maintained by hand since.
 * `rake "vprofile:from-register[<register>,organizations]"` reads a directory of unit records and writes one document per unit: the names and the abbreviations as the information of the first entry, the scope as the description, the type by the kind of the unit, the parents, and the extension members — the identifiers, the kind, the status, the successors and predecessors the events state, and the sources.
+* `rake "vprofile:from-register-persons[<register>,organizations]"` reads the same records and writes what they hold beyond the units: one `Person` document and one `PersonalName` document per post holder, the `Affiliation` and `AffiliationRole` documents the posts state, and the unit documents with the member and charter collections the records carry as extension members. A unit a body no longer states, or a post the body states with no holder, is set aside the way the unit reader sets its facts aside.
 
 === State the snapshot
 

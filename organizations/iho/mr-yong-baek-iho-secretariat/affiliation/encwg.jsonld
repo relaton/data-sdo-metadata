@@ -1,0 +1,23 @@
+{
+  "@context": "https://vprofile.org/jsonld/profile/affiliation",
+  "@id": "https://relaton.org/persons/iho/mr-yong-baek-iho-secretariat/affiliation/encwg",
+  "roles": [
+    "https://relaton.org/persons/iho/mr-yong-baek-iho-secretariat/affiliation/encwg/secretary"
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "iho-web",
+      "page": "https://iho.int/en/encwg",
+      "at": "2026-12-06T07:40:27Z",
+      "sha256": "4efe73b98fa30c3b022c02275cf1ebfd892097d9ec6f2ab97c1057867b30cd25"
+    },
+    {
+      "@type": "Source",
+      "feed": "iho-web",
+      "page": "https://iho.int/en/hssc",
+      "at": "2026-12-06T07:32:38Z",
+      "sha256": "ecd1a7f344e1bb413194e6133d416fd006c263bc70695eabd4c0871c82d57042"
+    }
+  ]
+}

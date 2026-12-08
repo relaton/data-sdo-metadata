@@ -1,0 +1,26 @@
+{
+  "@context": "https://vprofile.org/jsonld/profile/personalName",
+  "@id": "https://relaton.org/persons/nist/g-nagesh-rao-acting/name",
+  "completeName": "G. Nagesh Rao (Acting)",
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "nist-organization-structure",
+      "page": "https://www.nist.gov/director/nist-organization-structure",
+      "at": "2026-12-06T07:38:37Z",
+      "sha256": "27596d206cd54ce095dcd2d2f18010798838b76b75abf3572cc06c7ad0e3cb63"
+    },
+    {
+      "@type": "Source",
+      "feed": "nist-itl",
+      "page": "https://www.nist.gov/itl",
+      "at": "2026-12-06T07:38:38Z",
+      "sha256": "6243c85fe1246e5db726ee0448054c11250b1f487b8bcf34920ffe6c670fb8ad"
+    },
+    {
+      "@type": "Source",
+      "feed": "org-units-research nist.md",
+      "at": "2026-12-05"
+    }
+  ]
+}

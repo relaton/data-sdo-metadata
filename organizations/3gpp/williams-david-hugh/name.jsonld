@@ -1,0 +1,49 @@
+{
+  "@context": "https://vprofile.org/jsonld/profile/personalName",
+  "@id": "https://relaton.org/persons/3gpp/williams-david-hugh/name",
+  "completeName": "WILLIAMS, David Hugh",
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "3gpp-groups-page",
+      "page": "https://www.3gpp.org/3gpp-groups/radio-access-networks-ran",
+      "at": "2026-12-06T06:17:19Z",
+      "sha256": "98ddefac7e4109ae87029e832afcce2ec9be4e2263380219ee793c1783ca97bb"
+    },
+    {
+      "@type": "Source",
+      "feed": "3gpp-officials-history",
+      "page": "https://www.3gpp.org/dynareport?code=TSG-WG--RP--officialsHistory.htm",
+      "at": "2026-12-06T06:17:19Z",
+      "sha256": "8a382a343a4117a70aad2eec666022fd1b4240c6063dc77058faee20d1589d9d"
+    },
+    {
+      "@type": "Source",
+      "feed": "3gpp-officials-history",
+      "page": "https://www.3gpp.org/dynareport?code=TSG-WG--R2--officialsHistory.htm",
+      "at": "2026-12-06T06:17:19Z",
+      "sha256": "e22f2f197df4677c53c0a101910417417565435274a886d64b26ab767207a3fa"
+    },
+    {
+      "@type": "Source",
+      "feed": "3gpp-officials-history",
+      "page": "https://www.3gpp.org/dynareport?code=TSG-WG--R4--officialsHistory.htm",
+      "at": "2026-12-06T06:17:19Z",
+      "sha256": "150a61aa070ad6f79316d20df4435ef6acdc10246ede471eaea70d560d167574"
+    },
+    {
+      "@type": "Source",
+      "feed": "3gpp-groups-page",
+      "page": "https://www.3gpp.org/3gpp-groups/service-system-aspects-sa",
+      "at": "2026-12-06T06:17:19Z",
+      "sha256": "df0d53da7fae1bef5978ce5d073cd8a40084da86b2fb465c920284262eacc514"
+    },
+    {
+      "@type": "Source",
+      "feed": "3gpp-officials-history",
+      "page": "https://www.3gpp.org/dynareport?code=TSG-WG--S3--officialsHistory.htm",
+      "at": "2026-12-06T06:17:19Z",
+      "sha256": "9e9a95a84318e1032d18fae66a74228ab87c72610039cbcd464809b979213ad7"
+    }
+  ]
+}

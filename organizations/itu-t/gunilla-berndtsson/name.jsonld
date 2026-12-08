@@ -1,0 +1,28 @@
+{
+  "@context": "https://vprofile.org/jsonld/profile/personalName",
+  "@id": "https://relaton.org/persons/itu-t/gunilla-berndtsson/name",
+  "completeName": "Gunilla BERNDTSSON",
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "itu-t-studygroups",
+      "page": "https://www.itu.int/en/ITU-T/studygroups/Pages/default.aspx",
+      "at": "2026-12-07T03:02:34Z",
+      "sha256": "421b86bf05766f5cdede1eb0246bbd02ecf8c22b001700266ddf7e240ec64318"
+    },
+    {
+      "@type": "Source",
+      "feed": "itu-list-mgmt",
+      "page": "https://www.itu.int/net4/ITU-T/lists/mgmt.aspx?Group=12&Period=18",
+      "at": "2026-12-07T03:02:34Z",
+      "sha256": "81c47cfd854e64567dedb7931e73d80ace55ec0e3d1c00a16c9757dc58549f8a"
+    },
+    {
+      "@type": "Source",
+      "feed": "itu-list-mgmt",
+      "page": "https://www.itu.int/net4/ITU-T/lists/mgmt.aspx?Group=12&Period=17",
+      "at": "2026-12-07T03:02:34Z",
+      "sha256": "961c6e086a6fe2417616040e97bfac0f5b2110aca1894f690020791ddcfe1d90"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "@context": "https://vprofile.org/jsonld/profile/personalName",
+  "@id": "https://relaton.org/persons/cie/wei-zhang-china/name",
+  "completeName": "Wei Zhang (China)",
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "cie-web",
+      "page": "https://www.cie.co.at/about-cie/how-it-organized/technical-management-board",
+      "at": "2026-12-06T07:44:44Z",
+      "sha256": "41c85ea9d91a3719e74bcf97d0ff53a8e8e136051885efd9bea960d879f841ea"
+    }
+  ]
+}

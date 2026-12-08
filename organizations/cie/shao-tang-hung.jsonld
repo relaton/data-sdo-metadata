@@ -1,0 +1,17 @@
+{
+  "@context": "https://vprofile.org/jsonld/profile/personalProfile",
+  "@id": "https://relaton.org/persons/cie/shao-tang-hung",
+  "name": "https://relaton.org/persons/cie/shao-tang-hung/name",
+  "affiliations": [
+    "https://relaton.org/persons/cie/shao-tang-hung/affiliation/dr-1-69"
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "cie-web",
+      "page": "https://www.cie.co.at/technical-work/divisions/division1/reporters",
+      "at": "2026-12-06T07:44:53Z",
+      "sha256": "0a62cf220d80627efdd12ec8bd3fd6b7747fc7b34a1656d1809887b8fbd69958"
+    }
+  ]
+}

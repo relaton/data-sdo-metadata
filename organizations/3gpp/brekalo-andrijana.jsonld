@@ -1,0 +1,70 @@
+{
+  "@context": "https://vprofile.org/jsonld/profile/personalProfile",
+  "@id": "https://relaton.org/persons/3gpp/brekalo-andrijana",
+  "name": "https://relaton.org/persons/3gpp/brekalo-andrijana/name",
+  "affiliations": [
+    "https://relaton.org/persons/3gpp/brekalo-andrijana/affiliation/CN1",
+    "https://relaton.org/persons/3gpp/brekalo-andrijana/affiliation/CN2",
+    "https://relaton.org/persons/3gpp/brekalo-andrijana/affiliation/CT1",
+    "https://relaton.org/persons/3gpp/brekalo-andrijana/affiliation/SA4",
+    "https://relaton.org/persons/3gpp/brekalo-andrijana/affiliation/T3"
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "3gpp-groups-page",
+      "page": "https://www.3gpp.org/3gpp-groups/closed-groups",
+      "at": "2026-12-06T06:17:19Z",
+      "sha256": "14d915f7318064091d03ca1e4b00335aa924dd2da041e38691c75fc67e5fd0ab"
+    },
+    {
+      "@type": "Source",
+      "feed": "3gpp-officials-history",
+      "page": "https://www.3gpp.org/dynareport?code=TSG-WG--N1--officialsHistory.htm",
+      "at": "2026-12-06T06:17:19Z",
+      "sha256": "38e65f917cc247b139d89a13c16d0a15b1116a11c8eb3fa0cdd53a5ba1d3de20"
+    },
+    {
+      "@type": "Source",
+      "feed": "3gpp-officials-history",
+      "page": "https://www.3gpp.org/dynareport?code=TSG-WG--N2--officialsHistory.htm",
+      "at": "2026-12-06T06:17:19Z",
+      "sha256": "4adf52518e65a320ec21a89fc4c4259ec928899e62ef2f8c9d68563c69dca5ea"
+    },
+    {
+      "@type": "Source",
+      "feed": "3gpp-groups-page",
+      "page": "https://www.3gpp.org/3gpp-groups/core-network-terminals-ct",
+      "at": "2026-12-06T06:17:19Z",
+      "sha256": "7921fac4ee69e96aeb09aac9b62977279401f192fd89a69f807943bc82a679f2"
+    },
+    {
+      "@type": "Source",
+      "feed": "3gpp-officials-history",
+      "page": "https://www.3gpp.org/dynareport?code=TSG-WG--C1--officialsHistory.htm",
+      "at": "2026-12-06T06:17:19Z",
+      "sha256": "df61c44d0845ca63861536ef4bc7eb684910586263c3e34b4d331496b53e8791"
+    },
+    {
+      "@type": "Source",
+      "feed": "3gpp-groups-page",
+      "page": "https://www.3gpp.org/3gpp-groups/service-system-aspects-sa",
+      "at": "2026-12-06T06:17:19Z",
+      "sha256": "df0d53da7fae1bef5978ce5d073cd8a40084da86b2fb465c920284262eacc514"
+    },
+    {
+      "@type": "Source",
+      "feed": "3gpp-officials-history",
+      "page": "https://www.3gpp.org/dynareport?code=TSG-WG--S4--officialsHistory.htm",
+      "at": "2026-12-06T06:17:19Z",
+      "sha256": "91b0403869cbb7742583f005efed32316961bfca9ced838379845a8d90089783"
+    },
+    {
+      "@type": "Source",
+      "feed": "3gpp-officials-history",
+      "page": "https://www.3gpp.org/dynareport?code=TSG-WG--T3--officialsHistory.htm",
+      "at": "2026-12-06T06:17:19Z",
+      "sha256": "90f8a305f29a54f337c73ff56cd91a83fbe0c4b6cb87db9be9d7024d228ac9c7"
+    }
+  ]
+}

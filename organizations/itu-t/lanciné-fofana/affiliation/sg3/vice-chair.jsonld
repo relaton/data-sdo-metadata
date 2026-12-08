@@ -1,0 +1,43 @@
+{
+  "@context": "https://vprofile.org/jsonld/profile/affiliationRole",
+  "@id": "https://relaton.org/persons/itu-t/lanciné-fofana/affiliation/sg3/vice-chair",
+  "title": "vice-chair",
+  "organizations": [
+    "https://relaton.org/units/itu-t/sg3"
+  ],
+  "validity": {
+    "@type": "Validity",
+    "validFrom": "2025",
+    "validTo": "2028"
+  },
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "itu-t-studygroups",
+      "page": "https://www.itu.int/en/ITU-T/studygroups/Pages/default.aspx",
+      "at": "2026-12-07T03:02:34Z",
+      "sha256": "421b86bf05766f5cdede1eb0246bbd02ecf8c22b001700266ddf7e240ec64318"
+    },
+    {
+      "@type": "Source",
+      "feed": "itu-list-mgmt",
+      "page": "https://www.itu.int/net4/ITU-T/lists/mgmt.aspx?Group=03&Period=18",
+      "at": "2026-12-07T03:02:34Z",
+      "sha256": "48a6af896ef6c987f9f6878bb019dbef60c0f48ae4099ec6edf1b736610a7557"
+    },
+    {
+      "@type": "Source",
+      "feed": "itu-list-mgmt",
+      "page": "https://www.itu.int/net4/ITU-T/lists/mgmt.aspx?Group=03&Period=17",
+      "at": "2026-12-07T03:02:34Z",
+      "sha256": "b9dc0d99a7af8a63efff8c882671bf50615fe8bf617047b991c847a6b8ec9b08"
+    },
+    {
+      "@type": "Source",
+      "feed": "itu-t-studygroups",
+      "page": "https://www.itu.int/en/ITU-T/studygroups/2022-2024/Pages/default.aspx",
+      "at": "2026-12-07T03:02:34Z",
+      "sha256": "3f082efac8f177069de5bc56d8bd9494442bb996b8da64270555cda4ed7a40d6"
+    }
+  ]
+}

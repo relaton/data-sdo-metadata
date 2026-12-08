@@ -1,0 +1,47 @@
+{
+  "@context": "https://vprofile.org/jsonld/profile/personalProfile",
+  "@id": "https://relaton.org/persons/3gpp/sanders-michael",
+  "name": "https://relaton.org/persons/3gpp/sanders-michael/name",
+  "affiliations": [
+    "https://relaton.org/persons/3gpp/sanders-michael/affiliation/SA5",
+    "https://relaton.org/persons/3gpp/sanders-michael/affiliation/T",
+    "https://relaton.org/persons/3gpp/sanders-michael/affiliation/T3"
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "3gpp-groups-page",
+      "page": "https://www.3gpp.org/3gpp-groups/service-system-aspects-sa",
+      "at": "2026-12-06T06:17:19Z",
+      "sha256": "df0d53da7fae1bef5978ce5d073cd8a40084da86b2fb465c920284262eacc514"
+    },
+    {
+      "@type": "Source",
+      "feed": "3gpp-officials-history",
+      "page": "https://www.3gpp.org/dynareport?code=TSG-WG--S5--officialsHistory.htm",
+      "at": "2026-12-06T06:17:19Z",
+      "sha256": "df21c5c860b08f10c2c1ea1c9efa36c01318b06aede6c0997a29f4a09064e922"
+    },
+    {
+      "@type": "Source",
+      "feed": "3gpp-groups-page",
+      "page": "https://www.3gpp.org/3gpp-groups/closed-groups",
+      "at": "2026-12-06T06:17:19Z",
+      "sha256": "14d915f7318064091d03ca1e4b00335aa924dd2da041e38691c75fc67e5fd0ab"
+    },
+    {
+      "@type": "Source",
+      "feed": "3gpp-officials-history",
+      "page": "https://www.3gpp.org/dynareport?code=TSG-WG--TP--officialsHistory.htm",
+      "at": "2026-12-06T06:17:19Z",
+      "sha256": "e62e00b5b8d9b3307eeaf41ab53bf3038cbd2b4acf24911e6682e610c3589461"
+    },
+    {
+      "@type": "Source",
+      "feed": "3gpp-officials-history",
+      "page": "https://www.3gpp.org/dynareport?code=TSG-WG--T3--officialsHistory.htm",
+      "at": "2026-12-06T06:17:19Z",
+      "sha256": "90f8a305f29a54f337c73ff56cd91a83fbe0c4b6cb87db9be9d7024d228ac9c7"
+    }
+  ]
+}

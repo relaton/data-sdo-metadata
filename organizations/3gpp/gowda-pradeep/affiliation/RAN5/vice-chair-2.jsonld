@@ -1,0 +1,29 @@
+{
+  "@context": "https://vprofile.org/jsonld/profile/affiliationRole",
+  "@id": "https://relaton.org/persons/3gpp/gowda-pradeep/affiliation/RAN5/vice-chair-2",
+  "title": "vice-chair",
+  "organizations": [
+    "https://relaton.org/units/3gpp/RAN5"
+  ],
+  "validity": {
+    "@type": "Validity",
+    "validFrom": "2015-11-20",
+    "validTo": "2017-12-01"
+  },
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "3gpp-groups-page",
+      "page": "https://www.3gpp.org/3gpp-groups/radio-access-networks-ran",
+      "at": "2026-12-06T06:17:19Z",
+      "sha256": "98ddefac7e4109ae87029e832afcce2ec9be4e2263380219ee793c1783ca97bb"
+    },
+    {
+      "@type": "Source",
+      "feed": "3gpp-officials-history",
+      "page": "https://www.3gpp.org/dynareport?code=TSG-WG--R5--officialsHistory.htm",
+      "at": "2026-12-06T06:17:19Z",
+      "sha256": "c40abef47da25b320191588c67f5d3d22132fcac1e53faeac12e13819b12682a"
+    }
+  ]
+}

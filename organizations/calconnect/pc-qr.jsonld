@@ -32,5 +32,13 @@
       "feed": "org-units-research calconnect.md",
       "at": "2026-12-05"
     }
-  ]
+  ],
+  "relaton:charter": {
+    "@type": "Charter",
+    "document": {
+      "@type": "DocumentRef",
+      "ref": "https://github.com/CalConnect/VCARD/blob/main/pc-qr-charter.txt",
+      "identifier": "pc-qr-charter"
+    }
+  }
 }

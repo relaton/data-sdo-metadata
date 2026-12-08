@@ -46,5 +46,16 @@
       "feed": "org-units-research bsi.md",
       "at": "2026-12-05"
     }
+  ],
+  "relaton:liaisons": [
+    {
+      "@type": "Liaison",
+      "target": {
+        "@type": "UnitRef",
+        "scheme": "iso-reference",
+        "notation": "ISO/TC 163"
+      },
+      "type": "mirror-of"
+    }
   ]
 }

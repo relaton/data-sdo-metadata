@@ -1,0 +1,35 @@
+{
+  "@context": "https://vprofile.org/jsonld/profile/affiliation",
+  "@id": "https://relaton.org/persons/3gpp/miller-susan/affiliation/PCG",
+  "roles": [
+    "https://relaton.org/persons/3gpp/miller-susan/affiliation/PCG/chair",
+    "https://relaton.org/persons/3gpp/miller-susan/affiliation/PCG/chair-2",
+    "https://relaton.org/persons/3gpp/miller-susan/affiliation/PCG/chair-3",
+    "https://relaton.org/persons/3gpp/miller-susan/affiliation/PCG/chair-4",
+    "https://relaton.org/persons/3gpp/miller-susan/affiliation/PCG/vice-chair",
+    "https://relaton.org/persons/3gpp/miller-susan/affiliation/PCG/vice-chair-2",
+    "https://relaton.org/persons/3gpp/miller-susan/affiliation/PCG/vice-chair-3",
+    "https://relaton.org/persons/3gpp/miller-susan/affiliation/PCG/vice-chair-4",
+    "https://relaton.org/persons/3gpp/miller-susan/affiliation/PCG/vice-chair-5",
+    "https://relaton.org/persons/3gpp/miller-susan/affiliation/PCG/vice-chair-6",
+    "https://relaton.org/persons/3gpp/miller-susan/affiliation/PCG/vice-chair-7",
+    "https://relaton.org/persons/3gpp/miller-susan/affiliation/PCG/vice-chair-8",
+    "https://relaton.org/persons/3gpp/miller-susan/affiliation/PCG/vice-chair-9"
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "3gpp-groups-page",
+      "page": "https://www.3gpp.org/about-us/project-coordination-group",
+      "at": "2026-12-06T06:17:19Z",
+      "sha256": "d1940b38f973ebd8c247773de1d8b1608c4c2d755f7c95bb22ed86f7f000a327"
+    },
+    {
+      "@type": "Source",
+      "feed": "3gpp-officials-history",
+      "page": "https://www.3gpp.org/dynareport?code=TSG-WG--PCG--officialsHistory.htm",
+      "at": "2026-12-06T06:17:19Z",
+      "sha256": "d0256bbca7b7a7a3277b80a0ce17a55220b64cfc0f4f15e2bcc864e1c4286ad2"
+    }
+  ]
+}

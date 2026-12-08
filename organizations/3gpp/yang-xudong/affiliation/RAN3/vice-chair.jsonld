@@ -1,0 +1,28 @@
+{
+  "@context": "https://vprofile.org/jsonld/profile/affiliationRole",
+  "@id": "https://relaton.org/persons/3gpp/yang-xudong/affiliation/RAN3/vice-chair",
+  "title": "vice-chair",
+  "organizations": [
+    "https://relaton.org/units/3gpp/RAN3"
+  ],
+  "validity": {
+    "@type": "Validity",
+    "validFrom": "2025-08-30"
+  },
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "3gpp-groups-page",
+      "page": "https://www.3gpp.org/3gpp-groups/radio-access-networks-ran",
+      "at": "2026-12-06T06:17:19Z",
+      "sha256": "98ddefac7e4109ae87029e832afcce2ec9be4e2263380219ee793c1783ca97bb"
+    },
+    {
+      "@type": "Source",
+      "feed": "3gpp-officials-history",
+      "page": "https://www.3gpp.org/dynareport?code=TSG-WG--R3--officialsHistory.htm",
+      "at": "2026-12-06T06:17:19Z",
+      "sha256": "6024e0f1774ef1f3dd3263a7e37cac92b4b0eb3756cbbdafec5c26e408efa5a8"
+    }
+  ]
+}

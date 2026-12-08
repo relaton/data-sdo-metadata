@@ -55,5 +55,15 @@
       "at": "2026-12-06T07:44:41Z",
       "sha256": "d2001141bc7c76beca5f0ba516c9c88c1a9b38219d6a1d6fe6a07443c2eb820a"
     }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cie",
+        "name": "CIE Central Bureau"
+      }
+    }
   ]
 }

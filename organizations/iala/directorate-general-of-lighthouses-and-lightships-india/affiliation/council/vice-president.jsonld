@@ -1,0 +1,17 @@
+{
+  "@context": "https://vprofile.org/jsonld/profile/affiliationRole",
+  "@id": "https://relaton.org/persons/iala/directorate-general-of-lighthouses-and-lightships-india/affiliation/council/vice-president",
+  "title": "vice-president",
+  "organizations": [
+    "https://relaton.org/units/iala/council"
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "iala-web",
+      "page": "https://www.iala.int/about-iala/council",
+      "at": "2026-12-06T07:43:29Z",
+      "sha256": "097917159f6a298354c0a294fbb2315baaefd38fab6a62ac3bd617715fc77240"
+    }
+  ]
+}
