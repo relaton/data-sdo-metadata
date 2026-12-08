@@ -1,5 +1,5 @@
 {
-  "@context": "https://commonprofile.org/jsonld/profile/organization",
+  "@context": "https://vprofile.org/jsonld/profile/organization",
   "@id": "https://relaton.org/units/jisc/金属・無機材料技術専門委員会",
   "information": [
     {
