@@ -1,0 +1,24 @@
+{
+  "@context": "https://vprofile.org/jsonld/profile/personalProfile",
+  "@id": "https://relaton.org/persons/bipm/dr-p-tavella",
+  "name": "https://relaton.org/persons/bipm/dr-p-tavella/name",
+  "affiliations": [
+    "https://relaton.org/persons/bipm/dr-p-tavella/affiliation/cctf"
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "bipm-cc-index",
+      "page": "https://www.bipm.org/en/committees/cc",
+      "at": "2026-12-06T07:40:00Z",
+      "sha256": "0244303dfaf4a9e2f9a31d39aa2593c7d0b2dafb6375353d4ed24b0691b803d9"
+    },
+    {
+      "@type": "Source",
+      "feed": "bipm-cctf",
+      "page": "https://www.bipm.org/en/committees/cc/cctf",
+      "at": "2026-12-06T07:40:03Z",
+      "sha256": "0d3c453fe61c39c1fa16ed042b238361042b7f23471806a23335628a53569e21"
+    }
+  ]
+}

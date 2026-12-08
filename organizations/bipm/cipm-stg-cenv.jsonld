@@ -51,5 +51,13 @@
       "at": "2026-12-06T07:40:07Z",
       "sha256": "f442c9d9df853eaf6fb9548ad5623570ff3043119b24fb329f9ce1da3376c4bc"
     }
-  ]
+  ],
+  "relaton:charter": {
+    "@type": "Charter",
+    "document": {
+      "@type": "DocumentRef",
+      "ref": "https://www.bipm.org/documents/20126/258863167/CIPM-D-01.pdf/b1a4abb0-8d65-78fd-7e27-76aeb3c7d525",
+      "identifier": "CIPM-D-01"
+    }
+  }
 }

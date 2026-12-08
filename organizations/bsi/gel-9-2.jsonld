@@ -62,5 +62,108 @@
       "feed": "org-units-research bsi.md",
       "at": "2026-12-05"
     }
+  ],
+  "relaton:members": [
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "name": "Aegis Engineering Systems Ltd"
+      },
+      "role": "member"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "name": "British Cables Association"
+      },
+      "role": "member"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "name": "M & I Materials"
+      },
+      "role": "member"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "name": "Morgan Advanced Materials plc"
+      },
+      "role": "member"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "name": "Office of Road and Rail"
+      },
+      "role": "member"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "name": "R I A - Railway Industry Association"
+      },
+      "role": "member"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "name": "R S S B - Rail Safety and Standards Board"
+      },
+      "role": "member"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "name": "Wabtec Rail"
+      },
+      "role": "member"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "name": "WSP"
+      },
+      "role": "member"
+    }
+  ],
+  "relaton:liaisons": [
+    {
+      "@type": "Liaison",
+      "target": {
+        "@type": "UnitRef",
+        "scheme": "iec-reference",
+        "notation": "IEC/TC 9/AHG 17"
+      },
+      "type": "committee"
+    },
+    {
+      "@type": "Liaison",
+      "target": {
+        "@type": "UnitRef",
+        "scheme": "cen-reference",
+        "notation": "CLC/SC 9XB"
+      },
+      "type": "mirror-of"
+    },
+    {
+      "@type": "Liaison",
+      "target": {
+        "@type": "UnitRef",
+        "scheme": "iec-reference",
+        "notation": "IEC/TC 9"
+      },
+      "type": "mirror-of"
+    }
   ]
 }

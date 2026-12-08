@@ -1,0 +1,17 @@
+{
+  "@context": "https://vprofile.org/jsonld/profile/affiliationRole",
+  "@id": "https://relaton.org/persons/iala/michel-cousquer-cerema/affiliation/eng/vice-chair",
+  "title": "vice-chair",
+  "organizations": [
+    "https://relaton.org/units/iala/eng"
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "iala-web",
+      "page": "https://www.iala.int/about-iala/committees/eng",
+      "at": "2026-12-06T07:43:40Z",
+      "sha256": "47e7021bee56f83f912f19df9b835910572398ea8f61bfd605f868d13671d521"
+    }
+  ]
+}

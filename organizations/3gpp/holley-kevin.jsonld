@@ -1,0 +1,55 @@
+{
+  "@context": "https://vprofile.org/jsonld/profile/personalProfile",
+  "@id": "https://relaton.org/persons/3gpp/holley-kevin",
+  "name": "https://relaton.org/persons/3gpp/holley-kevin/name",
+  "affiliations": [
+    "https://relaton.org/persons/3gpp/holley-kevin/affiliation/SA",
+    "https://relaton.org/persons/3gpp/holley-kevin/affiliation/SA1",
+    "https://relaton.org/persons/3gpp/holley-kevin/affiliation/T",
+    "https://relaton.org/persons/3gpp/holley-kevin/affiliation/T2"
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "3gpp-groups-page",
+      "page": "https://www.3gpp.org/3gpp-groups/service-system-aspects-sa",
+      "at": "2026-12-06T06:17:19Z",
+      "sha256": "df0d53da7fae1bef5978ce5d073cd8a40084da86b2fb465c920284262eacc514"
+    },
+    {
+      "@type": "Source",
+      "feed": "3gpp-officials-history",
+      "page": "https://www.3gpp.org/dynareport?code=TSG-WG--SP--officialsHistory.htm",
+      "at": "2026-12-06T06:17:19Z",
+      "sha256": "63d7c032567710dc3c1e47e9f388a1e3151f751767c49ae297c33dfe3928bb8a"
+    },
+    {
+      "@type": "Source",
+      "feed": "3gpp-officials-history",
+      "page": "https://www.3gpp.org/dynareport?code=TSG-WG--S1--officialsHistory.htm",
+      "at": "2026-12-06T06:17:19Z",
+      "sha256": "702b602fff7208d456f8d2a8b690907e3bd975a1905a1ff7f3190d25ec4c7047"
+    },
+    {
+      "@type": "Source",
+      "feed": "3gpp-groups-page",
+      "page": "https://www.3gpp.org/3gpp-groups/closed-groups",
+      "at": "2026-12-06T06:17:19Z",
+      "sha256": "14d915f7318064091d03ca1e4b00335aa924dd2da041e38691c75fc67e5fd0ab"
+    },
+    {
+      "@type": "Source",
+      "feed": "3gpp-officials-history",
+      "page": "https://www.3gpp.org/dynareport?code=TSG-WG--TP--officialsHistory.htm",
+      "at": "2026-12-06T06:17:19Z",
+      "sha256": "e62e00b5b8d9b3307eeaf41ab53bf3038cbd2b4acf24911e6682e610c3589461"
+    },
+    {
+      "@type": "Source",
+      "feed": "3gpp-officials-history",
+      "page": "https://www.3gpp.org/dynareport?code=TSG-WG--T2--officialsHistory.htm",
+      "at": "2026-12-06T06:17:19Z",
+      "sha256": "32e5d77f50dd84869d60e22e53028024a06aa459a09b6d098e8d9da0fc40e691"
+    }
+  ]
+}

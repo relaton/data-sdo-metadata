@@ -1,0 +1,14 @@
+{
+  "@context": "https://vprofile.org/jsonld/profile/personalName",
+  "@id": "https://relaton.org/persons/iho/trond-ski-norway/name",
+  "completeName": "Trond SKI (Norway)",
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "iho-web",
+      "page": "https://iho.int/en/wwnws",
+      "at": "2026-12-06T07:40:01Z",
+      "sha256": "24bf62b4607a4b90b1a6781cd8f08d59201496ab03e584a69fbc73d51c20d163"
+    }
+  ]
+}

@@ -54,5 +54,815 @@
       "at": "2026-12-06T04:38:51Z",
       "sha256": "07707787ba0426efcdb5f193a727361f154ca395b1b63c474ec41c925d099348"
     }
+  ],
+  "relaton:members": [
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/iso/1511",
+        "abbreviation": "DIN"
+      },
+      "role": "p-member"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/iso/1516",
+        "abbreviation": "SASO"
+      },
+      "role": "p-member"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/iso/1524",
+        "abbreviation": "SA"
+      },
+      "role": "p-member"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/iso/1529",
+        "abbreviation": "ASI"
+      },
+      "role": "p-member"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/iso/1533",
+        "abbreviation": "BTMD"
+      },
+      "role": "p-member"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/iso/1619",
+        "abbreviation": "SCC"
+      },
+      "role": "p-member"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/iso/1629",
+        "abbreviation": "INN"
+      },
+      "role": "p-member"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/iso/1635",
+        "abbreviation": "SAC"
+      },
+      "role": "p-member"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/iso/1640",
+        "abbreviation": "CYS"
+      },
+      "role": "p-member"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/iso/1663",
+        "abbreviation": "KATS"
+      },
+      "role": "p-member"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/iso/1696",
+        "abbreviation": "DS"
+      },
+      "role": "p-member"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/iso/1738",
+        "abbreviation": "AFNOR"
+      },
+      "role": "p-member"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/iso/1759",
+        "abbreviation": "ELOT"
+      },
+      "role": "p-member"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/iso/1794",
+        "abbreviation": "BIS"
+      },
+      "role": "p-member"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/iso/1823",
+        "abbreviation": "UNI"
+      },
+      "role": "p-member"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/iso/1835",
+        "abbreviation": "JISC"
+      },
+      "role": "p-member"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/iso/1844",
+        "abbreviation": "JSMO"
+      },
+      "role": "p-member"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/iso/1927",
+        "abbreviation": "MCCAA"
+      },
+      "role": "p-member"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/iso/2054",
+        "abbreviation": "IPQ"
+      },
+      "role": "p-member"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/iso/2064",
+        "abbreviation": "BSI"
+      },
+      "role": "p-member"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/iso/2068",
+        "abbreviation": "ASN"
+      },
+      "role": "p-member"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/iso/2074",
+        "abbreviation": "SSC"
+      },
+      "role": "p-member"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/iso/2101",
+        "abbreviation": "SIS"
+      },
+      "role": "p-member"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/iso/2106",
+        "abbreviation": "SNV"
+      },
+      "role": "p-member"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/iso/2133",
+        "abbreviation": "CAS"
+      },
+      "role": "p-member"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/iso/2176",
+        "abbreviation": "GOST R"
+      },
+      "role": "p-member"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/iso/308866",
+        "abbreviation": "UNBS"
+      },
+      "role": "p-member"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/iso/1485",
+        "abbreviation": "SABS"
+      },
+      "role": "o-member"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/iso/1520",
+        "abbreviation": "IRAM"
+      },
+      "role": "o-member"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/iso/1561",
+        "abbreviation": "NBN"
+      },
+      "role": "o-member"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/iso/1667",
+        "abbreviation": "INTECO"
+      },
+      "role": "o-member"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/iso/1700",
+        "abbreviation": "EOS"
+      },
+      "role": "o-member"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/iso/1717",
+        "abbreviation": "UNE"
+      },
+      "role": "o-member"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/iso/1734",
+        "abbreviation": "SFS"
+      },
+      "role": "o-member"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/iso/1770",
+        "abbreviation": "ITCHKSAR"
+      },
+      "role": "o-member"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/iso/1776",
+        "abbreviation": "ILNAS"
+      },
+      "role": "o-member"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/iso/1784",
+        "abbreviation": "MSZT"
+      },
+      "role": "o-member"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/iso/1803",
+        "abbreviation": "INSO"
+      },
+      "role": "o-member"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/iso/1931",
+        "abbreviation": "IMANOR"
+      },
+      "role": "o-member"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/iso/1994",
+        "abbreviation": "SN"
+      },
+      "role": "o-member"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/iso/1998",
+        "abbreviation": "NZSO"
+      },
+      "role": "o-member"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/iso/2027",
+        "abbreviation": "NEN"
+      },
+      "role": "o-member"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/iso/2045",
+        "abbreviation": "PKN"
+      },
+      "role": "o-member"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/iso/2110",
+        "abbreviation": "UNMS SR"
+      },
+      "role": "o-member"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/iso/2149",
+        "abbreviation": "TTBS"
+      },
+      "role": "o-member"
+    }
+  ],
+  "relaton:liaisons": [
+    {
+      "@type": "Liaison",
+      "target": {
+        "@type": "UnitRef",
+        "ref": "https://relaton.org/units/iso/45342",
+        "scheme": "iso-reference",
+        "notation": "ISO/IEC JTC 1/SC 32"
+      },
+      "type": "committee"
+    },
+    {
+      "@type": "Liaison",
+      "target": {
+        "@type": "UnitRef",
+        "ref": "https://relaton.org/units/iso/49650",
+        "scheme": "iso-reference",
+        "notation": "ISO/TC 68"
+      },
+      "type": "committee"
+    },
+    {
+      "@type": "Liaison",
+      "target": {
+        "@type": "UnitRef",
+        "ref": "https://relaton.org/units/iso/53186",
+        "scheme": "iso-reference",
+        "notation": "ISO/TC 154"
+      },
+      "type": "committee"
+    },
+    {
+      "@type": "Liaison",
+      "target": {
+        "@type": "UnitRef",
+        "ref": "https://relaton.org/units/iso/53888",
+        "scheme": "iso-reference",
+        "notation": "ISO/TC 176/SC 1"
+      },
+      "type": "committee"
+    },
+    {
+      "@type": "Liaison",
+      "target": {
+        "@type": "UnitRef",
+        "ref": "https://relaton.org/units/iso/54808",
+        "scheme": "iso-reference",
+        "notation": "ISO/TC 207"
+      },
+      "type": "committee"
+    },
+    {
+      "@type": "Liaison",
+      "target": {
+        "@type": "UnitRef",
+        "ref": "https://relaton.org/units/iso/54818",
+        "scheme": "iso-reference",
+        "notation": "ISO/TC 207/SC 1"
+      },
+      "type": "committee"
+    },
+    {
+      "@type": "Liaison",
+      "target": {
+        "@type": "UnitRef",
+        "ref": "https://relaton.org/units/iso/54846",
+        "scheme": "iso-reference",
+        "notation": "ISO/TC 207/SC 4"
+      },
+      "type": "committee"
+    },
+    {
+      "@type": "Liaison",
+      "target": {
+        "@type": "UnitRef",
+        "ref": "https://relaton.org/units/iso/546318",
+        "scheme": "iso-reference",
+        "notation": "ISO/TC 207/SC 7"
+      },
+      "type": "committee"
+    },
+    {
+      "@type": "Liaison",
+      "target": {
+        "@type": "UnitRef",
+        "ref": "https://relaton.org/units/iso/604321",
+        "scheme": "iso-reference",
+        "notation": "ISO/TC 251"
+      },
+      "type": "committee"
+    },
+    {
+      "@type": "Liaison",
+      "target": {
+        "@type": "UnitRef",
+        "ref": "https://relaton.org/units/iso/628737",
+        "scheme": "iso-reference",
+        "notation": "ISO/TC 260"
+      },
+      "type": "committee"
+    },
+    {
+      "@type": "Liaison",
+      "target": {
+        "@type": "UnitRef",
+        "ref": "https://relaton.org/units/iso/629121",
+        "scheme": "iso-reference",
+        "notation": "ISO/TC 262"
+      },
+      "type": "committee"
+    },
+    {
+      "@type": "Liaison",
+      "target": {
+        "@type": "UnitRef",
+        "ref": "https://relaton.org/units/iso/656906",
+        "scheme": "iso-reference",
+        "notation": "ISO/TC 268"
+      },
+      "type": "committee"
+    },
+    {
+      "@type": "Liaison",
+      "target": {
+        "@type": "UnitRef",
+        "ref": "https://relaton.org/units/iso/4857129",
+        "scheme": "iso-reference",
+        "notation": "ISO/TC 283"
+      },
+      "type": "committee"
+    },
+    {
+      "@type": "Liaison",
+      "target": {
+        "@type": "UnitRef",
+        "ref": "https://relaton.org/units/iso/5259148",
+        "scheme": "iso-reference",
+        "notation": "ISO/TC 292"
+      },
+      "type": "committee"
+    },
+    {
+      "@type": "Liaison",
+      "target": {
+        "@type": "UnitRef",
+        "ref": "https://relaton.org/units/iso/6077221",
+        "scheme": "iso-reference",
+        "notation": "ISO/TC 301"
+      },
+      "type": "committee"
+    },
+    {
+      "@type": "Liaison",
+      "target": {
+        "@type": "UnitRef",
+        "ref": "https://relaton.org/units/iso/6266604",
+        "scheme": "iso-reference",
+        "notation": "ISO/TC 307"
+      },
+      "type": "committee"
+    },
+    {
+      "@type": "Liaison",
+      "target": {
+        "@type": "UnitRef",
+        "ref": "https://relaton.org/units/iso/6266703",
+        "scheme": "iso-reference",
+        "notation": "ISO/TC 309"
+      },
+      "type": "committee"
+    },
+    {
+      "@type": "Liaison",
+      "target": {
+        "@type": "UnitRef",
+        "ref": "https://relaton.org/units/iso/6483279",
+        "scheme": "iso-reference",
+        "notation": "ISO/IEC JTC 1/SC 41"
+      },
+      "type": "committee"
+    },
+    {
+      "@type": "Liaison",
+      "target": {
+        "@type": "UnitRef",
+        "ref": "https://relaton.org/units/iso/6794475",
+        "scheme": "iso-reference",
+        "notation": "ISO/IEC JTC 1/SC 42"
+      },
+      "type": "committee"
+    },
+    {
+      "@type": "Liaison",
+      "target": {
+        "@type": "UnitRef",
+        "ref": "https://relaton.org/units/iso/7203984",
+        "scheme": "iso-reference",
+        "notation": "ISO/TC 323"
+      },
+      "type": "committee"
+    },
+    {
+      "@type": "Liaison",
+      "target": {
+        "@type": "UnitRef",
+        "ref": "https://relaton.org/units/iso/8030847",
+        "scheme": "iso-reference",
+        "notation": "ISO/TC 331"
+      },
+      "type": "committee"
+    },
+    {
+      "@type": "Liaison",
+      "target": {
+        "@type": "UnitRef",
+        "ref": "https://relaton.org/units/iso/9634841",
+        "scheme": "iso-reference",
+        "notation": "ISO/PC 343"
+      },
+      "type": "committee"
+    },
+    {
+      "@type": "Liaison",
+      "target": {
+        "@type": "UnitRef",
+        "ref": "https://relaton.org/orgs/iso/3182",
+        "notation": "EC - European Commission"
+      },
+      "type": "organizational"
+    },
+    {
+      "@type": "Liaison",
+      "target": {
+        "@type": "UnitRef",
+        "ref": "https://relaton.org/orgs/iso/9303",
+        "notation": "WWF"
+      },
+      "type": "organizational"
+    },
+    {
+      "@type": "Liaison",
+      "target": {
+        "@type": "UnitRef",
+        "ref": "https://relaton.org/orgs/iso/284182",
+        "notation": "ANEC"
+      },
+      "type": "organizational"
+    },
+    {
+      "@type": "Liaison",
+      "target": {
+        "@type": "UnitRef",
+        "ref": "https://relaton.org/orgs/iso/302877",
+        "notation": "FIX Protocol Ltd."
+      },
+      "type": "organizational"
+    },
+    {
+      "@type": "Liaison",
+      "target": {
+        "@type": "UnitRef",
+        "ref": "https://relaton.org/orgs/iso/624900",
+        "notation": "CDP"
+      },
+      "type": "organizational"
+    },
+    {
+      "@type": "Liaison",
+      "target": {
+        "@type": "UnitRef",
+        "ref": "https://relaton.org/orgs/iso/6390680",
+        "notation": "IETA"
+      },
+      "type": "organizational"
+    },
+    {
+      "@type": "Liaison",
+      "target": {
+        "@type": "UnitRef",
+        "ref": "https://relaton.org/orgs/iso/6819825",
+        "notation": "EEA"
+      },
+      "type": "organizational"
+    },
+    {
+      "@type": "Liaison",
+      "target": {
+        "@type": "UnitRef",
+        "ref": "https://relaton.org/orgs/iso/6847921",
+        "notation": "CB Initiative"
+      },
+      "type": "organizational"
+    },
+    {
+      "@type": "Liaison",
+      "target": {
+        "@type": "UnitRef",
+        "ref": "https://relaton.org/orgs/iso/7462715",
+        "notation": "ISEP"
+      },
+      "type": "organizational"
+    },
+    {
+      "@type": "Liaison",
+      "target": {
+        "@type": "UnitRef",
+        "ref": "https://relaton.org/orgs/iso/7650399",
+        "notation": "GABV"
+      },
+      "type": "organizational"
+    },
+    {
+      "@type": "Liaison",
+      "target": {
+        "@type": "UnitRef",
+        "ref": "https://relaton.org/orgs/iso/7679402",
+        "notation": "LMA"
+      },
+      "type": "organizational"
+    },
+    {
+      "@type": "Liaison",
+      "target": {
+        "@type": "UnitRef",
+        "ref": "https://relaton.org/orgs/iso/7764326",
+        "notation": "SASB Foundation"
+      },
+      "type": "organizational"
+    },
+    {
+      "@type": "Liaison",
+      "target": {
+        "@type": "UnitRef",
+        "ref": "https://relaton.org/orgs/iso/7898105",
+        "notation": "SVI"
+      },
+      "type": "organizational"
+    },
+    {
+      "@type": "Liaison",
+      "target": {
+        "@type": "UnitRef",
+        "ref": "https://relaton.org/orgs/iso/7944883",
+        "notation": "IIF, Inc"
+      },
+      "type": "organizational"
+    },
+    {
+      "@type": "Liaison",
+      "target": {
+        "@type": "UnitRef",
+        "ref": "https://relaton.org/orgs/iso/8404732",
+        "notation": "SPTF"
+      },
+      "type": "organizational"
+    },
+    {
+      "@type": "Liaison",
+      "target": {
+        "@type": "UnitRef",
+        "ref": "https://relaton.org/orgs/iso/10328954",
+        "notation": "PCAF Inc."
+      },
+      "type": "organizational"
+    },
+    {
+      "@type": "Liaison",
+      "target": {
+        "@type": "UnitRef",
+        "ref": "https://relaton.org/orgs/iso/10447338",
+        "notation": "UNEP FI"
+      },
+      "type": "organizational"
+    },
+    {
+      "@type": "Liaison",
+      "target": {
+        "@type": "UnitRef",
+        "ref": "https://relaton.org/orgs/iso/10520870",
+        "notation": "DTID"
+      },
+      "type": "organizational"
+    },
+    {
+      "@type": "Liaison",
+      "target": {
+        "@type": "UnitRef",
+        "ref": "https://relaton.org/orgs/iso/10937269",
+        "notation": "The Capitals Coalition"
+      },
+      "type": "organizational"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/iso/2064",
+        "abbreviation": "BSI"
+      }
+    }
   ]
 }

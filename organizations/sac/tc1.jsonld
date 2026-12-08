@@ -55,5 +55,13 @@
       "at": "2026-12-06T07:52:08Z",
       "sha256": "e30b6cfcf037c4c5b409a41770f8f54e8a3ce1aca564d539f25555847d76cbe3"
     }
-  ]
+  ],
+  "relaton:charter": {
+    "@type": "Charter",
+    "document": {
+      "@type": "DocumentRef",
+      "ref": "https://www.moj.gov.cn/pub/sfbgw/flfggz/flfggzbmgz/201711/t20171129_146068.html",
+      "identifier": "全国专业标准化技术委员会管理办法"
+    }
+  }
 }

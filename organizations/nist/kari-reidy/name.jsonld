@@ -1,0 +1,33 @@
+{
+  "@context": "https://vprofile.org/jsonld/profile/personalName",
+  "@id": "https://relaton.org/persons/nist/kari-reidy/name",
+  "completeName": "Kari Reidy",
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "nist-organization-structure",
+      "page": "https://www.nist.gov/director/nist-organization-structure",
+      "at": "2026-12-06T07:38:37Z",
+      "sha256": "27596d206cd54ce095dcd2d2f18010798838b76b75abf3572cc06c7ad0e3cb63"
+    },
+    {
+      "@type": "Source",
+      "feed": "nist-itl",
+      "page": "https://www.nist.gov/itl",
+      "at": "2026-12-06T07:38:38Z",
+      "sha256": "6243c85fe1246e5db726ee0448054c11250b1f487b8bcf34920ffe6c670fb8ad"
+    },
+    {
+      "@type": "Source",
+      "feed": "nist-itl-leadership",
+      "page": "https://www.nist.gov/itl/about-itl/itl-leadership",
+      "at": "2026-12-06T07:38:39Z",
+      "sha256": "abd7e0d515124f39ea8a917272d69c84001ee04db0f2f65f224b4cdadb3f0478"
+    },
+    {
+      "@type": "Source",
+      "feed": "org-units-research nist.md",
+      "at": "2026-12-05"
+    }
+  ]
+}

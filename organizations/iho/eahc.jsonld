@@ -61,5 +61,143 @@
       "at": "2026-12-06T07:32:39Z",
       "sha256": "62cebbcff6ab5d106e15d6e9e654b4fbb90f52e69046f0188b4358c4ce5058d1"
     }
+  ],
+  "relaton:members": [
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "name": "Brunei Darussalam"
+      },
+      "role": "member"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "name": "China"
+      },
+      "role": "member"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "name": "Democratic People's Republic of Korea"
+      },
+      "role": "member"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "name": "Indonesia"
+      },
+      "role": "member"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "name": "Japan"
+      },
+      "role": "member"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "name": "Malaysia"
+      },
+      "role": "member"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "name": "Philippines"
+      },
+      "role": "member"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "name": "Republic of Korea"
+      },
+      "role": "member"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "name": "Singapore"
+      },
+      "role": "member"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "name": "Thailand"
+      },
+      "role": "member"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "name": "Australia"
+      },
+      "role": "observer"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "name": "Cambodia"
+      },
+      "role": "observer"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "name": "Timor Leste"
+      },
+      "role": "observer"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "name": "UK"
+      },
+      "role": "observer"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "name": "USA"
+      },
+      "role": "observer"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "name": "Viet Nam"
+      },
+      "role": "observer"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "name": "GEBCO Guiding Committee"
+      },
+      "role": "observer"
+    }
   ]
 }

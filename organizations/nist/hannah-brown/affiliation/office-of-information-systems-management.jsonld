@@ -1,0 +1,13 @@
+{
+  "@context": "https://vprofile.org/jsonld/profile/affiliation",
+  "@id": "https://relaton.org/persons/nist/hannah-brown/affiliation/office-of-information-systems-management",
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "nist-organization-structure",
+      "page": "https://www.nist.gov/director/nist-organization-structure",
+      "at": "2026-12-06T07:38:37Z",
+      "sha256": "27596d206cd54ce095dcd2d2f18010798838b76b75abf3572cc06c7ad0e3cb63"
+    }
+  ]
+}

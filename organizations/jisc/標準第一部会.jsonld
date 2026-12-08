@@ -60,5 +60,13 @@
       "page": "https://github.com/metanorma/mn-samples-jis/tree/main/sources",
       "at": "2026-12-05"
     }
-  ]
+  ],
+  "relaton:charter": {
+    "@type": "Charter",
+    "document": {
+      "@type": "DocumentRef",
+      "ref": "https://laws.e-gov.go.jp/api/1/lawdata/413M60000400002",
+      "identifier": "日本産業標準調査会規則"
+    }
+  }
 }

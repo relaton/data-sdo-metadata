@@ -1,0 +1,21 @@
+{
+  "@context": "https://vprofile.org/jsonld/profile/personalName",
+  "@id": "https://relaton.org/persons/iho/capt-nicolette-le-roux-south-africa/name",
+  "completeName": "Capt. Nicolette le Roux (South Africa)",
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "iho-web",
+      "page": "https://iho.int/en/southern-african-and-islands-hc",
+      "at": "2026-12-06T07:37:39Z",
+      "sha256": "c5690b183821a6d3b49e4ecf21a7d4016067076ca1460fffcea6ab529c057e33"
+    },
+    {
+      "@type": "Source",
+      "feed": "iho-web",
+      "page": "https://iho.int/en/rhcs",
+      "at": "2026-12-06T07:32:39Z",
+      "sha256": "62cebbcff6ab5d106e15d6e9e654b4fbb90f52e69046f0188b4358c4ce5058d1"
+    }
+  ]
+}

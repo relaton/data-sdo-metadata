@@ -1,0 +1,17 @@
+{
+  "@context": "https://vprofile.org/jsonld/profile/personalProfile",
+  "@id": "https://relaton.org/persons/iho/ms-jennifer-jencks-usa",
+  "name": "https://relaton.org/persons/iho/ms-jennifer-jencks-usa/name",
+  "affiliations": [
+    "https://relaton.org/persons/iho/ms-jennifer-jencks-usa/affiliation/ircc"
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "iho-web",
+      "page": "https://iho.int/en/ircc",
+      "at": "2026-12-06T07:32:36Z",
+      "sha256": "af8d1f96c101cc7e9894d898ac30aee23355314cfbb905f784e8cd89c345a22c"
+    }
+  ]
+}

@@ -75,5 +75,124 @@
       "feed": "org-units-research calconnect.md",
       "at": "2026-12-05"
     }
+  ],
+  "relaton:liaisons": [
+    {
+      "@type": "Liaison",
+      "target": {
+        "@type": "UnitRef",
+        "scheme": "iso-reference",
+        "notation": "ISO/PC 317"
+      },
+      "type": "iso-a"
+    },
+    {
+      "@type": "Liaison",
+      "target": {
+        "@type": "UnitRef",
+        "scheme": "iso-reference",
+        "notation": "ISO/TC 37"
+      },
+      "type": "iso-a"
+    },
+    {
+      "@type": "Liaison",
+      "target": {
+        "@type": "UnitRef",
+        "scheme": "iso-reference",
+        "notation": "ISO/TC 37/SC 4"
+      },
+      "type": "iso-a"
+    },
+    {
+      "@type": "Liaison",
+      "target": {
+        "@type": "UnitRef",
+        "scheme": "iso-reference",
+        "notation": "ISO/TC 37/SC 5"
+      },
+      "type": "iso-a"
+    },
+    {
+      "@type": "Liaison",
+      "target": {
+        "@type": "UnitRef",
+        "scheme": "iso-reference",
+        "notation": "ISO/TC 46"
+      },
+      "type": "iso-a"
+    },
+    {
+      "@type": "Liaison",
+      "target": {
+        "@type": "UnitRef",
+        "scheme": "iso-reference",
+        "notation": "ISO/TC 46/SC 4"
+      },
+      "type": "iso-a"
+    },
+    {
+      "@type": "Liaison",
+      "target": {
+        "@type": "UnitRef",
+        "scheme": "iso-reference",
+        "notation": "ISO/TC 46/SC 9"
+      },
+      "type": "iso-a"
+    },
+    {
+      "@type": "Liaison",
+      "target": {
+        "@type": "UnitRef",
+        "scheme": "iso-reference",
+        "notation": "ISO/TC 154"
+      },
+      "type": "iso-a"
+    },
+    {
+      "@type": "Liaison",
+      "target": {
+        "@type": "UnitRef",
+        "scheme": "iso-reference",
+        "notation": "ISO/TC 211"
+      },
+      "type": "iso-a"
+    },
+    {
+      "@type": "Liaison",
+      "target": {
+        "@type": "UnitRef",
+        "scheme": "iso-reference",
+        "notation": "ISO/IEC JTC 1/SC 27"
+      },
+      "type": "iso-a"
+    },
+    {
+      "@type": "Liaison",
+      "target": {
+        "@type": "UnitRef",
+        "scheme": "acronym",
+        "notation": "CALEXT"
+      },
+      "type": "ietf-liaison"
+    },
+    {
+      "@type": "Liaison",
+      "target": {
+        "@type": "UnitRef",
+        "scheme": "acronym",
+        "notation": "TZDIST-bis"
+      },
+      "type": "ietf-liaison"
+    },
+    {
+      "@type": "Liaison",
+      "target": {
+        "@type": "UnitRef",
+        "scheme": "itu-t",
+        "notation": "ITU-T"
+      },
+      "type": "organizational-liaison"
+    }
   ]
 }

@@ -68,5 +68,17 @@
       "at": "2026-12-06T07:53:53Z",
       "sha256": "b23e4d52dee8aab63ed095499e2d57ec139cf56fa4ec072056bb47f1a2b6f415"
     }
-  ]
+  ],
+  "relaton:charter": {
+    "@type": "Charter",
+    "document": {
+      "@type": "DocumentRef",
+      "ref": "https://www.calconnect.org/about/technical-committees/tc-vcard/",
+      "identifier": "TC-VCARD Charter"
+    },
+    "validity": {
+      "@type": "Validity",
+      "validFrom": "2016-10"
+    }
+  }
 }

@@ -55,5 +55,111 @@
       "at": "2026-12-06T07:32:39Z",
       "sha256": "62cebbcff6ab5d106e15d6e9e654b4fbb90f52e69046f0188b4358c4ce5058d1"
     }
+  ],
+  "relaton:members": [
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "name": "Australia"
+      },
+      "role": "member"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "name": "Fiji"
+      },
+      "role": "member"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "name": "France"
+      },
+      "role": "member"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "name": "Kiribati"
+      },
+      "role": "member"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "name": "New Zealand"
+      },
+      "role": "member"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "name": "Papua New Guinea"
+      },
+      "role": "member"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "name": "Samoa"
+      },
+      "role": "member"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "name": "Solomon Islands"
+      },
+      "role": "member"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "name": "Tonga"
+      },
+      "role": "member"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "name": "UK"
+      },
+      "role": "member"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "name": "USA"
+      },
+      "role": "member"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "name": "Vanuatu"
+      },
+      "role": "member"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "name": "New Caledonia"
+      },
+      "role": "observer"
+    }
   ]
 }

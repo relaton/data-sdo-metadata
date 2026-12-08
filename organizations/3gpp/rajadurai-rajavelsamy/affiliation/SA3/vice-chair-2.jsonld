@@ -1,0 +1,29 @@
+{
+  "@context": "https://vprofile.org/jsonld/profile/affiliationRole",
+  "@id": "https://relaton.org/persons/3gpp/rajadurai-rajavelsamy/affiliation/SA3/vice-chair-2",
+  "title": "vice-chair",
+  "organizations": [
+    "https://relaton.org/units/3gpp/SA3"
+  ],
+  "validity": {
+    "@type": "Validity",
+    "validFrom": "2019-11-23",
+    "validTo": "2021-11-19"
+  },
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "3gpp-groups-page",
+      "page": "https://www.3gpp.org/3gpp-groups/service-system-aspects-sa",
+      "at": "2026-12-06T06:17:19Z",
+      "sha256": "df0d53da7fae1bef5978ce5d073cd8a40084da86b2fb465c920284262eacc514"
+    },
+    {
+      "@type": "Source",
+      "feed": "3gpp-officials-history",
+      "page": "https://www.3gpp.org/dynareport?code=TSG-WG--S3--officialsHistory.htm",
+      "at": "2026-12-06T06:17:19Z",
+      "sha256": "9e9a95a84318e1032d18fae66a74228ab87c72610039cbcd464809b979213ad7"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "@context": "https://vprofile.org/jsonld/profile/personalProfile",
+  "@id": "https://relaton.org/persons/iho/chile",
+  "name": "https://relaton.org/persons/iho/chile/name",
+  "affiliations": [
+    "https://relaton.org/persons/iho/chile/affiliation/hca"
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "iho-web",
+      "page": "https://iho.int/en/hca",
+      "at": "2026-12-06T07:40:03Z",
+      "sha256": "01d143d58a3b9596cd5b442b62c74fe6299b0ed06994a5e3684a2056da82812a"
+    },
+    {
+      "@type": "Source",
+      "feed": "iho-web",
+      "page": "https://iho.int/en/ircc",
+      "at": "2026-12-06T07:32:36Z",
+      "sha256": "af8d1f96c101cc7e9894d898ac30aee23355314cfbb905f784e8cd89c345a22c"
+    }
+  ]
+}

@@ -47,5 +47,27 @@
       "at": "2026-12-06T07:32:38Z",
       "sha256": "ecd1a7f344e1bb413194e6133d416fd006c263bc70695eabd4c0871c82d57042"
     }
+  ],
+  "relaton:liaisons": [
+    {
+      "@type": "Liaison",
+      "target": {
+        "@type": "UnitRef",
+        "scheme": "organization",
+        "notation": "IAG"
+      },
+      "type": "joint"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/iho",
+        "name": "International Hydrographic Organization",
+        "abbreviation": "IHO"
+      }
+    }
   ]
 }

@@ -1,0 +1,14 @@
+{
+  "@context": "https://vprofile.org/jsonld/profile/personalName",
+  "@id": "https://relaton.org/persons/wmo/mrutyunjay-mohapatra/name",
+  "completeName": "Mrutyunjay Mohapatra",
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "wmo-web",
+      "page": "https://wmo.int/about-us/governance",
+      "at": "2026-12-06T07:43:59Z",
+      "sha256": "0fb97af305ccfc6dfa6ae55deb2d87376f3e539c5a5376dfdc32e76623d848e5"
+    }
+  ]
+}

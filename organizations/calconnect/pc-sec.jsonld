@@ -32,5 +32,13 @@
       "feed": "org-units-research calconnect.md",
       "at": "2026-12-05"
     }
-  ]
+  ],
+  "relaton:charter": {
+    "@type": "Charter",
+    "document": {
+      "@type": "DocumentRef",
+      "ref": "https://github.com/CalConnect/SEC/blob/master/pc-sec-charter.txt",
+      "identifier": "pc-sec-charter"
+    }
+  }
 }

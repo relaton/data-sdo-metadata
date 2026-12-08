@@ -1,0 +1,35 @@
+{
+  "@context": "https://vprofile.org/jsonld/profile/personalName",
+  "@id": "https://relaton.org/persons/3gpp/sasaki-akio/name",
+  "completeName": "SASAKI, Akio",
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "3gpp-groups-page",
+      "page": "https://www.3gpp.org/about-us/project-coordination-group",
+      "at": "2026-12-06T06:17:19Z",
+      "sha256": "d1940b38f973ebd8c247773de1d8b1608c4c2d755f7c95bb22ed86f7f000a327"
+    },
+    {
+      "@type": "Source",
+      "feed": "3gpp-officials-history",
+      "page": "https://www.3gpp.org/dynareport?code=TSG-WG--PCG--officialsHistory.htm",
+      "at": "2026-12-06T06:17:19Z",
+      "sha256": "d0256bbca7b7a7a3277b80a0ce17a55220b64cfc0f4f15e2bcc864e1c4286ad2"
+    },
+    {
+      "@type": "Source",
+      "feed": "3gpp-groups-page",
+      "page": "https://www.3gpp.org/3gpp-groups/radio-access-networks-ran",
+      "at": "2026-12-06T06:17:19Z",
+      "sha256": "98ddefac7e4109ae87029e832afcce2ec9be4e2263380219ee793c1783ca97bb"
+    },
+    {
+      "@type": "Source",
+      "feed": "3gpp-officials-history",
+      "page": "https://www.3gpp.org/dynareport?code=TSG-WG--RP--officialsHistory.htm",
+      "at": "2026-12-06T06:17:19Z",
+      "sha256": "8a382a343a4117a70aad2eec666022fd1b4240c6063dc77058faee20d1589d9d"
+    }
+  ]
+}

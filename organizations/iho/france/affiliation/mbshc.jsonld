@@ -1,0 +1,23 @@
+{
+  "@context": "https://vprofile.org/jsonld/profile/affiliation",
+  "@id": "https://relaton.org/persons/iho/france/affiliation/mbshc",
+  "roles": [
+    "https://relaton.org/persons/iho/france/affiliation/mbshc/chair"
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "iho-web",
+      "page": "https://iho.int/en/mediterranean-and-black-seas-hc",
+      "at": "2026-12-06T07:37:18Z",
+      "sha256": "0ec31ef37ec5d793aaf59b99f905958e71ab1cf2a271b4f6d197250e8f7ada66"
+    },
+    {
+      "@type": "Source",
+      "feed": "iho-web",
+      "page": "https://iho.int/en/rhcs",
+      "at": "2026-12-06T07:32:39Z",
+      "sha256": "62cebbcff6ab5d106e15d6e9e654b4fbb90f52e69046f0188b4358c4ce5058d1"
+    }
+  ]
+}

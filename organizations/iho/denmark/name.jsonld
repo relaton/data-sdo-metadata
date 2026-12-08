@@ -1,0 +1,21 @@
+{
+  "@context": "https://vprofile.org/jsonld/profile/personalName",
+  "@id": "https://relaton.org/persons/iho/denmark/name",
+  "completeName": "Denmark",
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "iho-web",
+      "page": "https://iho.int/en/arctic-region-hc",
+      "at": "2026-12-06T07:37:21Z",
+      "sha256": "2e738020f231ab9ea582017e038230d27672111e51f5e547ec570f2a7269d869"
+    },
+    {
+      "@type": "Source",
+      "feed": "iho-web",
+      "page": "https://iho.int/en/rhcs",
+      "at": "2026-12-06T07:32:39Z",
+      "sha256": "62cebbcff6ab5d106e15d6e9e654b4fbb90f52e69046f0188b4358c4ce5058d1"
+    }
+  ]
+}

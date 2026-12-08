@@ -1,0 +1,29 @@
+{
+  "@context": "https://vprofile.org/jsonld/profile/affiliationRole",
+  "@id": "https://relaton.org/persons/3gpp/romano-giovanni/affiliation/RAN/vice-chair-2",
+  "title": "vice-chair",
+  "organizations": [
+    "https://relaton.org/units/3gpp/RAN"
+  ],
+  "validity": {
+    "@type": "Validity",
+    "validFrom": "2015-04-28",
+    "validTo": "2017-03-10"
+  },
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "3gpp-groups-page",
+      "page": "https://www.3gpp.org/3gpp-groups/radio-access-networks-ran",
+      "at": "2026-12-06T06:17:19Z",
+      "sha256": "98ddefac7e4109ae87029e832afcce2ec9be4e2263380219ee793c1783ca97bb"
+    },
+    {
+      "@type": "Source",
+      "feed": "3gpp-officials-history",
+      "page": "https://www.3gpp.org/dynareport?code=TSG-WG--RP--officialsHistory.htm",
+      "at": "2026-12-06T06:17:19Z",
+      "sha256": "8a382a343a4117a70aad2eec666022fd1b4240c6063dc77058faee20d1589d9d"
+    }
+  ]
+}

@@ -61,5 +61,13 @@
       "feed": "org-units-research calconnect.md",
       "at": "2026-12-05"
     }
-  ]
+  ],
+  "relaton:charter": {
+    "@type": "Charter",
+    "document": {
+      "@type": "DocumentRef",
+      "ref": "https://www.calconnect.org/about/technical-committees/tc-datetime/",
+      "identifier": "TC-DATETIME Charter"
+    }
+  }
 }
