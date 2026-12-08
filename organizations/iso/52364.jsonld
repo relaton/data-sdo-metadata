@@ -1,5 +1,5 @@
 {
-  "@context": "https://commonprofile.org/jsonld/profile/organization",
+  "@context": "https://vprofile.org/jsonld/profile/organization",
   "@id": "https://relaton.org/units/iso/52364",
   "information": [
     {
