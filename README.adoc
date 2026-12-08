@@ -60,7 +60,7 @@ The directory holds 4,515 documents at this snapshot: 27 organizations that are 
 
 `main.jsonld` is the one convention: inside the directory of a body, it is the body itself. Every other file is one unit, named by the body's own key. A file is moved or renamed whenever that reads better; a unit is reparented by editing its document, and no file moves.
 
-The previous form of this data — the vCard 4.0 records in `input.vcf` and the Paneron dataset under `sdo-metadata/` — stays in the repository until the site that serves it is retired; the documents under `organizations/` are the data.
+The previous form of this data — the vCard 4.0 records and the Paneron dataset that served sdo-register.paneron.org — left the repository when that site was retired; the documents under `organizations/` are the data, and the earlier form remains in the repository's history.
 
 == How the data is produced
 
@@ -78,7 +78,7 @@ The parsers of the gem, one per body, read the published feed and write a unit r
 
 Two converters write the documents held here:
 
-* `rake "vprofile:from-vcf[input.vcf,organizations]"` reads the vCard 4.0 records of the bodies and writes each body's `main.jsonld`: the names in every language the card states, the logo, the address and the means of contact, and the validity of the card's period as the `Validity` of its information entry. The identifier it mints is `https://relaton.org/orgs/<body>`, which is the identifier the unit records already state for their parent.
+* `rake "vprofile:from-vcf[<vcf>,organizations]"` reads the vCard 4.0 records of the bodies and writes each body's `main.jsonld`: the names in every language the card states, the logo, the address and the means of contact, and the validity of the card's period as the `Validity` of its information entry. The identifier it mints is `https://relaton.org/orgs/<body>`, which is the identifier the unit records already state for their parent. A directory that starts from vCard records brings its own file; the body documents of this directory were written by that run from the records the repository carried before the Paneron site was retired, and are maintained by hand since.
 * `rake "vprofile:from-register[<register>,organizations]"` reads a directory of unit records and writes one document per unit: the names and the abbreviations as the information of the first entry, the scope as the description, the type by the kind of the unit, the parents, and the extension members — the identifiers, the kind, the status, the successors and predecessors the events state, and the sources.
 
 === State the snapshot
