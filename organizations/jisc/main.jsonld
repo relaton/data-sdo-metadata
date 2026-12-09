@@ -4,7 +4,12 @@
   "information": [
     {
       "@type": "OrganizationalInformation",
-      "name": "JISC",
+      "name": [
+        {
+          "@value": "Japanese Industrial Standards Committee",
+          "@language": "en"
+        }
+      ],
       "abbrevName": "JISC",
       "type": "standards-body",
       "contacts": [

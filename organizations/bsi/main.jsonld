@@ -4,14 +4,20 @@
   "information": [
     {
       "@type": "OrganizationalInformation",
-      "name": "BSI",
+      "name": [
+        {
+          "@value": "British Standards Institution",
+          "@language": "en"
+        }
+      ],
       "type": "standards-body",
       "contacts": [
         {
           "@type": "Website",
           "uri": "https://www.bsigroup.com"
         }
-      ]
+      ],
+      "abbrevName": "BSI"
     }
   ]
 }
