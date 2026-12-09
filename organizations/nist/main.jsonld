@@ -4,14 +4,20 @@
   "information": [
     {
       "@type": "OrganizationalInformation",
-      "name": "NIST",
+      "name": [
+        {
+          "@value": "National Institute of Standards and Technology",
+          "@language": "en"
+        }
+      ],
       "type": "standards-body",
       "contacts": [
         {
           "@type": "Website",
           "uri": "https://www.nist.gov"
         }
-      ]
+      ],
+      "abbrevName": "NIST"
     }
   ]
 }

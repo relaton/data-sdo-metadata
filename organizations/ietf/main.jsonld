@@ -4,14 +4,20 @@
   "information": [
     {
       "@type": "OrganizationalInformation",
-      "name": "IETF",
+      "name": [
+        {
+          "@value": "Internet Engineering Task Force",
+          "@language": "en"
+        }
+      ],
       "type": "standards-body",
       "contacts": [
         {
           "@type": "Website",
           "uri": "https://www.ietf.org"
         }
-      ]
+      ],
+      "abbrevName": "IETF"
     }
   ]
 }
