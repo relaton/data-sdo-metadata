@@ -4,24 +4,14 @@
   "information": [
     {
       "@type": "OrganizationalInformation",
-      "name": [
-        {
-          "@value": "European Committee for Standardization",
-          "@language": "en"
-        },
-        {
-          "@value": "Comité Européen de Normalisation",
-          "@language": "fr"
-        }
-      ],
+      "name": "CEN",
       "type": "standards-body",
       "contacts": [
         {
           "@type": "Website",
           "uri": "https://www.cencenelec.eu"
         }
-      ],
-      "abbrevName": "CEN"
+      ]
     }
   ]
 }

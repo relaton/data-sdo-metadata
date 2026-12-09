@@ -1,0 +1,53 @@
+{
+  "@context": "https://vprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/w3c/tf-iip",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "India International Program",
+        "@language": "en"
+      },
+      "type": "group"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/orgs/w3c"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "w3c-shortname",
+      "notation": "iip",
+      "canonical": true
+    },
+    {
+      "@type": "Identifier",
+      "scheme": "w3c-id",
+      "notation": "104979"
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Task force",
+    "shared": "task-group",
+    "duration": "time-bound",
+    "scheme": "w3c"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "certainty": "stated"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "w3c-api-groups",
+      "page": "https://api.w3.org/groups/tf/iip",
+      "at": "2026-12-09T13:24:45Z",
+      "sha256": "9d4de767a3b11bef57c1765c8c1cdf4ec0d52d0953b0f2cc9201679d5ae3e3af"
+    }
+  ]
+}

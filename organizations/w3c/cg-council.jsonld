@@ -1,0 +1,53 @@
+{
+  "@context": "https://vprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/w3c/cg-council",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "Community Group Program Community Group",
+        "@language": "en"
+      },
+      "type": "group"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/orgs/w3c"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "w3c-shortname",
+      "notation": "council",
+      "canonical": true
+    },
+    {
+      "@type": "Identifier",
+      "scheme": "w3c-id",
+      "notation": "49289"
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "community group",
+    "shared": "working-group",
+    "duration": "standing",
+    "scheme": "w3c"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "certainty": "stated"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "w3c-api-groups",
+      "page": "https://api.w3.org/groups/cg/council",
+      "at": "2026-12-09T13:24:45Z",
+      "sha256": "33f37500a8d605729024a9509b32ac61921aca98a64284a4acd5ade3d88d4cdd"
+    }
+  ]
+}

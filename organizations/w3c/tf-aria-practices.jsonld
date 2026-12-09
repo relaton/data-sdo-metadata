@@ -1,0 +1,53 @@
+{
+  "@context": "https://vprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/w3c/tf-aria-practices",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "ARIA Authoring Practices Task Force",
+        "@language": "en"
+      },
+      "type": "group"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/orgs/w3c"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "w3c-shortname",
+      "notation": "aria-practices",
+      "canonical": true
+    },
+    {
+      "@type": "Identifier",
+      "scheme": "w3c-id",
+      "notation": "102172"
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Task force",
+    "shared": "task-group",
+    "duration": "time-bound",
+    "scheme": "w3c"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "certainty": "stated"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "w3c-api-groups",
+      "page": "https://api.w3.org/groups/tf/aria-practices",
+      "at": "2026-12-09T13:24:45Z",
+      "sha256": "d7b81416f6997818cebab9ffefbc89c16939080e5e61a32e94a646593ae6885c"
+    }
+  ]
+}

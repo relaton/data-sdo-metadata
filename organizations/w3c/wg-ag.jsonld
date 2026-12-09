@@ -1,0 +1,60 @@
+{
+  "@context": "https://vprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/w3c/wg-ag",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "Accessibility Guidelines Working Group",
+        "@language": "en"
+      },
+      "type": "group"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/orgs/w3c"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "w3c-shortname",
+      "notation": "ag",
+      "canonical": true
+    },
+    {
+      "@type": "Identifier",
+      "scheme": "w3c-id",
+      "notation": "35422"
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "working group",
+    "shared": "working-group",
+    "duration": "time-bound",
+    "scheme": "w3c"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "certainty": "stated"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "w3c-api-groups",
+      "page": "https://api.w3.org/groups/wg/ag",
+      "at": "2026-12-09T13:24:45Z",
+      "sha256": "372d14975e2e9a0b66dab69b9a0e97df028ec129fb622c48208f446b85564c2a"
+    }
+  ],
+  "relaton:charter": {
+    "@type": "Charter",
+    "document": {
+      "@type": "DocumentRef",
+      "ref": "https://api.w3.org/groups/wg/ag/charters/492"
+    }
+  }
+}

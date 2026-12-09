@@ -1,0 +1,66 @@
+{
+  "@context": "https://vprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/astm/e35",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "Pesticides, Antimicrobials, and Alternative Control Agents",
+        "@language": "en"
+      },
+      "description": {
+        "@value": "The purview of Committee E35 is the development of standard definitions, classifications, appropriate test methods, and recommended practices relating to efficacy, safety, quality, and impact in appropriate environments of pesticides, antiseptic and antimicrobial agents, biological agents, devices, and equipment. These activities will be coordinated with the interests of related Committees in ASTM, and with other professional and governmental organizations.",
+        "@language": "en"
+      },
+      "type": "group"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/orgs/astm"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "astm-designation",
+      "notation": "E35",
+      "canonical": true
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Technical Committee",
+    "shared": "technical-committee",
+    "duration": "standing",
+    "scheme": "astm"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "certainty": "stated"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "astm-committee-listing",
+      "page": "https://www.astm.org/membership-participation/technical-committees/committee-all",
+      "at": "2026-12-09T07:43:51Z",
+      "sha256": "0fdc028c224b6106873ac7050fd59c3c5286980d103ac5a82fa797bcecd5c1e3"
+    },
+    {
+      "@type": "Source",
+      "feed": "astm-committee-page",
+      "page": "https://www.astm.org/membership-participation/technical-committees/committee-e35",
+      "at": "2026-12-09T07:43:51Z",
+      "sha256": "e684d4a0bea9aa8aa6fa59dadf198977a5a8525a3a737cb86a17df0b19a3ff28"
+    },
+    {
+      "@type": "Source",
+      "feed": "astm-committee-scope",
+      "page": "https://www.astm.org/membership-participation/technical-committees/committee-e35/scope-e35",
+      "at": "2026-12-09T07:43:51Z",
+      "sha256": "887174125078a48d2987e5b8ad1faa7a022aaee1aaf356a9bc115ba66a1587ba"
+    }
+  ]
+}

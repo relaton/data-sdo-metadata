@@ -1,0 +1,38 @@
+{
+  "@context": "https://vprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/un/panel-of-external-auditors-of-the-united-nations-the-specialized-agencies-and-the-international-atomic-energy-agency",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "Panel of External Auditors of the United Nations, the Specialized Agencies and the International Atomic Energy Agency",
+        "@language": "en"
+      },
+      "type": "group"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/units/un/ga"
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Panel",
+    "scheme": "un"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "certainty": "stated"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "un-ga-other",
+      "page": "https://www.un.org/en/ga/about/subsidiary/other.shtml",
+      "at": "2026-12-09T08:19:45Z",
+      "sha256": "7084f79239b7433f0ddf686e45de24fd1aef122e62ba7e43803e33ce8d736ce8"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "@context": "https://vprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/etsi/icc",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "Integrated Circuit cards",
+        "@language": "en"
+      },
+      "type": "group"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/orgs/etsi"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "etsi-tb-acronym",
+      "notation": "ICC"
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "TC",
+    "shared": "technical-committee",
+    "duration": "standing",
+    "scheme": "etsi"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "concluded",
+      "validity": {
+        "@type": "Validity",
+        "validFrom": "1998-06-10"
+      },
+      "certainty": "stated"
+    }
+  ],
+  "relaton:dissolvedOn": "1998-06-10",
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "etsi-closed-tbs",
+      "page": "https://portal.etsi.org/Services/Closed-TBs",
+      "at": "2026-12-09T07:55:10Z",
+      "sha256": "6029a916b5973b3807cb7427495d46c030e314701d80f30ea14c9fb18176c307"
+    }
+  ]
+}

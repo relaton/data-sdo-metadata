@@ -1,0 +1,55 @@
+{
+  "@context": "https://vprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/astm/f42.07.04",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "Transportation/Heavy Machinery",
+        "@language": "en"
+      },
+      "type": "group"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/units/astm/f42.07"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "astm-designation",
+      "notation": "F42.07.04",
+      "canonical": true
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Subcommittee",
+    "shared": "subcommittee",
+    "duration": "standing",
+    "scheme": "astm"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "certainty": "stated"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "astm-subcommittee-listing",
+      "page": "https://www.astm.org/membership-participation/technical-committees/committee-f42/subcommittee-f42",
+      "at": "2026-12-09T07:43:51Z",
+      "sha256": "0804624f9c39da480daf357c24cf2094528d74ff44aba50a8354569f217dc6d8"
+    },
+    {
+      "@type": "Source",
+      "feed": "astm-subcommittee-page",
+      "page": "https://www.astm.org/membership-participation/technical-committees/committee-f42/subcommittee-f42/jurisdiction-f420704",
+      "at": "2026-12-09T07:43:51Z",
+      "sha256": "0ddc697eda3e9701c0277dda32e6241d865612062d64d9ff57c83d3e0e95cca1"
+    }
+  ]
+}

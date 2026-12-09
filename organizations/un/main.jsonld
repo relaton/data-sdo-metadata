@@ -1,0 +1,17 @@
+{
+  "@context": "https://vprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/orgs/un",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": "United Nations",
+      "type": "standards-body",
+      "contacts": [
+        {
+          "@type": "Website",
+          "uri": "https://www.un.org"
+        }
+      ]
+    }
+  ]
+}

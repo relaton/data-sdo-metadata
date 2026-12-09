@@ -1,0 +1,55 @@
+{
+  "@context": "https://vprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/astm/a01.29",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "Tool Steels",
+        "@language": "en"
+      },
+      "type": "group"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/units/astm/a01"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "astm-designation",
+      "notation": "A01.29",
+      "canonical": true
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Subcommittee",
+    "shared": "subcommittee",
+    "duration": "standing",
+    "scheme": "astm"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "certainty": "stated"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "astm-subcommittee-listing",
+      "page": "https://www.astm.org/membership-participation/technical-committees/committee-a01/subcommittee-a01",
+      "at": "2026-12-09T07:43:51Z",
+      "sha256": "8d93558973f9acf4f48237451f1bded20a20a5667ba81ae33a204a1d62109ed7"
+    },
+    {
+      "@type": "Source",
+      "feed": "astm-subcommittee-page",
+      "page": "https://www.astm.org/membership-participation/technical-committees/committee-a01/subcommittee-a01/jurisdiction-a0129",
+      "at": "2026-12-09T07:43:51Z",
+      "sha256": "c07ec7d37ab9e5e457d3dd8fdef583379a1419c456b63aede162908d0ccac2df"
+    }
+  ]
+}

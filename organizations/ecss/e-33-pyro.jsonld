@@ -1,0 +1,52 @@
+{
+  "@context": "https://vprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/ecss/e-33-pyro",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "Pyrotechnics",
+        "@language": "en"
+      },
+      "type": "group"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/units/ecss/technical-authority"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "ecss-discipline",
+      "notation": "E-33-Pyro",
+      "canonical": true
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Discipline",
+    "shared": "technical-area",
+    "duration": "standing",
+    "scheme": "ecss"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "validity": {
+        "@type": "Validity",
+        "validFrom": "2026-06"
+      },
+      "certainty": "stated"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "ecss-taar-difp",
+      "page": "https://ecss.nl/organization/ta-area-responsibles/",
+      "at": "2026-12-09T08:33:34Z",
+      "sha256": "34b378a728ae8e781dfd3a904d566910679948e33c4487985d37a307af76e019"
+    }
+  ]
+}

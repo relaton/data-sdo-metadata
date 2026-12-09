@@ -1,0 +1,52 @@
+{
+  "@context": "https://vprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/etsi/span",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "Services and Protocols for Advanced Networks",
+        "@language": "en"
+      },
+      "type": "group"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/orgs/etsi"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "etsi-tb-acronym",
+      "notation": "SPAN"
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "TC",
+    "shared": "technical-committee",
+    "duration": "standing",
+    "scheme": "etsi"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "concluded",
+      "validity": {
+        "@type": "Validity",
+        "validFrom": "2003-09-25"
+      },
+      "certainty": "stated"
+    }
+  ],
+  "relaton:dissolvedOn": "2003-09-25",
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "etsi-closed-tbs",
+      "page": "https://portal.etsi.org/Services/Closed-TBs",
+      "at": "2026-12-09T07:55:10Z",
+      "sha256": "6029a916b5973b3807cb7427495d46c030e314701d80f30ea14c9fb18176c307"
+    }
+  ]
+}

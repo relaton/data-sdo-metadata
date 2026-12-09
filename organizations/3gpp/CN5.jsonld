@@ -49,15 +49,22 @@
       "@type": "Source",
       "feed": "3gpp-groups-page",
       "page": "https://www.3gpp.org/3gpp-groups/closed-groups",
-      "at": "2026-12-06T06:17:19Z",
+      "at": "2026-12-09T12:29:29Z",
       "sha256": "14d915f7318064091d03ca1e4b00335aa924dd2da041e38691c75fc67e5fd0ab"
     },
     {
       "@type": "Source",
       "feed": "3gpp-officials-history",
       "page": "https://www.3gpp.org/dynareport?code=TSG-WG--N5--officialsHistory.htm",
-      "at": "2026-12-06T06:17:19Z",
+      "at": "2026-12-09T12:29:29Z",
       "sha256": "1a12fb15f0f6c4262004615e016c1bf0658e8e18705f96db39ec333e75c09f19"
+    },
+    {
+      "@type": "Source",
+      "feed": "3gpp-groups-page",
+      "page": "https://www.3gpp.org/3gpp-groups/closed-groups",
+      "at": "2026-12-06T06:17:19Z",
+      "sha256": "14d915f7318064091d03ca1e4b00335aa924dd2da041e38691c75fc67e5fd0ab"
     }
   ]
 }

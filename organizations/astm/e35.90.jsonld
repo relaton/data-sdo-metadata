@@ -1,0 +1,55 @@
+{
+  "@context": "https://vprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/astm/e35.90",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "Executive",
+        "@language": "en"
+      },
+      "type": "group"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/units/astm/e35"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "astm-designation",
+      "notation": "E35.90",
+      "canonical": true
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Subcommittee",
+    "shared": "subcommittee",
+    "duration": "standing",
+    "scheme": "astm"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "certainty": "stated"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "astm-subcommittee-listing",
+      "page": "https://www.astm.org/membership-participation/technical-committees/committee-e35/subcommittee-e35",
+      "at": "2026-12-09T07:43:51Z",
+      "sha256": "e519c30b8112c9848722ccf0e689d29768e319e40e5d88a8664ab67c07d5d993"
+    },
+    {
+      "@type": "Source",
+      "feed": "astm-subcommittee-page",
+      "page": "https://www.astm.org/membership-participation/technical-committees/committee-e35/subcommittee-e35/jurisdiction-e3590",
+      "at": "2026-12-09T07:43:51Z",
+      "sha256": "1e8b384bd5afd87ef20af69d3038c8eedade2b547ccd47582be61c2901c90ded"
+    }
+  ]
+}

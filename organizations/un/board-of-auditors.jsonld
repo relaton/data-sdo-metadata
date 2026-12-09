@@ -1,0 +1,40 @@
+{
+  "@context": "https://vprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/un/board-of-auditors",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "Board of auditors",
+        "@language": "en"
+      },
+      "type": "division"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/units/un/ga"
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Board",
+    "shared": "board",
+    "duration": "standing",
+    "scheme": "un"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "certainty": "stated"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "un-ga-boards",
+      "page": "https://www.un.org/en/ga/about/subsidiary/boards.shtml",
+      "at": "2026-12-09T08:19:45Z",
+      "sha256": "b17e1b63880c72cc562a8a94b514f5c9145b5e2a8bc4a44cd81be8ff52856c2b"
+    }
+  ]
+}

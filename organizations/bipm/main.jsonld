@@ -4,24 +4,14 @@
   "information": [
     {
       "@type": "OrganizationalInformation",
-      "name": [
-        {
-          "@value": "International Bureau of Weights and Measures",
-          "@language": "en"
-        },
-        {
-          "@value": "Bureau International des Poids et Mesures",
-          "@language": "fr"
-        }
-      ],
+      "name": "BIPM",
       "type": "standards-body",
       "contacts": [
         {
           "@type": "Website",
           "uri": "https://www.bipm.org"
         }
-      ],
-      "abbrevName": "BIPM"
+      ]
     }
   ]
 }

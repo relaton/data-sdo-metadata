@@ -1,0 +1,54 @@
+{
+  "@context": "https://vprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/ieee/nescom",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "New Standards Committee",
+        "@language": "en"
+      },
+      "type": "division"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/units/ieee/sasb"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "ieee-acronym",
+      "notation": "NesCom"
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Standing Committee",
+    "shared": "standing-committee",
+    "duration": "standing",
+    "scheme": "ieee"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "certainty": "stated"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "ieee-sasb",
+      "page": "https://standards.ieee.org/about/sasb/",
+      "at": "2026-12-09T11:47:08Z",
+      "sha256": "95817dded98652501f8ec58e541ebb769b6f0cda84a8f85bc8ffe9def8b4c088"
+    },
+    {
+      "@type": "Source",
+      "feed": "ieee-sasb-committee",
+      "page": "https://standards.ieee.org/about/sasb/nescom/",
+      "at": "2026-12-09T11:47:08Z",
+      "sha256": "e6d786b3af0f223134d34c052078c2b8f4ab69c05e81e9cfd23442a9f1407134"
+    }
+  ]
+}

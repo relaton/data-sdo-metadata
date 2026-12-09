@@ -1,0 +1,51 @@
+{
+  "@context": "https://vprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/etsi/e4p",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "Europe for Privacy-Preserving Pandemic Protection",
+        "@language": "en"
+      },
+      "type": "group"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/orgs/etsi"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "etsi-tb-acronym",
+      "notation": "E4P"
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "ISG",
+    "shared": "industry-specification-group",
+    "duration": "time-bound",
+    "scheme": "etsi"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "concluded",
+      "validity": {
+        "@type": "Validity",
+        "validFrom": "2021-06-11"
+      },
+      "certainty": "stated"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "etsi-closed-tbs",
+      "page": "https://portal.etsi.org/Services/Closed-TBs",
+      "at": "2026-12-09T07:55:10Z",
+      "sha256": "6029a916b5973b3807cb7427495d46c030e314701d80f30ea14c9fb18176c307"
+    }
+  ]
+}

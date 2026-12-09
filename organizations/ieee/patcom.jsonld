@@ -1,0 +1,54 @@
+{
+  "@context": "https://vprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/ieee/patcom",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "Patent Committee",
+        "@language": "en"
+      },
+      "type": "division"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/units/ieee/sasb"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "ieee-acronym",
+      "notation": "PatCom"
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Standing Committee",
+    "shared": "standing-committee",
+    "duration": "standing",
+    "scheme": "ieee"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "certainty": "stated"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "ieee-sasb",
+      "page": "https://standards.ieee.org/about/sasb/",
+      "at": "2026-12-09T11:47:08Z",
+      "sha256": "95817dded98652501f8ec58e541ebb769b6f0cda84a8f85bc8ffe9def8b4c088"
+    },
+    {
+      "@type": "Source",
+      "feed": "ieee-sasb-committee",
+      "page": "https://standards.ieee.org/about/sasb/patcom/",
+      "at": "2026-12-09T11:47:08Z",
+      "sha256": "c305002acbf54791f62dee3fb688a8a7d5a3b837c5aea3591ec30cfc9d499110"
+    }
+  ]
+}

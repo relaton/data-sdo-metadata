@@ -4,12 +4,7 @@
   "information": [
     {
       "@type": "OrganizationalInformation",
-      "name": [
-        {
-          "@value": "Standardization Administration of China",
-          "@language": "en"
-        }
-      ],
+      "name": "SAC",
       "abbrevName": "SAC",
       "type": "standards-body",
       "contacts": [

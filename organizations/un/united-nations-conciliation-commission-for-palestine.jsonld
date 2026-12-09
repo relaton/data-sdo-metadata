@@ -1,0 +1,38 @@
+{
+  "@context": "https://vprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/un/united-nations-conciliation-commission-for-palestine",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "United Nations Conciliation Commission for Palestine",
+        "@language": "en"
+      },
+      "type": "group"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/units/un/ga"
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Commission",
+    "scheme": "un"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "certainty": "stated"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "un-ga-commissions",
+      "page": "https://www.un.org/en/ga/about/subsidiary/commissions.shtml",
+      "at": "2026-12-09T08:19:45Z",
+      "sha256": "5e89c7e4d9e1a320bc3d44ac3d075beca4f900b1838e853e9cfedea2a7511c52"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "@context": "https://vprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/orgs/ecss",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": "European Cooperation for Space Standardization",
+      "abbrevName": "ECSS",
+      "type": "standards-body",
+      "contacts": [
+        {
+          "@type": "Website",
+          "uri": "https://ecss.nl"
+        }
+      ]
+    }
+  ]
+}
