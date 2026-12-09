@@ -61,7 +61,7 @@ The path of a file is for people; the identifier inside it is for machines. Dire
 └── evidence/                     The retained copies of the sources a fact cites that are expected to disappear, keyed by host and digest
 ```
 
-The directory holds 4,515 documents at this snapshot: 27 bodies and organs of bodies, and the units of twenty bodies. The member bodies, liaisons, secretariats and charters the unit records hold ride on the unit documents as extension members.
+The directory holds 6,264 documents at this snapshot: 29 bodies and organs of bodies, and the units of the bodies their registers state — the twenty bodies the register held, and the eight the 2026-12-09 gatherers added (W3C, OASIS, ASTM, ETSI, IEEE, ECSS, the UN and UNECE, and CENELEC beside CEN's own structure). The member bodies, liaisons, secretariats and charters the unit records hold ride on the unit documents as extension members.
 
 `main.jsonld` is the one convention: inside the directory of a body, it is the body itself. Every other file is one unit, named by the body's own key. A file is moved or renamed whenever that reads better; a unit is reparented by editing its document, and no file moves.
 

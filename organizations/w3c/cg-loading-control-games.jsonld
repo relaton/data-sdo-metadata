@@ -1,0 +1,53 @@
+{
+  "@context": "https://vprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/w3c/cg-loading-control-games",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "Loading & Control API for Web Games Community Group",
+        "@language": "en"
+      },
+      "type": "group"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/orgs/w3c"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "w3c-shortname",
+      "notation": "loading-control-games",
+      "canonical": true
+    },
+    {
+      "@type": "Identifier",
+      "scheme": "w3c-id",
+      "notation": "168436"
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "community group",
+    "shared": "working-group",
+    "duration": "standing",
+    "scheme": "w3c"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "certainty": "stated"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "w3c-api-groups",
+      "page": "https://api.w3.org/groups/cg/loading-control-games",
+      "at": "2026-12-09T13:24:45Z",
+      "sha256": "c180fc662fda0823949123aab7ca510cef326c35010f702ffa41d0c8befb042e"
+    }
+  ]
+}

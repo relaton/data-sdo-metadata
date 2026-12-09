@@ -1,0 +1,53 @@
+{
+  "@context": "https://vprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/w3c/tf-board-development",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "Board Development Committee",
+        "@language": "en"
+      },
+      "type": "group"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/orgs/w3c"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "w3c-shortname",
+      "notation": "board-development",
+      "canonical": true
+    },
+    {
+      "@type": "Identifier",
+      "scheme": "w3c-id",
+      "notation": "152308"
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Task force",
+    "shared": "task-group",
+    "duration": "time-bound",
+    "scheme": "w3c"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "certainty": "stated"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "w3c-api-groups",
+      "page": "https://api.w3.org/groups/tf/board-development",
+      "at": "2026-12-09T13:24:45Z",
+      "sha256": "a266fb1c6df4cd7ba31dfd941de06918f932da08d97c8bbe76ff43efd11b35d7"
+    }
+  ]
+}

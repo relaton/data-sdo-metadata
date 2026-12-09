@@ -1,0 +1,40 @@
+{
+  "@context": "https://vprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/ieee/b2b-trustworthy-sustainable-value-chain-of-activity-tsvc",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "B2B Trustworthy Sustainable Value Chain",
+        "@language": "en"
+      },
+      "type": "group"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/orgs/ieee"
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Industry Connections Activity",
+    "shared": "industry-connections-activity",
+    "duration": "standing",
+    "scheme": "ieee"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "certainty": "stated"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "ieee-ic-groups",
+      "page": "https://standards.ieee.org/industry-connections/groups/",
+      "at": "2026-12-09T11:47:08Z",
+      "sha256": "747f61edcd00b3de37bdd4fc466c8be7634ba8e730bf3d7d96f02b8457192acd"
+    }
+  ]
+}

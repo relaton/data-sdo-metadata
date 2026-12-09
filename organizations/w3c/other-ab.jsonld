@@ -1,0 +1,53 @@
+{
+  "@context": "https://vprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/w3c/other-ab",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "Advisory Board",
+        "@language": "en"
+      },
+      "type": "group"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/orgs/w3c"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "w3c-shortname",
+      "notation": "ab",
+      "canonical": true
+    },
+    {
+      "@type": "Identifier",
+      "scheme": "w3c-id",
+      "notation": "7756"
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "ab",
+    "shared": "advisory-board",
+    "duration": "standing",
+    "scheme": "w3c"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "certainty": "stated"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "w3c-api-groups",
+      "page": "https://api.w3.org/groups/other/ab",
+      "at": "2026-12-09T13:24:45Z",
+      "sha256": "2dc90097bcfe3232b1e3f644ef892a714dd287ad09deb6e2537ffb6f28f5e3e4"
+    }
+  ]
+}

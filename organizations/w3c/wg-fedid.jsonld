@@ -1,0 +1,60 @@
+{
+  "@context": "https://vprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/w3c/wg-fedid",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "Federated Identity Working Group",
+        "@language": "en"
+      },
+      "type": "group"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/orgs/w3c"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "w3c-shortname",
+      "notation": "fedid",
+      "canonical": true
+    },
+    {
+      "@type": "Identifier",
+      "scheme": "w3c-id",
+      "notation": "154550"
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "working group",
+    "shared": "working-group",
+    "duration": "time-bound",
+    "scheme": "w3c"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "certainty": "stated"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "w3c-api-groups",
+      "page": "https://api.w3.org/groups/wg/fedid",
+      "at": "2026-12-09T13:24:45Z",
+      "sha256": "8d7588a7847ce70b0aa0f6a3d324491abe82e203c5ab656ef39134ddc12c176d"
+    }
+  ],
+  "relaton:charter": {
+    "@type": "Charter",
+    "document": {
+      "@type": "DocumentRef",
+      "ref": "https://api.w3.org/groups/wg/fedid/charters/531"
+    }
+  }
+}

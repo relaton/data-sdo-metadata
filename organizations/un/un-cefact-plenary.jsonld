@@ -1,0 +1,40 @@
+{
+  "@context": "https://vprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/un/un-cefact-plenary",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "UN/CEFACT Plenary",
+        "@language": "en"
+      },
+      "type": "division"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/units/un/cefact"
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Plenary",
+    "shared": "general-assembly",
+    "duration": "standing",
+    "scheme": "un"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "certainty": "stated"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "unece-cefact-plenary",
+      "page": "http://web.archive.org/web/20250411101131/https://unece.org/trade/cefact/uncefact-31st-plenary",
+      "at": "2026-12-09T08:19:45Z",
+      "sha256": "fc1170353ab0ffbc3c6e785928af4f32eda021800825f70eabe9bc928ebf65a3"
+    }
+  ]
+}

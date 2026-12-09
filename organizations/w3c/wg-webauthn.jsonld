@@ -1,0 +1,60 @@
+{
+  "@context": "https://vprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/w3c/wg-webauthn",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "Web Authentication Working Group",
+        "@language": "en"
+      },
+      "type": "group"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/orgs/w3c"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "w3c-shortname",
+      "notation": "webauthn",
+      "canonical": true
+    },
+    {
+      "@type": "Identifier",
+      "scheme": "w3c-id",
+      "notation": "87227"
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "working group",
+    "shared": "working-group",
+    "duration": "time-bound",
+    "scheme": "w3c"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "certainty": "stated"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "w3c-api-groups",
+      "page": "https://api.w3.org/groups/wg/webauthn",
+      "at": "2026-12-09T13:24:45Z",
+      "sha256": "d5d04c1a3dd7aa9c51de569a48ffeeb907d5081f42e6266b659874f6985546d9"
+    }
+  ],
+  "relaton:charter": {
+    "@type": "Charter",
+    "document": {
+      "@type": "DocumentRef",
+      "ref": "https://api.w3.org/groups/wg/webauthn/charters/561"
+    }
+  }
+}

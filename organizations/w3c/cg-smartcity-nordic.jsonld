@@ -1,0 +1,53 @@
+{
+  "@context": "https://vprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/w3c/cg-smartcity-nordic",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "Nordic Chapter Smart City / Web of Things Community Group",
+        "@language": "en"
+      },
+      "type": "group"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/orgs/w3c"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "w3c-shortname",
+      "notation": "smartcity-nordic",
+      "canonical": true
+    },
+    {
+      "@type": "Identifier",
+      "scheme": "w3c-id",
+      "notation": "136159"
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "community group",
+    "shared": "working-group",
+    "duration": "standing",
+    "scheme": "w3c"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "certainty": "stated"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "w3c-api-groups",
+      "page": "https://api.w3.org/groups/cg/smartcity-nordic",
+      "at": "2026-12-09T13:24:45Z",
+      "sha256": "4f17db3d4b9816bb5b225cdc42f33b77fe1ca774c1dfe290ef85c9bce31146b0"
+    }
+  ]
+}

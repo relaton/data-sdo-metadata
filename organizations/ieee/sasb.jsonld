@@ -1,0 +1,47 @@
+{
+  "@context": "https://vprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/ieee/sasb",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "IEEE SA Standards Board",
+        "@language": "en"
+      },
+      "type": "division"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/orgs/ieee"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "ieee-acronym",
+      "notation": "SASB"
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "IEEE SA Standards Board",
+    "shared": "standards-board",
+    "duration": "standing",
+    "scheme": "ieee"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "certainty": "stated"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "ieee-sasb",
+      "page": "https://standards.ieee.org/about/sasb/",
+      "at": "2026-12-09T11:47:08Z",
+      "sha256": "95817dded98652501f8ec58e541ebb769b6f0cda84a8f85bc8ffe9def8b4c088"
+    }
+  ]
+}

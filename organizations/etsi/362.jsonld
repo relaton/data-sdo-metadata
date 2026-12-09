@@ -1,0 +1,60 @@
+{
+  "@context": "https://vprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/etsi/362",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "Safety",
+        "@language": "en"
+      },
+      "type": "group"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/orgs/etsi"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "etsi-tbid",
+      "notation": "362",
+      "canonical": true
+    },
+    {
+      "@type": "Identifier",
+      "scheme": "etsi-tb-acronym",
+      "notation": "SAFETY"
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Technical Committee",
+    "shared": "technical-committee",
+    "duration": "standing",
+    "scheme": "etsi"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "certainty": "stated"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "etsi-tb-selector",
+      "page": "https://portal.etsi.org/tb.aspx",
+      "at": "2026-12-09T07:55:10Z",
+      "sha256": "f0bdfa1a9c8abd2a1846c2a34e3083844cd7dd8a0c2af5cd275aa6e617b8ad84"
+    },
+    {
+      "@type": "Source",
+      "feed": "etsi-technical-groups",
+      "page": "https://www.etsi.org/?sfid=3066&sf_action=get_data&sf_data=all&sf_paged=7",
+      "at": "2026-12-09T07:55:10Z",
+      "sha256": "4e648f0d8e623491131d27e1e27aa44a41fb5c854247e9df917b96d0c5d29aa0"
+    }
+  ]
+}

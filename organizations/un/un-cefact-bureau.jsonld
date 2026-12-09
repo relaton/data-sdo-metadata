@@ -1,0 +1,40 @@
+{
+  "@context": "https://vprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/un/un-cefact-bureau",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "UN/CEFACT Bureau",
+        "@language": "en"
+      },
+      "type": "division"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/units/un/cefact"
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Bureau",
+    "shared": "bureau",
+    "duration": "standing",
+    "scheme": "un"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "certainty": "stated"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "unece-cefact-bureau",
+      "page": "http://web.archive.org/web/20250401010546/https://unece.org/trade/uncefact/bureau",
+      "at": "2026-12-09T08:19:45Z",
+      "sha256": "95e4d7da72b8bbc19e245601d1acc80c90d67529c36a4a2a441e08e3c69d03c4"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "@context": "https://vprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/ieee/a-technical-reference-architecture-framework-for-an-open-6g-device-ecosystem",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "A Technical Reference Architecture Framework for an Open 6G Device Ecosystem",
+        "@language": "en"
+      },
+      "type": "group"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/orgs/ieee"
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Industry Connections Activity",
+    "shared": "industry-connections-activity",
+    "duration": "standing",
+    "scheme": "ieee"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "certainty": "stated"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "ieee-ic-groups",
+      "page": "https://standards.ieee.org/industry-connections/groups/",
+      "at": "2026-12-09T11:47:08Z",
+      "sha256": "747f61edcd00b3de37bdd4fc466c8be7634ba8e730bf3d7d96f02b8457192acd"
+    }
+  ]
+}

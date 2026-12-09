@@ -4,70 +4,14 @@
   "information": [
     {
       "@type": "OrganizationalInformation",
-      "name": [
-        {
-          "@value": "International Telecommunication Union - Telecommunication Standardization Sector",
-          "@language": "en"
-        },
-        {
-          "@value": "Union internationale des télécommunications - Secteur de la normalisation des télécommunications",
-          "@language": "fr"
-        },
-        {
-          "@value": "Международный союз электросвязи - Сектор стандартизации электросвязи",
-          "@language": "ru"
-        },
-        {
-          "@value": "联合国国际电信联盟电信标准化部门",
-          "@language": "zh"
-        },
-        {
-          "@value": "الاتحاد الدولي للاتصالات - قطاع تقييس الاتصالات",
-          "@language": "ar"
-        },
-        {
-          "@value": "Unión Internacional de Telecomunicaciones - Sector de Normalización de las Telecomunicaciones",
-          "@language": "es"
-        }
-      ],
-      "abbrevName": "ITU-T",
+      "name": "ITU",
       "type": "standards-body",
-      "logo": [
-        {
-          "@type": "Image",
-          "uri": "https://www.itu.int/en/PublishingImages/itu-logo-theme-dark-blue.svg"
-        }
-      ],
       "contacts": [
         {
-          "@type": "LocatingAddress",
-          "profileId": "https://www.rfc-editor.org/rfc/rfc6350#ADR",
-          "address": "Place des Nations, Geneva, 1211, Switzerland"
-        },
-        {
-          "@type": "PhoneNumber",
-          "number": "tel:+41227305111"
-        },
-        {
-          "@type": "Email",
-          "email": "mailto:tsbmail@itu.int"
-        },
-        {
           "@type": "Website",
-          "uri": "https://www.itu.int/en/ITU-T"
+          "uri": "https://www.itu.int"
         }
-      ],
-      "validity": {
-        "@type": "Validity",
-        "validFrom": "1965-03-01"
-      }
-    }
-  ],
-  "relaton:sources": [
-    {
-      "@type": "Source",
-      "feed": "ITU Website",
-      "page": "https://www.itu.int/en/ITU-T"
+      ]
     }
   ]
 }

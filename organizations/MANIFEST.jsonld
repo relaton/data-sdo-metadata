@@ -2,30 +2,33 @@
   "@context": "https://relaton.org/jsonld/manifest",
   "@id": "https://relaton.org/manifest",
   "generated_by": {
-    "relaton": "3.1.39",
-    "at": "2026-12-09T06:30:30Z"
+    "relaton": "3.1.46",
+    "at": "2026-12-09T14:06:34Z"
   },
-  "documents": 4515,
+  "documents": 6264,
   "directories": [
     {
       "dir": "3gpp",
       "documents": 35,
       "organizations": 1,
       "feeds": [
-        "3GPP Website",
         "3gpp-groups-page",
         "3gpp-officials-history"
       ],
-      "fetched_at": "2026-12-06T06:17:19Z"
+      "fetched_at": "2026-12-09T12:29:29Z"
     },
     {
       "dir": "astm",
-      "documents": 1,
+      "documents": 209,
       "organizations": 1,
       "feeds": [
-        "ASTM Website"
+        "astm-committee-listing",
+        "astm-committee-page",
+        "astm-committee-scope",
+        "astm-subcommittee-listing",
+        "astm-subcommittee-page"
       ],
-      "fetched_at": null
+      "fetched_at": "2026-12-09T07:43:51Z"
     },
     {
       "dir": "bipm",
@@ -56,7 +59,6 @@
       "documents": 35,
       "organizations": 1,
       "feeds": [
-        "CalConnect Website",
         "calconnect-closed-tcs-page",
         "calconnect-liaisons-page",
         "calconnect-structure-page",
@@ -75,24 +77,26 @@
         "cen-apex-register",
         "cen-apex-register-disbanded"
       ],
-      "fetched_at": "2026-12-06T06:11:27Z"
+      "fetched_at": "2026-12-09T12:23:26Z"
     },
     {
       "dir": "cie",
       "documents": 33,
       "organizations": 1,
       "feeds": [
-        "CIE Website",
         "cie-web"
       ],
       "fetched_at": "2026-12-06T07:44:53Z"
     },
     {
       "dir": "clc",
-      "documents": 1,
+      "documents": 609,
       "organizations": 1,
-      "feeds": [],
-      "fetched_at": null
+      "feeds": [
+        "clc-apex-register",
+        "clc-apex-register-disbanded"
+      ],
+      "fetched_at": "2026-12-09T12:23:26Z"
     },
     {
       "dir": "csa",
@@ -106,13 +110,28 @@
       "fetched_at": "2026-12-06T07:58:26Z"
     },
     {
-      "dir": "etsi",
-      "documents": 1,
+      "dir": "ecss",
+      "documents": 39,
       "organizations": 1,
       "feeds": [
-        "ETSI Website"
+        "ecss-branches",
+        "ecss-organization",
+        "ecss-steering-board",
+        "ecss-taar-difp",
+        "ecss-technical-authority"
       ],
-      "fetched_at": null
+      "fetched_at": "2026-12-09T08:33:34Z"
+    },
+    {
+      "dir": "etsi",
+      "documents": 143,
+      "organizations": 1,
+      "feeds": [
+        "etsi-closed-tbs",
+        "etsi-tb-selector",
+        "etsi-technical-groups"
+      ],
+      "fetched_at": "2026-12-09T07:55:10Z"
     },
     {
       "dir": "iala",
@@ -128,19 +147,21 @@
       "documents": 373,
       "organizations": 1,
       "feeds": [
-        "IEC Website",
         "iec-committee-list"
       ],
       "fetched_at": "2026-12-06T06:33:34Z"
     },
     {
       "dir": "ieee",
-      "documents": 1,
+      "documents": 91,
       "organizations": 1,
       "feeds": [
-        "IEEE Website"
+        "ieee-802",
+        "ieee-ic-groups",
+        "ieee-sasb",
+        "ieee-sasb-committee"
       ],
-      "fetched_at": null
+      "fetched_at": "2026-12-09T11:47:08Z"
     },
     {
       "dir": "ietf",
@@ -151,7 +172,7 @@
         "ietf-datatracker-group-state",
         "ietf-datatracker-group-type"
       ],
-      "fetched_at": "2026-12-08T10:27:58Z"
+      "fetched_at": "2026-12-09T12:23:38Z"
     },
     {
       "dir": "iho",
@@ -168,10 +189,9 @@
       "documents": 811,
       "organizations": 1,
       "feeds": [
-        "ISO Website",
         "iso-open-data"
       ],
-      "fetched_at": "2026-12-06T04:38:51Z"
+      "fetched_at": "2026-12-09T12:23:27Z"
     },
     {
       "dir": "itu-r",
@@ -181,14 +201,13 @@
         "itu-r-disbanded-groups",
         "itu-r-studygroups"
       ],
-      "fetched_at": "2026-12-07T15:28:22Z"
+      "fetched_at": "2026-12-09T12:28:15Z"
     },
     {
       "dir": "itu-t",
       "documents": 277,
       "organizations": 1,
       "feeds": [
-        "ITU Website",
         "itu-list-mgmt",
         "itu-list-sgstructure",
         "itu-t-focusgroups",
@@ -223,12 +242,14 @@
     },
     {
       "dir": "oasis",
-      "documents": 1,
+      "documents": 210,
       "organizations": 1,
       "feeds": [
-        "OASIS Website"
+        "oasis-rest-committee",
+        "oasis-rest-committee-status",
+        "oasis-rest-project-type"
       ],
-      "fetched_at": null
+      "fetched_at": "2026-12-09T07:26:42Z"
     },
     {
       "dir": "ogc",
@@ -276,13 +297,33 @@
       "fetched_at": "2026-12-06T07:52:08Z"
     },
     {
-      "dir": "sae",
-      "documents": 1,
+      "dir": "un",
+      "documents": 124,
       "organizations": 1,
       "feeds": [
-        "SAE Website"
+        "un-ga-boards",
+        "un-ga-commissions",
+        "un-ga-committees",
+        "un-ga-councils",
+        "un-ga-other",
+        "un-main-bodies",
+        "unece-cefact-bureau",
+        "unece-cefact-introduction",
+        "unece-cefact-plenary",
+        "unece-cefact-terms-of-reference",
+        "unece-governing-bodies",
+        "unece-itc-terms-of-reference"
       ],
-      "fetched_at": null
+      "fetched_at": "2026-12-09T08:19:45Z"
+    },
+    {
+      "dir": "w3c",
+      "documents": 330,
+      "organizations": 1,
+      "feeds": [
+        "w3c-api-groups"
+      ],
+      "fetched_at": "2026-12-09T13:24:45Z"
     },
     {
       "dir": "wmo",

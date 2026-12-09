@@ -1,0 +1,70 @@
+{
+  "@context": "https://vprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/un/cefact",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "United Nations Centre for Trade Facilitation and Electronic Business (UN/CEFACT)",
+        "@language": "en"
+      },
+      "type": "division"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/units/un/ece"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "un-body-code",
+      "notation": "CEFACT",
+      "canonical": true
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "UN/CEFACT — United Nations Centre for Trade Facilitation and Electronic Business, with its Plenary and Bureau",
+    "shared": "committee",
+    "duration": "standing",
+    "scheme": "un"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "certainty": "stated"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "unece-governing-bodies",
+      "page": "http://web.archive.org/web/20250718230914/https://unece.org/governing-bodies",
+      "at": "2026-12-09T08:19:45Z",
+      "sha256": "a3857ba09c5c2535962cde3f10224ebb47dbd4fd8585b567a61da6b7f35fb4c9"
+    },
+    {
+      "@type": "Source",
+      "feed": "unece-cefact-introduction",
+      "page": "http://web.archive.org/web/20250413105945/https://unece.org/trade/uncefact/introduction",
+      "at": "2026-12-09T08:19:45Z",
+      "sha256": "bdebb8671d5c323b6526e9bee3a46afd5a2048d5aae6e098b530d8ec1d129a77"
+    },
+    {
+      "@type": "Source",
+      "feed": "unece-cefact-terms-of-reference",
+      "page": "http://web.archive.org/web/20250413124948/https://unece.org/trade/uncefact/policiesprocedures-and-termsreference",
+      "at": "2026-12-09T08:19:45Z",
+      "sha256": "74beddbf49ed0a91d837f3b7fe66143db5ad83d08d3971b8f6fe2ea9c4d99a6c"
+    }
+  ],
+  "relaton:charter": {
+    "@type": "Charter",
+    "document": {
+      "@type": "DocumentRef",
+      "ref": "http://web.archive.org/web/20250413124948/https://unece.org/trade/documents/session-documents/consolidated-uncefact-mandate-and-terms-reference",
+      "identifier": "ECE/TRADE/C/CEFACT/2017/15"
+    }
+  }
+}

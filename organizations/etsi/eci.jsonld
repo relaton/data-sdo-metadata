@@ -1,0 +1,52 @@
+{
+  "@context": "https://vprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/etsi/eci",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "Embedded Common Interface for exchangeable CA/DRM solutions",
+        "@language": "en"
+      },
+      "type": "group"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/orgs/etsi"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "etsi-tb-acronym",
+      "notation": "ECI"
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "ISG",
+    "shared": "industry-specification-group",
+    "duration": "time-bound",
+    "scheme": "etsi"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "concluded",
+      "validity": {
+        "@type": "Validity",
+        "validFrom": "2018-07-31"
+      },
+      "certainty": "stated"
+    }
+  ],
+  "relaton:dissolvedOn": "2018-07-31",
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "etsi-closed-tbs",
+      "page": "https://portal.etsi.org/Services/Closed-TBs",
+      "at": "2026-12-09T07:55:10Z",
+      "sha256": "6029a916b5973b3807cb7427495d46c030e314701d80f30ea14c9fb18176c307"
+    }
+  ]
+}

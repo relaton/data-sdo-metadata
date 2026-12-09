@@ -1,0 +1,53 @@
+{
+  "@context": "https://vprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/etsi/787",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "oneM2M",
+        "@language": "en"
+      },
+      "type": "group"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/orgs/etsi"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "etsi-tbid",
+      "notation": "787",
+      "canonical": true
+    },
+    {
+      "@type": "Identifier",
+      "scheme": "etsi-tb-acronym",
+      "notation": "oneM2M"
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "oneM2M",
+    "shared": "partnership-project",
+    "duration": "standing",
+    "scheme": "etsi"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "certainty": "stated"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "etsi-tb-selector",
+      "page": "https://portal.etsi.org/tb.aspx",
+      "at": "2026-12-09T07:55:10Z",
+      "sha256": "f0bdfa1a9c8abd2a1846c2a34e3083844cd7dd8a0c2af5cd275aa6e617b8ad84"
+    }
+  ]
+}

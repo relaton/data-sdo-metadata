@@ -1,0 +1,40 @@
+{
+  "@context": "https://vprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/un/governing-council-of-the-united-nations-human-settlements-programme-un-habitat",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "Governing Council of the United Nations Human Settlements Programme, UN - Habitat",
+        "@language": "en"
+      },
+      "type": "division"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/units/un/ga"
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Governing Council",
+    "shared": "council",
+    "duration": "standing",
+    "scheme": "un"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "certainty": "stated"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "un-ga-councils",
+      "page": "https://www.un.org/en/ga/about/subsidiary/councils.shtml",
+      "at": "2026-12-09T08:19:45Z",
+      "sha256": "954ff4fe50f8ab0363593e8f5bd77a16c55e60f90d8c944e9f09c71c58be7016"
+    }
+  ]
+}

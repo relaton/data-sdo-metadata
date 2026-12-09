@@ -1,0 +1,40 @@
+{
+  "@context": "https://vprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/un/special-committee-on-the-situation-with-regard-to-the-implementation-of-the-declaration-on-the-granting-of-independence-to-colonial-countries-and-peoples",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "Special Committee on the Situation with regard to the Implementation of the Declaration on the Granting of Independence to Colonial Countries and Peoples",
+        "@language": "en"
+      },
+      "type": "division"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/units/un/ga"
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Special Committee",
+    "shared": "committee",
+    "duration": "standing",
+    "scheme": "un"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "certainty": "stated"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "un-ga-committees",
+      "page": "https://www.un.org/en/ga/about/subsidiary/committees.shtml",
+      "at": "2026-12-09T08:19:45Z",
+      "sha256": "cf65e855b8ed2ded46d353c32b370956a6d35d9882e5336b82bea1a31bc1b8f5"
+    }
+  ]
+}

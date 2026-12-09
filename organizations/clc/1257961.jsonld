@@ -1,0 +1,58 @@
+{
+  "@context": "https://vprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/clc/1257961",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "Insulation co-ordination",
+        "@language": "en"
+      },
+      "type": "group"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/orgs/clc"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "clc-reference",
+      "notation": "CLC/SR 28",
+      "canonical": true
+    },
+    {
+      "@type": "Identifier",
+      "scheme": "clc-org-id",
+      "notation": "1257961"
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Reporting Secretariat",
+    "shared": "reportership",
+    "duration": "time-bound",
+    "scheme": "clc"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "concluded",
+      "validity": {
+        "@type": "Validity",
+        "validFrom": "2021-08-27"
+      },
+      "certainty": "stated"
+    }
+  ],
+  "relaton:dissolvedOn": "2021-08-27",
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "clc-apex-register-disbanded",
+      "page": "https://standards.cencenelec.eu/ords/f?p=305:6:::::FSP_DISB,FSP_LANG_ID:YES,25",
+      "at": "2026-12-09T12:23:26Z",
+      "sha256": "a72073520ff36e5a57595a7dbdf9b0bbb635a698137305162b8279430020b4fb"
+    }
+  ]
+}

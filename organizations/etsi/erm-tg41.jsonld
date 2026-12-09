@@ -1,0 +1,51 @@
+{
+  "@context": "https://vprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/etsi/erm-tg41",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "Wireless Industrial Applications",
+        "@language": "en"
+      },
+      "type": "group"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/units/etsi/286"
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "TG41",
+    "shared": "TG41",
+    "scheme": "etsi"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "concluded",
+      "validity": {
+        "@type": "Validity",
+        "validFrom": "2021-03-09"
+      },
+      "certainty": "stated"
+    }
+  ],
+  "relaton:dissolvedOn": "2021-03-09",
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "etsi-closed-tbs",
+      "page": "https://portal.etsi.org/Services/Closed-TBs",
+      "at": "2026-12-09T07:55:10Z",
+      "sha256": "6029a916b5973b3807cb7427495d46c030e314701d80f30ea14c9fb18176c307"
+    },
+    {
+      "@type": "Source",
+      "feed": "etsi-tb-selector",
+      "page": "https://portal.etsi.org/tb.aspx",
+      "at": "2026-12-09T07:55:10Z",
+      "sha256": "f0bdfa1a9c8abd2a1846c2a34e3083844cd7dd8a0c2af5cd275aa6e617b8ad84"
+    }
+  ]
+}

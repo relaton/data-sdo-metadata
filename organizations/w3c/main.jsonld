@@ -1,0 +1,17 @@
+{
+  "@context": "https://vprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/orgs/w3c",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": "W3C",
+      "type": "standards-body",
+      "contacts": [
+        {
+          "@type": "Website",
+          "uri": "https://www.w3.org"
+        }
+      ]
+    }
+  ]
+}

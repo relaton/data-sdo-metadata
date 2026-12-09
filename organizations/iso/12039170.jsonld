@@ -6,7 +6,7 @@
       "@type": "OrganizationalInformation",
       "name": [
         {
-          "@value": "Smart Community Infrastructures",
+          "@value": "Smart community infrastructures",
           "@language": "en"
         },
         {
@@ -48,6 +48,12 @@
     }
   ],
   "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "iso-open-data",
+      "at": "2026-12-09T12:23:27Z",
+      "sha256": "18af769a65ad601441dbd051334646be1a60f6220b336d098c6eadffa427223b"
+    },
     {
       "@type": "Source",
       "feed": "iso-open-data",
@@ -287,6 +293,15 @@
         "@type": "Agent",
         "ref": "https://relaton.org/orgs/iso/2176",
         "abbreviation": "GOST R"
+      },
+      "role": "p-member"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/iso/2188",
+        "abbreviation": "ANSI"
       },
       "role": "p-member"
     },

@@ -1,0 +1,55 @@
+{
+  "@context": "https://vprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/astm/f42.91",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "Terminology",
+        "@language": "en"
+      },
+      "type": "group"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/units/astm/f42"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "astm-designation",
+      "notation": "F42.91",
+      "canonical": true
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Subcommittee",
+    "shared": "subcommittee",
+    "duration": "standing",
+    "scheme": "astm"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "certainty": "stated"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "astm-subcommittee-listing",
+      "page": "https://www.astm.org/membership-participation/technical-committees/committee-f42/subcommittee-f42",
+      "at": "2026-12-09T07:43:51Z",
+      "sha256": "0804624f9c39da480daf357c24cf2094528d74ff44aba50a8354569f217dc6d8"
+    },
+    {
+      "@type": "Source",
+      "feed": "astm-subcommittee-page",
+      "page": "https://www.astm.org/membership-participation/technical-committees/committee-f42/subcommittee-f42/jurisdiction-f4291",
+      "at": "2026-12-09T07:43:51Z",
+      "sha256": "d1a66827f22c5cfb1303ef170d4added0cbbb63436cd4423843751056869d217"
+    }
+  ]
+}

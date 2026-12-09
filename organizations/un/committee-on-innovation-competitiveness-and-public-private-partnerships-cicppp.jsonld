@@ -1,0 +1,40 @@
+{
+  "@context": "https://vprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/un/committee-on-innovation-competitiveness-and-public-private-partnerships-cicppp",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "Committee on Innovation, Competitiveness and Public-Private Partnerships (CICPPP)",
+        "@language": "en"
+      },
+      "type": "group"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/units/un/ece"
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Sector committee",
+    "shared": "standards-committee",
+    "duration": "standing",
+    "scheme": "un"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "certainty": "stated"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "unece-governing-bodies",
+      "page": "http://web.archive.org/web/20250718230914/https://unece.org/governing-bodies",
+      "at": "2026-12-09T08:19:45Z",
+      "sha256": "a3857ba09c5c2535962cde3f10224ebb47dbd4fd8585b567a61da6b7f35fb4c9"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "@context": "https://vprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/un/ece-trans-sc-2-eg-pirrs",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "Group of Experts on the Permanent Identification of Railway Rolling Stock",
+        "@language": "en"
+      },
+      "type": "group"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/units/un/ece-trans-sc-2"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "un-symbol-organ",
+      "notation": "ECE/TRANS/SC.2/EG_PIRRS",
+      "canonical": true
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Group of Experts",
+    "shared": "expert-team",
+    "duration": "time-bound",
+    "scheme": "un"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "certainty": "stated"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "unece-itc-terms-of-reference",
+      "page": "http://web.archive.org/web/20241127234636/https://unece.org/transport/terms-reference",
+      "at": "2026-12-09T08:19:45Z",
+      "sha256": "db37a2dc0ce195295d266b35ae42119093393bbb4f988f91d1a1666ed6bcdae8"
+    }
+  ]
+}

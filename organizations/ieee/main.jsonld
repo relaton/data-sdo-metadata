@@ -4,48 +4,15 @@
   "information": [
     {
       "@type": "OrganizationalInformation",
-      "name": {
-        "@value": "Institute of Electrical and Electronics Engineers",
-        "@language": "en"
-      },
-      "abbrevName": "IEEE",
+      "name": "IEEE Standards Association",
+      "abbrevName": "IEEE SA",
       "type": "standards-body",
-      "logo": [
-        {
-          "@type": "Image",
-          "uri": "https://upload.wikimedia.org/wikipedia/commons/2/21/IEEE_logo.svg"
-        }
-      ],
       "contacts": [
         {
-          "@type": "LocatingAddress",
-          "profileId": "https://www.rfc-editor.org/rfc/rfc6350#ADR",
-          "address": "445 Hoes Lane, Piscataway, NJ, 08854, USA"
-        },
-        {
-          "@type": "PhoneNumber",
-          "number": "tel:+17329810060"
-        },
-        {
-          "@type": "Email",
-          "email": "mailto:contactcenter@ieee.org"
-        },
-        {
           "@type": "Website",
-          "uri": "https://www.ieee.org"
+          "uri": "https://standards.ieee.org"
         }
-      ],
-      "validity": {
-        "@type": "Validity",
-        "validFrom": "1991-01-01"
-      }
-    }
-  ],
-  "relaton:sources": [
-    {
-      "@type": "Source",
-      "feed": "IEEE Website",
-      "page": "https://www.ieee.org"
+      ]
     }
   ]
 }

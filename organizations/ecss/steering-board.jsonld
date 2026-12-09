@@ -1,0 +1,185 @@
+{
+  "@context": "https://vprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/ecss/steering-board",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "ECSS Steering Board",
+        "@language": "en"
+      },
+      "abbrevName": {
+        "@value": "SB",
+        "@language": "en"
+      },
+      "type": "division"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/orgs/ecss"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "ecss-slug",
+      "notation": "steering-board",
+      "canonical": true
+    },
+    {
+      "@type": "Identifier",
+      "scheme": "ecss-abbr",
+      "notation": "SB"
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Steering Board",
+    "shared": "steering-board",
+    "duration": "standing",
+    "scheme": "ecss"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "validity": {
+        "@type": "Validity",
+        "validFrom": "2025-10-14"
+      },
+      "certainty": "stated"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "ecss-organization",
+      "page": "https://ecss.nl/organization/",
+      "at": "2026-12-09T08:33:34Z",
+      "sha256": "3f7535b7db32b8696ac525eaa67e5107f2a3e03917b393930d4dc00211966420"
+    },
+    {
+      "@type": "Source",
+      "feed": "ecss-steering-board",
+      "page": "https://ecss.nl/organization/steering-board/",
+      "at": "2026-12-09T08:33:34Z",
+      "sha256": "a2936d0475a5934df71b29f439a1ecd5d50802f499309cafefd5dbff6f1a6dcf"
+    }
+  ],
+  "relaton:members": [
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/ecss/members/asi",
+        "name": "Agenzia Spaziale Italiana",
+        "abbreviation": "ASI"
+      },
+      "role": "voting-member"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/ecss/members/cnes",
+        "name": "Centre National d’Etudes Spatiales",
+        "abbreviation": "CNES"
+      },
+      "role": "voting-member"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/ecss/members/dlr",
+        "name": "Deutsches Zentrum für Luft- und Raumfahrt",
+        "abbreviation": "DLR"
+      },
+      "role": "voting-member"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/ecss/members/esa",
+        "name": "European Space Agency",
+        "abbreviation": "ESA"
+      },
+      "role": "voting-member"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/ecss/members/nso",
+        "name": "Netherlands Space Office",
+        "abbreviation": "NSO"
+      },
+      "role": "voting-member"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/ecss/members/uk-space-agency",
+        "name": "UK Space Agency"
+      },
+      "role": "voting-member"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/ecss/members/eurospace",
+        "name": "Eurospace"
+      },
+      "role": "voting-member"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/ecss/members/nsc",
+        "name": "Norwegian Space Centre",
+        "abbreviation": "NSC"
+      },
+      "role": "member"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/ecss/members/csa",
+        "name": "Canadian Space Agency",
+        "abbreviation": "CSA"
+      },
+      "role": "member"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/ecss/members/eumetsat",
+        "name": "EUMETSAT"
+      },
+      "role": "observer"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/ecss/members/cen-cenelec",
+        "name": "CEN-CENELEC"
+      },
+      "role": "observer"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/ecss/members/european-commission-dg-defis",
+        "name": "European Commission, DG DEFIS"
+      },
+      "role": "observer"
+    }
+  ]
+}

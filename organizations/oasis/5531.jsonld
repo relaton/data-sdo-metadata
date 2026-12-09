@@ -1,0 +1,65 @@
+{
+  "@context": "https://vprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/oasis/5531",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "Web Services Resource Framework (WSRF)",
+        "@language": "en"
+      },
+      "type": "group"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/orgs/oasis"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "oasis-rest-id",
+      "notation": "5531",
+      "canonical": true
+    },
+    {
+      "@type": "Identifier",
+      "scheme": "oasis-acronym",
+      "notation": "WSRF"
+    },
+    {
+      "@type": "Identifier",
+      "scheme": "oasis-url",
+      "notation": "http://oasis-open.org/committees/tc_home.php?wg_abbrev=wsrf"
+    }
+  ],
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "concluded",
+      "certainty": "stated"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "oasis-rest-committee",
+      "page": "https://www.oasis-open.org/wp-json/wp/v2/project-committee",
+      "at": "2026-12-09T07:26:42Z",
+      "sha256": "a1bb7e9e49a60f0d69ab4f0ab3a60de8195c047d292470440a521764e59b8381"
+    },
+    {
+      "@type": "Source",
+      "feed": "oasis-rest-committee-status",
+      "page": "https://www.oasis-open.org/wp-json/wp/v2/committee-status",
+      "at": "2026-12-09T07:26:42Z",
+      "sha256": "5d4b2a8f3e3881be7985a127c0c9bbbdac8d81ad002d5a7331f91acd4a5cfae2"
+    },
+    {
+      "@type": "Source",
+      "feed": "oasis-rest-project-type",
+      "page": "https://www.oasis-open.org/wp-json/wp/v2/project-type",
+      "at": "2026-12-09T07:26:42Z",
+      "sha256": "1e9931953a19ae2b715edc6dacc59bfea06a61d002485e82786cc804f543e5ed"
+    }
+  ]
+}

@@ -51,6 +51,12 @@
     {
       "@type": "Source",
       "feed": "iso-open-data",
+      "at": "2026-12-09T12:23:27Z",
+      "sha256": "18af769a65ad601441dbd051334646be1a60f6220b336d098c6eadffa427223b"
+    },
+    {
+      "@type": "Source",
+      "feed": "iso-open-data",
       "at": "2026-12-06T04:38:51Z",
       "sha256": "07707787ba0426efcdb5f193a727361f154ca395b1b63c474ec41c925d099348"
     }
@@ -384,6 +390,15 @@
       "@type": "Membership",
       "member": {
         "@type": "Agent",
+        "ref": "https://relaton.org/orgs/iso/308845",
+        "abbreviation": "ANM"
+      },
+      "role": "p-member"
+    },
+    {
+      "@type": "Membership",
+      "member": {
+        "@type": "Agent",
         "ref": "https://relaton.org/orgs/iso/308866",
         "abbreviation": "UNBS"
       },
@@ -512,15 +527,6 @@
         "@type": "Agent",
         "ref": "https://relaton.org/orgs/iso/2133",
         "abbreviation": "CAS"
-      },
-      "role": "o-member"
-    },
-    {
-      "@type": "Membership",
-      "member": {
-        "@type": "Agent",
-        "ref": "https://relaton.org/orgs/iso/308845",
-        "abbreviation": "ANM"
       },
       "role": "o-member"
     }

@@ -1,0 +1,41 @@
+{
+  "@context": "https://vprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/un/sc",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "Security Council",
+        "@language": "en"
+      },
+      "type": "division"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/orgs/un"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "un-body-code",
+      "notation": "SC",
+      "canonical": true
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Council",
+    "shared": "council",
+    "duration": "standing",
+    "scheme": "un"
+  },
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "un-main-bodies",
+      "page": "https://www.un.org/en/about-us/main-bodies",
+      "at": "2026-12-09T08:19:45Z",
+      "sha256": "d08064e3f6a203d998f14d91e197bf58746650355ac607a03829a585ce94fb9c"
+    }
+  ]
+}
