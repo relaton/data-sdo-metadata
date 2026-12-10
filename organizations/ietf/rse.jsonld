@@ -1,0 +1,67 @@
+{
+  "@context": "https://vprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/ietf/rse",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "RFC Series Editor",
+        "@language": "en"
+      },
+      "type": "group"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/orgs/ietf"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "acronym",
+      "notation": "rse"
+    },
+    {
+      "@type": "Identifier",
+      "scheme": "datatracker",
+      "notation": "1863",
+      "canonical": true
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "rfcedtyp",
+    "shared": "office",
+    "duration": "standing",
+    "scheme": "ietf"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "certainty": "stated"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "ietf-datatracker-group",
+      "page": "https://datatracker.ietf.org/api/v1/group/group/?format=json&limit=1000",
+      "at": "2026-12-10T01:52:32Z",
+      "sha256": "9296f3ecdff794844163014cc55c2d5f35cf3dde8fa890d953498c1fa25d2e1d"
+    },
+    {
+      "@type": "Source",
+      "feed": "ietf-datatracker-group-state",
+      "page": "https://datatracker.ietf.org/api/v1/name/groupstatename/?format=json&limit=100",
+      "at": "2026-12-10T01:52:32Z",
+      "sha256": "5dc9355f739e6c06c9d3b6c99b314929b58e7e84f48c5261f43374a88e073369"
+    },
+    {
+      "@type": "Source",
+      "feed": "ietf-datatracker-group-type",
+      "page": "https://datatracker.ietf.org/api/v1/name/grouptypename/?format=json&limit=100",
+      "at": "2026-12-10T01:52:32Z",
+      "sha256": "4e36f49a31c1658641ad4b6ba19067fa8522d0f74f5be7d07701fd0f5594d252"
+    }
+  ]
+}
