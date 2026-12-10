@@ -26,7 +26,7 @@ jobs:
         with:
           ruby-version: '4.0'
       - name: Install the released relaton
-        run: gem install relaton -v 3.1.48 --no-document
+        run: gem install relaton -v 3.1.48 --no-document --force
       - name: Render the site
         run: |
           ruby -rrelaton -e 'require "relaton/vprofile"; Relaton::VProfile::Site.render("organizations", "_site")'
