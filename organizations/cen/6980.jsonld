@@ -1,0 +1,53 @@
+{
+  "@context": "https://vprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/cen/6980",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "Interior wall and facade coatings",
+        "@language": "en"
+      },
+      "type": "group"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/units/cen/6121"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "cen-reference",
+      "notation": "CEN/TC 139/WG 1",
+      "canonical": true
+    },
+    {
+      "@type": "Identifier",
+      "scheme": "cen-org-id",
+      "notation": "6980"
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Working Group",
+    "shared": "working-group",
+    "duration": "time-bound",
+    "scheme": "cen"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "certainty": "stated"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "cen-apex-structure",
+      "page": "https://standards.cencenelec.eu/ords/f?p=205:29:::::FSP_ORG_ID,FSP_LANG_ID:6121,25",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "977ae11bf5959ecbefa19df77c061379fc80423f11f69b8cfe7dd62d05d2e396"
+    }
+  ]
+}

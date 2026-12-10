@@ -8,6 +8,10 @@
         "@value": "Nanotechnologies",
         "@language": "en"
       },
+      "description": {
+        "@value": "Standardization in the field of nanotechnologies that includes either or both of the following:\n\ni. understanding and control of matter and processes at the nanoscale, typically, but not exclusively below 100 nanometers in one or more dimensions, where the onset of size dependent phenomena usually enables novel applications;\n\nii. utilizing the unique properties of nanomaterials that differ from those of individual atoms, molecules or bulk matter, to create relevant innovative and advanced materials, products, devices and systems that exploit new or improved performance and functionalities.\n\nSpecific tasks include developing standards for: classification, terminology and nomenclature; metrology and instrumentation (including specifications for reference materials and traceability); test methodologies; modelling and simulation; health, safety, environmental practices and life cycle assessment; societal dimension, sustainable and responsible development; nanotechnology products and processes, quality control and performance evaluation. Standards in each of these areas could be specific to a product, process or industrial sector as for example food, cosmetic, health, mobility, construction, energy and electronics.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,15 @@
       "@type": "Source",
       "feed": "cen-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "c4120afcccf1422cea9370034c9ab8a216092336b1d452228a98431351b93b05"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "fc41172573b2650d93f4f64bc35221e04097c775ab37e4f6d824791b07aab041"
+    },
+    {
+      "@type": "Source",
+      "feed": "cen-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=205:7:::::FSP_ORG_ID:508478",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "4933aae360bb3f73ad94d5c0fc1c31ac3c1f34487553c2546d39032bc3c86389"
     },
     {
       "@type": "Source",
@@ -55,6 +66,16 @@
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
       "at": "2026-12-06T06:11:27Z",
       "sha256": "4e8ab5b96ee0a24aaa428f91015c983f99b39efa0d5c3cf44348bf6aba0b958b"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/2764",
+        "abbreviation": "AFNOR"
+      }
     }
   ]
 }

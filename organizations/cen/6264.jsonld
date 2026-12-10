@@ -8,6 +8,10 @@
         "@value": "Precious metals -  Applications in jewellery and associated products",
         "@language": "en"
       },
+      "description": {
+        "@value": "Standardization of precious metals used in jewellery and associated products. This includes the terminology and main characteristics of products manufacture using precious metals. Standardization of methods of analysis and sampling related to the nickel content in piercing posts assemblies and nickel release of consumer items which are in direct and prolonged contact with the skin.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -51,8 +55,15 @@
       "@type": "Source",
       "feed": "cen-apex-register-disbanded",
       "page": "https://standards.cencenelec.eu/ords/f?p=205:6:::::FSP_DISB,FSP_LANG_ID:YES,25",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "41edd8775c5564de6534500d7125452a71c1e772a5fcba1f6e980babb900df53"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "2bba512d31553895cbe9e55086093e4fffcff63b0e790e724feb03263674f24e"
+    },
+    {
+      "@type": "Source",
+      "feed": "cen-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=205:7:::::FSP_ORG_ID:6264",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "ebd222ddd669c32a6b160063874c074143f74813b84e9784a12315a18b66e3fe"
     },
     {
       "@type": "Source",

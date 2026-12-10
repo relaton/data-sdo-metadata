@@ -1,0 +1,18 @@
+{
+  "@context": "https://vprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/orgs/bttf 69-3",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": "BTTF 69-3",
+      "abbrevName": "BTTF 69-3",
+      "type": "standards-body",
+      "contacts": [
+        {
+          "@type": "Website",
+          "uri": "https://relaton.org/orgs/bttf 69-3"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "@context": "https://vprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/cen/7242",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "Paper and board for recycling",
+        "@language": "en"
+      },
+      "type": "group"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/units/cen/6153"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "cen-reference",
+      "notation": "CEN/TC 172/WG 2",
+      "canonical": true
+    },
+    {
+      "@type": "Identifier",
+      "scheme": "cen-org-id",
+      "notation": "7242"
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Working Group",
+    "shared": "working-group",
+    "duration": "time-bound",
+    "scheme": "cen"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "certainty": "stated"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "cen-apex-structure",
+      "page": "https://standards.cencenelec.eu/ords/f?p=205:29:::::FSP_ORG_ID,FSP_LANG_ID:6153,25",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "2700f9f1096e7d1385d133a1fbf248b382fa25ae1b0ce15124c56ecb668118f7"
+    }
+  ]
+}

@@ -8,6 +8,10 @@
         "@value": "Solar photovoltaic energy systems",
         "@language": "en"
       },
+      "description": {
+        "@value": "To prepare European Standards for systems of and components for photovoltaic conversion of solar energy into electrical energy and for all elements in the entire photovoltaic energy system. The standards will deal with EMC, Machine, CPD and LVD directives. The CLC/TC 82 will especially develop standards in areas where there are special European concerns. The CLC/TC 82 will cooperate closely with IEC TC 82 and the National Committees. The aim will be to support the accelerated market introduction by harmonization of standards.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,25 @@
       "@type": "Source",
       "feed": "clc-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CENELEC:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "4b38ff4186683563004187a3db64b7be73170c8fa16c75d4bd39ad1eb5d31d47"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "df086dd6832b59313bc395b6b5b6523c30d4f9a5e14e6d26cd7899731763f155"
+    },
+    {
+      "@type": "Source",
+      "feed": "clc-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=305:7:::::FSP_ORG_ID:1258463",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "f9623eb7d84048ec3106f66f61c50fc6d318833ce52975e04cee1452a5c8664f"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/4617",
+        "abbreviation": "CEI"
+      }
     }
   ]
 }

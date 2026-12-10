@@ -1,0 +1,53 @@
+{
+  "@context": "https://vprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/clc/1259657",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "Alignment of prEN 50153, prEN 50388 and EN 50122",
+        "@language": "en"
+      },
+      "type": "group"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/units/clc/1257173"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "clc-reference",
+      "notation": "CLC/TC 9X/WG 19",
+      "canonical": true
+    },
+    {
+      "@type": "Identifier",
+      "scheme": "clc-org-id",
+      "notation": "1259657"
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Working Group",
+    "shared": "working-group",
+    "duration": "time-bound",
+    "scheme": "clc"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "certainty": "stated"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "clc-apex-structure",
+      "page": "https://standards.cencenelec.eu/ords/f?p=305:29:::::FSP_ORG_ID,FSP_LANG_ID:1257173,25",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "77031dcae91cef40395a0dbfac8018f295aae12d62659041ee6c7aca52cc15d4"
+    }
+  ]
+}

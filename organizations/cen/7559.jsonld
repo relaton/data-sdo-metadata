@@ -1,0 +1,53 @@
+{
+  "@context": "https://vprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/cen/7559",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "Products for which the stability requirements is not dominant",
+        "@language": "en"
+      },
+      "type": "group"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/units/cen/6210"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "cen-reference",
+      "notation": "CEN/TC 229/WG 3",
+      "canonical": true
+    },
+    {
+      "@type": "Identifier",
+      "scheme": "cen-org-id",
+      "notation": "7559"
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Working Group",
+    "shared": "working-group",
+    "duration": "time-bound",
+    "scheme": "cen"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "certainty": "stated"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "cen-apex-structure",
+      "page": "https://standards.cencenelec.eu/ords/f?p=205:29:::::FSP_ORG_ID,FSP_LANG_ID:6210,25",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "a74cba1f6859b6854055fc3ad4fb31a4da26d51072af603c37e2cb3ca0c2f92e"
+    }
+  ]
+}

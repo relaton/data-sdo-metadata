@@ -8,6 +8,10 @@
         "@value": "Energy measurement  plan for organizations",
         "@language": "en"
       },
+      "description": {
+        "@value": "Development of a European standard which specifies the requirements and methodology for the design and implementation of an energy measurement plan for an organization in order to improve its energy efficiency.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -52,8 +56,15 @@
       "@type": "Source",
       "feed": "cen-apex-register-disbanded",
       "page": "https://standards.cencenelec.eu/ords/f?p=205:6:::::FSP_DISB,FSP_LANG_ID:YES,25",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "41edd8775c5564de6534500d7125452a71c1e772a5fcba1f6e980babb900df53"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "2bba512d31553895cbe9e55086093e4fffcff63b0e790e724feb03263674f24e"
+    },
+    {
+      "@type": "Source",
+      "feed": "cen-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=205:7:::::FSP_ORG_ID:2365132",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "f90f2a0ec6d3b51b39141a82bed1fcff06fada4afc6b7ead4b629c9e10efda1a"
     },
     {
       "@type": "Source",

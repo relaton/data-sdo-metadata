@@ -8,11 +8,15 @@
         "@value": "Multicore, multipair and quad data communication cables",
         "@language": "en"
       },
+      "description": {
+        "@value": "To produce European Cable Specifications for multicore and symmetrical pair/quad cables used in digital and analogue communication systems such as ISDN, LAN and data communication systems. According to the installation considerations, five categories of cables are to be considered: 1. equipment cables, 2. work area cables, 3. horizontal floor wiring cables, 4. riser cables, 5. campus cables.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
   "parentOrganization": [
-    "https://relaton.org/orgs/clc"
+    "https://relaton.org/units/clc/1257241"
   ],
   "relaton:identifiers": [
     {
@@ -46,8 +50,32 @@
       "@type": "Source",
       "feed": "clc-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CENELEC:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "4b38ff4186683563004187a3db64b7be73170c8fa16c75d4bd39ad1eb5d31d47"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "df086dd6832b59313bc395b6b5b6523c30d4f9a5e14e6d26cd7899731763f155"
+    },
+    {
+      "@type": "Source",
+      "feed": "clc-apex-structure",
+      "page": "https://standards.cencenelec.eu/ords/f?p=305:29:::::FSP_ORG_ID,FSP_LANG_ID:1257241,25",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "41c4f857112457b99ccb106f19d665cc3b2e00e937e4a5bd1656c4b3db6eb607"
+    },
+    {
+      "@type": "Source",
+      "feed": "clc-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=305:7:::::FSP_ORG_ID:1258807",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "7712dbe7297561e225287dcbb8250021774e2ece1f5fd0c32c397b099c6198c5"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/3578",
+        "abbreviation": "BSI"
+      }
     }
   ]
 }

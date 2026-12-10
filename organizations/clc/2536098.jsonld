@@ -1,0 +1,53 @@
+{
+  "@context": "https://vprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/clc/2536098",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "Equipment for testing, monitoring or measuring the protective measures in energy distribution system",
+        "@language": "en"
+      },
+      "type": "group"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/units/clc/1258743"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "clc-reference",
+      "notation": "CLC/TC 85X/WG 02",
+      "canonical": true
+    },
+    {
+      "@type": "Identifier",
+      "scheme": "clc-org-id",
+      "notation": "2536098"
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Working Group",
+    "shared": "working-group",
+    "duration": "time-bound",
+    "scheme": "clc"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "certainty": "stated"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "clc-apex-structure",
+      "page": "https://standards.cencenelec.eu/ords/f?p=305:29:::::FSP_ORG_ID,FSP_LANG_ID:1258743,25",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "f8569272bb40bd95332ffb2e4e17e7f54b267453ba33bc7dc674089d1bd6e20a"
+    }
+  ]
+}

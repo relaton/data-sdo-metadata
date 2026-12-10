@@ -8,6 +8,10 @@
         "@value": "Measuring relays and protection equipment",
         "@language": "en"
       },
+      "description": {
+        "@value": "Standardization, in link with mandate M/490, of measuring relays and protection equipment used in the various fields of electrical engineering covered by CENELEC, taking into account combinations of devices to form schemes for power system protection including the control, monitoring and process interface equipment used with those systems. Moreover, works on standards for electrical connection to ensure energy availability and security, in presence of a high ratio of Distributed Energy Resources (DER) and allowing connected generators to participate to new ways of operating grid (e.g. associated in VPPs or micro grids)\". Excluded are the following: All devices covered by standards prepared by other CENELEC technical committees, for example instrument transformers.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,25 @@
       "@type": "Source",
       "feed": "clc-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CENELEC:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "4b38ff4186683563004187a3db64b7be73170c8fa16c75d4bd39ad1eb5d31d47"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "df086dd6832b59313bc395b6b5b6523c30d4f9a5e14e6d26cd7899731763f155"
+    },
+    {
+      "@type": "Source",
+      "feed": "clc-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=305:7:::::FSP_ORG_ID:1258747",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "70f841de625c2811e301bbce85b02602e5e30e9b782e359989ca5328a3c26159"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/2793",
+        "abbreviation": "AFNOR-CEF"
+      }
     }
   ]
 }

@@ -8,6 +8,10 @@
         "@value": "CEN Workshop on Methodology for managing maintenance strategy and remanufacturing projects of large industrial equipment",
         "@language": "en"
       },
+      "description": {
+        "@value": "The role of machine and plant maintenance is gradually expanding from fault repair and preventive interventions to achieving sustainable operational integrity and availability through preventive maintenance 4.0 and, at end-oflife, remanufacturing. \n\nThis document defines a methodology that enables a new paradigm for the maintenance of large industrial equipment -specifically in the manufacturing sector- that approaches the end of its design life. The methodology is based on a systematic assessment of strategies comprised of one or more technical solutions (hardware, software, training, or a mix of those) related to the re-manufacturing or refurbishment of the equipment.  \n\nThe target group of the CWA are industrial equipment maintenance practitioners concerned with re-manufacturing or refurbishment, public authorities concerned with circular economy models for large industrial equipment, as well as research and development departments in industry and research. \n\nThe work is based on the results of the RECLAIM European project (RE-manufaCturing and Refurbishment LArge Industrial equipMent).  \n\n\nThe vision of RECLAIM is to demonstrate technologies and strategies in support of a new paradigm for the management of large industrial equipment that approaches the end of its design life. This paradigm will substantially reduce the opportunity cost of retaining strategies by allowing relatively old equipment that faces the prospect of decommissioning to reclaim its functionalities and role in the overall production system.  \n\nTo achieve this, a methodology is proposed to use the accumulated knowledge of the health status of machinery together with innovative methods, tools or services for the systematic assessment of the most appropriate lifetime extension strategy. \n\nFinally, in the annex some concrete cases from RECLAIM project will be also showcased in this CWA in order to have a direct connection between the theoretical part of the document and its concrete possible implementation.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,15 @@
       "@type": "Source",
       "feed": "cen-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "c4120afcccf1422cea9370034c9ab8a216092336b1d452228a98431351b93b05"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "fc41172573b2650d93f4f64bc35221e04097c775ab37e4f6d824791b07aab041"
+    },
+    {
+      "@type": "Source",
+      "feed": "cen-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=205:7:::::FSP_ORG_ID:3258212",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "5dfe1a21aee3e8a4848b017a7c3669d5f18f4a89d83f6e130eee5d3720df724a"
     },
     {
       "@type": "Source",
@@ -55,6 +66,16 @@
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
       "at": "2026-12-06T06:11:27Z",
       "sha256": "4e8ab5b96ee0a24aaa428f91015c983f99b39efa0d5c3cf44348bf6aba0b958b"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/4616",
+        "abbreviation": "UNI"
+      }
     }
   ]
 }

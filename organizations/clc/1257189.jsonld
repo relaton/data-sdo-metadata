@@ -8,6 +8,10 @@
         "@value": "Safety of electronic equipment within the fields of Audio/Video, Information Technology and Communication Technology",
         "@language": "en"
       },
+      "description": {
+        "@value": "- To deal with the adoption in CENELEC of technical work of IEC/TC 108 and to coordinate the work with other technical bodies at European level e.g. ETSI.  To make own standards where a particular need arises. NOTE The field of application of IEC/TC 108 is as follows: Standardization in the field of safety for audio/video and similar technology, information technology and communication technology equipment.     - To ensure that any deviation from the IEC standards, such as common modifications, special national conditions and A-deviations, is only in response to a clear and justifiable European need, such as European and national legislative needs.    - To resolve application questions e.g. raised by CCA Operational Staff Meetings relative to standards within the responsibility of CLC/TC 108X.    -To keep IEC/TC 108 informed of European requirements so that they may be considered for inclusion in IEC standards within the responsibility of IEC/TC 108.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,25 @@
       "@type": "Source",
       "feed": "clc-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CENELEC:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "4b38ff4186683563004187a3db64b7be73170c8fa16c75d4bd39ad1eb5d31d47"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "df086dd6832b59313bc395b6b5b6523c30d4f9a5e14e6d26cd7899731763f155"
+    },
+    {
+      "@type": "Source",
+      "feed": "clc-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=305:7:::::FSP_ORG_ID:1257189",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "e7bb0ab75578133e66c862108ef42c9cb7009555c594f4d82a617a8419c896bd"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/1596",
+        "abbreviation": "DKE"
+      }
     }
   ]
 }

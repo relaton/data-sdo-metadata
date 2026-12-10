@@ -8,6 +8,10 @@
         "@value": "Robotic construction system for shotcrete digitization and automation through advanced perception, cognition, mobility and additive manufacturing skills",
         "@language": "en"
       },
+      "description": {
+        "@value": "This document is applicable to the following cognitive robot platforms that address the complete chain of shotcrete application for autonomous construction, maintenance and monitoring activities of infrastructures:\na)\tan inspection and reconnaissance mobile manipulator (IRR) with cognitive perception capabilities that fuse multimodal sensors or the high precision modelling of the construction site endorsed with a metal additive manufacturing (AM) manipulator to perform reinforcement of metallic rebar;\nb)\ta shotcrete and finishing mobile manipulator (SFR) to perform wet shotcrete through concrete spay-casting, relied on visual guided robotic manipulation.\nThe planned CEN Workshop Agreement:\n–\tconcerning the mobile manipulators:\n–\tprovides terms and definitions and describes the characteristics of mobile manipulators and their components\n–\tspecifies requirements and evaluation methods for the performance of mobile manipulators \n–\tspecifies requirements for cement mix and materials\n–\tconcerning the construction site:\n–\tdefines uses cases: construction of ground support walls, repair of piles or beams, inspection and monitoring of bridge post-tensioned boxes and construction of culverts or service tunnels\n–\tprovides guidelines for mapping and navigation strategies \n–\tsensor deployment per construction site\n–\tconcerning the digitization, deals with:\n–\tautonomous decision making\n–\tinteraction with BIM\n–\tdigital twin and methods to transmit and collect data \n–\tIoT Integration with other subsystems \nThe planned CEN Workshop Agreement does not apply to safety requirements for mobile manipulators.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,15 @@
       "@type": "Source",
       "feed": "cen-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "c4120afcccf1422cea9370034c9ab8a216092336b1d452228a98431351b93b05"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "fc41172573b2650d93f4f64bc35221e04097c775ab37e4f6d824791b07aab041"
+    },
+    {
+      "@type": "Source",
+      "feed": "cen-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=205:7:::::FSP_ORG_ID:3572914",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "e8df678c3a617181e0b79c596ebab0b87854a33c69bdb996ed0c5d1bc44ec5bb"
     },
     {
       "@type": "Source",
@@ -55,6 +66,16 @@
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
       "at": "2026-12-06T06:11:27Z",
       "sha256": "4e8ab5b96ee0a24aaa428f91015c983f99b39efa0d5c3cf44348bf6aba0b958b"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/4616",
+        "abbreviation": "UNI"
+      }
     }
   ]
 }

@@ -8,6 +8,10 @@
         "@value": "Space heating and/or cooling appliances without integral thermal sources",
         "@language": "en"
       },
+      "description": {
+        "@value": "− to prepare product standards defining the characteristics of space heating and/or cooling appliances without integral heat source (e.g. radiators, panels, convectors with or without a fan);\n− to prepare test standards for determining the nominal thermal output of abovementioned appliances in order to provide a common basis for their evaluation as well as to determine the thermal output in different operating conditions to be used as a basis for designing heating and/or cooling systems, insuring the reproducibility and repeatability of test data within stated tolerances;\n− to prepare product standards defining the characteristics of radiators valves and fittings operated automatically or manually with or without presetting to control the thermal exchange;\n− to specify methods and procedures to evaluate all the characteristics included in product standards;\n− to define criteria and procedures to provide factory product controls to maintain the product characteristics within stated tolerances;\n− to take the responsibility to follow product standards developed by ISO/TC 205 dealing with the same subject matter.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,15 @@
       "@type": "Source",
       "feed": "cen-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "c4120afcccf1422cea9370034c9ab8a216092336b1d452228a98431351b93b05"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "fc41172573b2650d93f4f64bc35221e04097c775ab37e4f6d824791b07aab041"
+    },
+    {
+      "@type": "Source",
+      "feed": "cen-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=205:7:::::FSP_ORG_ID:6112",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "192beb9f2092df006eb69ff46cd3b16c9625ff7e973e4baf7b1139d9be78ca31"
     },
     {
       "@type": "Source",
@@ -55,6 +66,16 @@
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
       "at": "2026-12-06T06:11:27Z",
       "sha256": "4e8ab5b96ee0a24aaa428f91015c983f99b39efa0d5c3cf44348bf6aba0b958b"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/4616",
+        "abbreviation": "UNI"
+      }
     }
   ]
 }

@@ -8,6 +8,10 @@
         "@value": "Measuring instruments including electronic devices",
         "@language": "en"
       },
+      "description": {
+        "@value": "To prepare harmonized standards for measuring instruments including electronic devices or associated with other electrotechnical instruments. These standards will be related to the incorporation into the European standardization of relevant OIML working results. They may be used as the standard references for the applicable EC Directives in the metrology field.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,15 @@
       "@type": "Source",
       "feed": "clc-apex-register-disbanded",
       "page": "https://standards.cencenelec.eu/ords/f?p=305:6:::::FSP_DISB,FSP_LANG_ID:YES,25",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "a72073520ff36e5a57595a7dbdf9b0bbb635a698137305162b8279430020b4fb"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "406023de87155c686d63e31007043627a682dcac4f217f88bdcf43c5a3fb11ca"
+    },
+    {
+      "@type": "Source",
+      "feed": "clc-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=305:7:::::FSP_ORG_ID:1257207",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "3dce7f8a08b495ad5662a459c7b8809a759d9774a6a0697721a80b54900311ac"
     }
   ]
 }

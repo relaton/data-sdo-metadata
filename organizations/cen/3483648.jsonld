@@ -8,6 +8,10 @@
         "@value": "Guidelines for characterization of extracts for the recycling/upcycling of organic agrifood wastes",
         "@language": "en"
       },
+      "description": {
+        "@value": "The planned workshop intends to specify the methodologies for the analysis of aqueous natural antioxidant extracts obtained from wastes and by-products of the agri-food industry. These methodologies encompass the determination of total polyphenols content, total flavonoid content and antioxidant activity assessment through colorimetric assays employing various techniques. The method for quantifying total polyphenol content involves the use of the Folin-Ciocalteau reagent, while the total flavonoid content is determined using the aluminium chloride method. Multiple methods for evaluating antioxidant activity are described, including ABTS, DPPH, and FRAP assays.\n\nThe planned document is applicable to aqueous extracts obtained from agri-food waste and by-products, specifically those originated from vegetables and fruits. Depending on the specific matrix and composition of the extract, it may be necessary to employ different methods for characterizing these extracts.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,15 @@
       "@type": "Source",
       "feed": "cen-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "c4120afcccf1422cea9370034c9ab8a216092336b1d452228a98431351b93b05"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "fc41172573b2650d93f4f64bc35221e04097c775ab37e4f6d824791b07aab041"
+    },
+    {
+      "@type": "Source",
+      "feed": "cen-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=205:7:::::FSP_ORG_ID:3483648",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "256dba127905972e9d358ca3d9068026cd5295886af82ae11332dea52759c41a"
     },
     {
       "@type": "Source",
@@ -55,6 +66,16 @@
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
       "at": "2026-12-06T06:11:27Z",
       "sha256": "4e8ab5b96ee0a24aaa428f91015c983f99b39efa0d5c3cf44348bf6aba0b958b"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/2565",
+        "abbreviation": "UNE"
+      }
     }
   ]
 }

@@ -1,0 +1,53 @@
+{
+  "@context": "https://vprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/clc/2663302",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "HD 60364-7-716",
+        "@language": "en"
+      },
+      "type": "group"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/units/clc/1257163"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "clc-reference",
+      "notation": "CLC/TC 64/WG 31",
+      "canonical": true
+    },
+    {
+      "@type": "Identifier",
+      "scheme": "clc-org-id",
+      "notation": "2663302"
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Working Group",
+    "shared": "working-group",
+    "duration": "time-bound",
+    "scheme": "clc"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "certainty": "stated"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "clc-apex-structure",
+      "page": "https://standards.cencenelec.eu/ords/f?p=305:29:::::FSP_ORG_ID,FSP_LANG_ID:1257163,25",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "474e08a8b15061c115796cd37918f7bca718b2d188a6a79e43bab4f9eb130b9e"
+    }
+  ]
+}

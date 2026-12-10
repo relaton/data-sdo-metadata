@@ -8,6 +8,10 @@
         "@value": "Communication systems for meters",
         "@language": "en"
       },
+      "description": {
+        "@value": "Standardization of communications interfaces for metering and submetering systems for Water, Fuel Gases, Heat and similar energies and fluids where the protocols are applied to the meters, sensors and actuators and systems used to provide metering services. Security features like Confidentiality, Authenticity and Integrity are provided at the application and lower layers. Cooperation with CENELEC and ETSI, in relation to consistent protocol and use of spectrum, is an essential condition for achieving interoperability between entities in systems. Excluded from this scope are areas, which are under the responsibility of CLC/TC 205 and CEN/TC 247",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,15 @@
       "@type": "Source",
       "feed": "cen-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "c4120afcccf1422cea9370034c9ab8a216092336b1d452228a98431351b93b05"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "fc41172573b2650d93f4f64bc35221e04097c775ab37e4f6d824791b07aab041"
+    },
+    {
+      "@type": "Source",
+      "feed": "cen-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=205:7:::::FSP_ORG_ID:6275",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "76dc5f02aad36ec7b85c849c21bb4e0758f203d14c5d75d6a79a47beb63d7742"
     },
     {
       "@type": "Source",
@@ -55,6 +66,16 @@
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
       "at": "2026-12-06T06:11:27Z",
       "sha256": "4e8ab5b96ee0a24aaa428f91015c983f99b39efa0d5c3cf44348bf6aba0b958b"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/1615",
+        "abbreviation": "DIN"
+      }
     }
   ]
 }

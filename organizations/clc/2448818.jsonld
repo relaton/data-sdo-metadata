@@ -8,6 +8,10 @@
         "@value": "Safety of measuring, control, and laboratory equipment",
         "@language": "en"
       },
+      "description": {
+        "@value": "To prepare harmonised safety standards for test and measurement equipment, industrial- process control equipment, and laboratory equipment wherever they are used. Such equipment includes:a) equipment and systems to measure, test, generate, and analyse, simple and complex electromagnetic quantities and equipment that by electromagnetic means measure physical quantities.Note: Aspects of this equipment other than safety are covered by other technical committees.b) equipment and systems for industrial-process measurement and control.Note: Aspects of this equipment other than safety are covered by TC 65 except that SC 65A has a Horizontal Safety Function relating to the functional safety of electrical/electronic/ programmable electronic systems and SC 65B is responsible for the functional safety of programmable controllers.c) laboratory equipment for analysis, handling and preparation of materials.Note: This equipment includes measuring instruments, systems and their accessories, for preparation, treatment and analysis of materials in the fields of research, medicine, industry and education, and for environmental monitoring.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,25 @@
       "@type": "Source",
       "feed": "clc-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CENELEC:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "4b38ff4186683563004187a3db64b7be73170c8fa16c75d4bd39ad1eb5d31d47"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "df086dd6832b59313bc395b6b5b6523c30d4f9a5e14e6d26cd7899731763f155"
+    },
+    {
+      "@type": "Source",
+      "feed": "clc-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=305:7:::::FSP_ORG_ID:2448818",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "d2764d48b45918fb0b95e9b6dfc85b1c5943082b4bd354c1bb57265bfd8d0891"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/3578",
+        "abbreviation": "BSI"
+      }
     }
   ]
 }

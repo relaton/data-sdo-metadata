@@ -8,6 +8,10 @@
         "@value": "Switches, boxes and enclosures for household and similar purposes, plugs and socket outlet for D.C.",
         "@language": "en"
       },
+      "description": {
+        "@value": "a) To prepare standards for general purpose switches including electronic switches, time-delay switches, remote control switches and isolating switches, Fireman’s switches, for a.c. only, with rated voltage not exceeding 440 V, and with a maximum rated current not exceeding 125 A, intended for household and similar purposes, either indoors or outdoors. b) To prepare standards for switches and related accessories for use in Home and Building Electronic Systems (HBES), with a working voltage not exceeding 250 V a.c. and a rated current up to and including 16 A, intended for household and similar purposes, either indoors or outdoors and to associate electronic extension units. c) To prepare standards for general purpose plugs and fixed and portable socketoutlets,\nwith a rated voltage not exceeding 440 V d.c. and a rated current not exceeding 10A, intended to be used in restricted access areas where only skilled or instructed people have access. d) To prepare standards for general purpose boxes and enclosures for household devices, boxes and enclosures with provision for suspension means, connecting boxes and enclosures, floor boxes and enclosures, enclosures for housing protective devices and similar power consuming devices with a rated voltage not exceeding 440 V, intended for\nhousehold and similar purposes, either indoors or outdoors. e) To prepare standards for ancillary products which relate to/incorporate products covered by a), b), c), e.g. luminaire couplers, adaptors/cable reels, indicator light units, etc.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,25 @@
       "@type": "Source",
       "feed": "clc-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CENELEC:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "4b38ff4186683563004187a3db64b7be73170c8fa16c75d4bd39ad1eb5d31d47"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "df086dd6832b59313bc395b6b5b6523c30d4f9a5e14e6d26cd7899731763f155"
+    },
+    {
+      "@type": "Source",
+      "feed": "clc-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=305:7:::::FSP_ORG_ID:1257219",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "2f5ee8017145b38feabfbfc93d209502ada79e1d785edc81dcf0b259aa1f0614"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/4617",
+        "abbreviation": "CEI"
+      }
     }
   ]
 }

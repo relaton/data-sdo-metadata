@@ -8,6 +8,10 @@
         "@value": "Electrical energy measurement and control",
         "@language": "en"
       },
+      "description": {
+        "@value": "Standardization in the field for metering equipment and systems (using whenever possible IEC standards), including smart metering systems, for electrical energy measurement, tariff- and load control, customer information and payment, for use in power stations, along the network and at energy end users, as well as to prepare international standards for meter test equipment and methods. Excluded: Standardization for the interface of metering equipment for interconnection lines and industrial consumers and producers requiring energy management type interfaces to the control system, covered by IEC/TC 57",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,25 @@
       "@type": "Source",
       "feed": "clc-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CENELEC:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "4b38ff4186683563004187a3db64b7be73170c8fa16c75d4bd39ad1eb5d31d47"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "df086dd6832b59313bc395b6b5b6523c30d4f9a5e14e6d26cd7899731763f155"
+    },
+    {
+      "@type": "Source",
+      "feed": "clc-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=305:7:::::FSP_ORG_ID:1257151",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "bf5c150a6604354041c00e22cb79d2137c9660d0beb2554fb6784d02f1a8b81c"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/2793",
+        "abbreviation": "AFNOR-CEF"
+      }
     }
   ]
 }

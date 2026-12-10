@@ -8,6 +8,10 @@
         "@value": "Pressure gauges - Thermometers - Means of measuring and/or recording temperature in the cold chain",
         "@language": "en"
       },
+      "description": {
+        "@value": "Standardization of basic and general terms, of dimensional and qualitative and safety requirements (dials, scales, accuracy, junction parts : shank, socket, etc., installation accessories) and of test methods for checking fitness for purpose of pressure gauges such as industrial dial pressure gauges, pressure gauges with electrical limit contact devices and pressure gauges for checking the pressure and/or inflation of tyres according to Directive 86/217/EEC of May 1986. Pressure gauges used in welding, cutting and allied processes are excluded (covered by CEN/TC 121).",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -51,8 +55,15 @@
       "@type": "Source",
       "feed": "cen-apex-register-disbanded",
       "page": "https://standards.cencenelec.eu/ords/f?p=205:6:::::FSP_DISB,FSP_LANG_ID:YES,25",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "41edd8775c5564de6534500d7125452a71c1e772a5fcba1f6e980babb900df53"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "2bba512d31553895cbe9e55086093e4fffcff63b0e790e724feb03263674f24e"
+    },
+    {
+      "@type": "Source",
+      "feed": "cen-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=205:7:::::FSP_ORG_ID:6123",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "f7beba170f55ca7fc67c498d4055fa6e99c586ef6a2af7fab6bcdd06150cea71"
     },
     {
       "@type": "Source",

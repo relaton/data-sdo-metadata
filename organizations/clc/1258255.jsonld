@@ -8,6 +8,10 @@
         "@value": "Environmental standardization",
         "@language": "en"
       },
+      "description": {
+        "@value": "To promote activities in CENELEC relevant to minimising any detrimental impact of Electrotechnical activities on the natural environment. To communicate with and give advice to CENELEC BT and Technical Committees on questions relating to work on environmental issues with the aim of ensuring consistency in CENELEC standards, and to develop and promote guidance where relevant. BTWG 85-3 shall consider all aspects of the protection of the natural environment against detrimental impact from a product, a group of products, or a system, using electrical technology including electronics and communications. EMC and EMF aspects are excluded, but relevant developments will be noted. BTWG 85-3 shall work with IEC, CEN and the CENELEC co-operating partners and other organizations as appropiate for example, by encouraging the use of IEC Guide 109, 1995. Natural environment: attributes which affect the quality of life, such as water, air and soil quality, conservation of energy, and materials and avoidance of waste (as given in IEC Guide 109, 1995).",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -44,8 +48,15 @@
       "@type": "Source",
       "feed": "clc-apex-register-disbanded",
       "page": "https://standards.cencenelec.eu/ords/f?p=305:6:::::FSP_DISB,FSP_LANG_ID:YES,25",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "a72073520ff36e5a57595a7dbdf9b0bbb635a698137305162b8279430020b4fb"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "406023de87155c686d63e31007043627a682dcac4f217f88bdcf43c5a3fb11ca"
+    },
+    {
+      "@type": "Source",
+      "feed": "clc-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=305:7:::::FSP_ORG_ID:1258255",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "15415387379589ff09838d375c53cf968d5323214a1cce6000962b287d72a887"
     }
   ]
 }

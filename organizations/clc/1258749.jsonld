@@ -8,6 +8,10 @@
         "@value": "ENTSO-E standardization activities",
         "@language": "en"
       },
+      "description": {
+        "@value": "- Continuously analysing European Network Codes and ENTSO-E work programme for their relevance for standardization, gaps, overlapping and contradicting issues in cooperation with relevant Technical Bodies of CENELEC and cooperation partners,   - Defining a process to identify and involve the relevant Technical Bodies and committees in ENTSO-E and CENELEC concerning these issues.   - Informing CENELEC Technical Bodies about network codes, and inform CEN, if and when relevant, of any network code which might be of interest.   - Facilitating and initiating necessary work programmes together with responsible Technical Bodies inside CENELEC and with ENTSO-E committees for Network Codes in order to initiate new standards or modification of standards based on the requirements of the network codes (examples: testing procedures for compliance to network code requirements, terminology, etc.)    - Based on the Memorandum of Understanding (MoU)     - developing a strategy to combine the ENTSO-E Network Codes and CENELEC standards with each other and at the same time considering the duties of both parties     - being the operational body for the MoU and the contact to ENTSO-E in this respect.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -44,8 +48,15 @@
       "@type": "Source",
       "feed": "clc-apex-register-disbanded",
       "page": "https://standards.cencenelec.eu/ords/f?p=305:6:::::FSP_DISB,FSP_LANG_ID:YES,25",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "a72073520ff36e5a57595a7dbdf9b0bbb635a698137305162b8279430020b4fb"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "406023de87155c686d63e31007043627a682dcac4f217f88bdcf43c5a3fb11ca"
+    },
+    {
+      "@type": "Source",
+      "feed": "clc-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=305:7:::::FSP_ORG_ID:1258749",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "7ba2fee13932417799fea9f71d71f2e68c3cc5adc34f63772ec7a4a737898a59"
     }
   ]
 }

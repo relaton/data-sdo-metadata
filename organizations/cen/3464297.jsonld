@@ -8,6 +8,10 @@
         "@value": "E-Shyips - Pre-normative plan for H2 applications to passenger ships - Guidelines for H2 passenger ships from the early stage of design",
         "@language": "en"
       },
+      "description": {
+        "@value": "The goal of this CEN/WS is the development of a CWA which provides a set of design and installation recommendations for the arrangement and installation of propulsion systems, using hydrogen as fuel, on passenger ships. No new safety requirements are defined in the CWA, but these recommendations can be used for a risk assessment, leveraging on existing standards (e.g. HAZOP, HAZID, FMECA), to be applicable already from the early design phases and discriminating based on the presence of passengers on board. These recommendations can be useful for a risk assessment (to be carried out in a second stage), but the risk assessment is not the focus of this CWA. The document leverages on the results of the experiments carried out within the EU e-SHyIPS project. Ultimately the document is expected to benefit the industry also in terms of knowledge sharing and policy makers for the update of relevant documents",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,15 @@
       "@type": "Source",
       "feed": "cen-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "c4120afcccf1422cea9370034c9ab8a216092336b1d452228a98431351b93b05"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "fc41172573b2650d93f4f64bc35221e04097c775ab37e4f6d824791b07aab041"
+    },
+    {
+      "@type": "Source",
+      "feed": "cen-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=205:7:::::FSP_ORG_ID:3464297",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "d840b47c913180b6a61fc9e7ab284d98a7a4bd59608a19e7c531386cf71718ce"
     },
     {
       "@type": "Source",
@@ -55,6 +66,16 @@
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
       "at": "2026-12-06T06:11:27Z",
       "sha256": "4e8ab5b96ee0a24aaa428f91015c983f99b39efa0d5c3cf44348bf6aba0b958b"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/4616",
+        "abbreviation": "UNI"
+      }
     }
   ]
 }

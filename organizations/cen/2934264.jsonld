@@ -8,6 +8,10 @@
         "@value": "Animal health diagnostic analyses",
         "@language": "en"
       },
+      "description": {
+        "@value": "Standardization in the field of animal health,\n\n-including: \n-performing diagnostic methods; \n-quality control of diagnostic reagents;\n-data management;\n-excluding: \n-animal welfare and zootechnics;\n-taking into account, without contradicting:\n-requirements and recommendations already covered by the World Organisation for Animal Health (OIE), European Union regulations and European Union Reference Laboratories (EURLs);\n\nStandards on primary production in microbiology of the food chain as dealt with in CEN/TC 463 and related standards applicable inter alia in the field of animal health.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,15 @@
       "@type": "Source",
       "feed": "cen-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "c4120afcccf1422cea9370034c9ab8a216092336b1d452228a98431351b93b05"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "fc41172573b2650d93f4f64bc35221e04097c775ab37e4f6d824791b07aab041"
+    },
+    {
+      "@type": "Source",
+      "feed": "cen-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=205:7:::::FSP_ORG_ID:2934264",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "54e117c4e8d692a64a7b564b4e5108ad70afebe6640cb700f3d17ce94c214a44"
     },
     {
       "@type": "Source",
@@ -55,6 +66,16 @@
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
       "at": "2026-12-06T06:11:27Z",
       "sha256": "4e8ab5b96ee0a24aaa428f91015c983f99b39efa0d5c3cf44348bf6aba0b958b"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/2764",
+        "abbreviation": "AFNOR"
+      }
     }
   ]
 }

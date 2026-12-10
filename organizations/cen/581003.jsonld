@@ -8,6 +8,10 @@
         "@value": "Quality management and corresponding general aspects for medical devices",
         "@language": "en"
       },
+      "description": {
+        "@value": "The objective of the joint Technical Committee is to contribute to, and where necessary draft, suitable standards for \"Quality management and corresponding general aspects for medical devices\" that are applicable internationally and relevant to the essential requirements of EU Directives. The joint Technical Committee closely cooperates with ISO/TC 210 'Quality management and corresponding general aspects for medical devices' in the development of standards and revisions. The objective of the joint Technical Committee is to contribute to a further global harmonization of standards in close co-operation with ISO/TC 210. In principle the\nstandards are drafted by ISO/TC 210 under the Vienna agreement with ISO-lead, including the joint work programme with IEC/SC 62.\nThe joint Technical Committee will liaise with other Technical Committees \n- to achieve a coherent set of horizontal and product standards;\n- to minimize the necessity for additional European requirements;\n- to advise on aspects concerning quality management and risk management to ensure an optimal use of EN ISO 13485 and EN ISO 14971.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -47,8 +51,15 @@
       "@type": "Source",
       "feed": "cen-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "c4120afcccf1422cea9370034c9ab8a216092336b1d452228a98431351b93b05"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "fc41172573b2650d93f4f64bc35221e04097c775ab37e4f6d824791b07aab041"
+    },
+    {
+      "@type": "Source",
+      "feed": "cen-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=205:7:::::FSP_ORG_ID:581003",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "58ddb84c0f6572338262034b842afb2b7b75cf97d0abcb1a3253b9660ced65e7"
     },
     {
       "@type": "Source",
@@ -56,6 +67,16 @@
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
       "at": "2026-12-06T06:11:27Z",
       "sha256": "4e8ab5b96ee0a24aaa428f91015c983f99b39efa0d5c3cf44348bf6aba0b958b"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/5050",
+        "abbreviation": "NEN"
+      }
     }
   ]
 }

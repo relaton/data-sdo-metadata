@@ -8,6 +8,10 @@
         "@value": "Appliances and leisure vehicle installations using liquefied petroleum gas and appliances using natural gas for outdoor use",
         "@language": "en"
       },
+      "description": {
+        "@value": "The standardization of gas appliances: \n- using liquefied petroleum gases (LPG), related equipment and their installation in vehicles such as: domestic flueless space heaters, catalytic heaters, barbecues, cooking appliances for outdoor use and patio heaters, small non-domestic space heaters, appliances operating at vapour pressure, camping appliances, refrigerating appliances, space and water heating appliances for use in vehicles and boats, hoses, nozzles, hose connectors and hose assemblies, high and low pressure regulators, change over devices and adaptors, \n- using natural gas for outdoor use such as: barbecues, cooking appliances, patio heaters and small non-domestic flueless heaters. \n\nThe standards produced address in particular safety, efficiency and fitness-for-purpose issues. Most of these standards are mandated by EC in support of the essential requirements of the Gas Appliance Regulation (GAR) 2016/426/EU. The standards produced are expected to be the basis for possible standardization of similar applications.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,15 @@
       "@type": "Source",
       "feed": "cen-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "c4120afcccf1422cea9370034c9ab8a216092336b1d452228a98431351b93b05"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "fc41172573b2650d93f4f64bc35221e04097c775ab37e4f6d824791b07aab041"
+    },
+    {
+      "@type": "Source",
+      "feed": "cen-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=205:7:::::FSP_ORG_ID:6162",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "6f9850d248d62f6c97225b3aff52a3e681712131c190d0c40a5f83e6b0b2b262"
     },
     {
       "@type": "Source",
@@ -55,6 +66,16 @@
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
       "at": "2026-12-06T06:11:27Z",
       "sha256": "4e8ab5b96ee0a24aaa428f91015c983f99b39efa0d5c3cf44348bf6aba0b958b"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/2764",
+        "abbreviation": "AFNOR"
+      }
     }
   ]
 }

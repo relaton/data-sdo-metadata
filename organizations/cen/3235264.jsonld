@@ -8,6 +8,10 @@
         "@value": "Absorbent hygiene products - Test methods for analyzing trace chemicals",
         "@language": "en"
       },
+      "description": {
+        "@value": "The planned CEN Workshop specifies a test method to analyze trace chemicals, suitable to test the trace chemicals that authorities and stakeholders are closely monitoring and that are included in the EDANA CODEX TM.\nThe CEN Workshop does not plan to describe product safety requirements. Limit values are not going to be defined in the CEN Workshop Agreement. The focus will be on defining a unified test method. The test method can be used as a basis for identifying and assessing trace chemicals, which can also be used as a basis for defining limits.\nThe planned CEN Workshop is intended to be used by manufacturers (producers), authorities, retailers and other stakeholders, as NGO’s and consumer associations.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,15 @@
       "@type": "Source",
       "feed": "cen-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "c4120afcccf1422cea9370034c9ab8a216092336b1d452228a98431351b93b05"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "fc41172573b2650d93f4f64bc35221e04097c775ab37e4f6d824791b07aab041"
+    },
+    {
+      "@type": "Source",
+      "feed": "cen-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=205:7:::::FSP_ORG_ID:3235264",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "ed72b547eef3f3d1dee0173f443f93bf93dc92fde66d60eec8dd3a5c4731cbcb"
     },
     {
       "@type": "Source",
@@ -55,6 +66,16 @@
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
       "at": "2026-12-06T06:11:27Z",
       "sha256": "4e8ab5b96ee0a24aaa428f91015c983f99b39efa0d5c3cf44348bf6aba0b958b"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/1615",
+        "abbreviation": "DIN"
+      }
     }
   ]
 }

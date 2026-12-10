@@ -8,6 +8,10 @@
         "@value": "Energy performance of buildings",
         "@language": "en"
       },
+      "description": {
+        "@value": "CEN/TC 371 ‘Energy performance of buildings’ is concerned with standardization related to the energy performance of buildings (EPB). The TC ensures the development, alignment and maintenance of a coherent set of standards for the determination of the EPB. It does so by (I) developing standards at overarching EPB level and by (II) coordinating the activities of related and specialized TCs that are responsible for the development of EPB standards within their scope, thereby ensuring harmonisation. \nCEN/TC 371 produced and maintains documents providing guidance and requirements to be met by EPB standards. \n1. Developing standards at overarching EPB level\nThe scope of EPB consists of the interrelated energy effects of indoor environmental quality, outdoor climate, thermal properties, heating and cooling systems, domestic hot water, ventilation, lighting, (de)humidification, building automation and control, energy sources and connected energy grid, and related environmental and economic impacts, and not of these topics themselves. CEN/TC 371 focusses on systems’ standards limited to buildings and the direct environment of the building if it effects the energy performance of that building. Product standards and non-EPB parameters are not part of its scope. \n2. Coordinating the activities of related and specialized TCs \nThe following specialised TCs are responsible for the development of the specialized standards that together, using a holistic or systematic approach, make up the set of EPB standards. These TCs have the responsibility for subjects on technical issues that belong exclusively to them even if it is an EPB standard. Requirements for indoor environmental quality (IEQ) parameters are fully within the responsibility of the related and specialized CEN/TCs and are not within the scope of this committee. CEN/TC 371 and the TC’s listed below shall refer to each other’s documents to prevent overlap:\n- CEN/TC 089 ‘Thermal performance of buildings and building components’; \n- CEN/TC 156 ‘Ventilation for buildings’;\n- CEN/TC 169 ‘Light and lighting’;\n- CEN/TC 228 ‘Heating systems and water based cooling systems in buildings’;\n- CEN/TC 247 ‘Building automation, control and building management’.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,15 @@
       "@type": "Source",
       "feed": "cen-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "c4120afcccf1422cea9370034c9ab8a216092336b1d452228a98431351b93b05"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "fc41172573b2650d93f4f64bc35221e04097c775ab37e4f6d824791b07aab041"
+    },
+    {
+      "@type": "Source",
+      "feed": "cen-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=205:7:::::FSP_ORG_ID:628909",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "8ee6dd7f9b54c0f5f9ece95c21d64ca5ff29c37e70eb002d4106df7e44b1be5e"
     },
     {
       "@type": "Source",
@@ -55,6 +66,16 @@
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
       "at": "2026-12-06T06:11:27Z",
       "sha256": "4e8ab5b96ee0a24aaa428f91015c983f99b39efa0d5c3cf44348bf6aba0b958b"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/2418",
+        "abbreviation": "DS"
+      }
     }
   ]
 }

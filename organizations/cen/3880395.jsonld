@@ -8,6 +8,10 @@
         "@value": "Framework for Telehealth Adoption: Planning, Integration and Outcome Evaluation in Healthcare Systems",
         "@language": "en"
       },
+      "description": {
+        "@value": "This CEN Workshop Agreement specifies the requirements for the evaluation, planning, and integration of telehealth services into existing healthcare delivery pathways. It establishes a structured assessment framework based on the Telehealth Transfer Evaluation Model (TTEM), developed within the Horizon Project 'Caring Nature'. The requirements set out in this document apply to healthcare organizations, healthcare professionals, and other stakeholders involved in the adoption and operationalisation of telehealth services.The purpose of this CWA is to:\n- provide a harmonised set of criteria for determining whether, and under which conditions, telehealth services can be safely and effectively implemented; \n- support healthcare organizations in assessing contextual readiness, risks, and opportunities associated with telehealth adoption; \n- promote high quality, patient centred, safe, and sustainable remote care.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,15 @@
       "@type": "Source",
       "feed": "cen-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "c4120afcccf1422cea9370034c9ab8a216092336b1d452228a98431351b93b05"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "fc41172573b2650d93f4f64bc35221e04097c775ab37e4f6d824791b07aab041"
+    },
+    {
+      "@type": "Source",
+      "feed": "cen-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=205:7:::::FSP_ORG_ID:3880395",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "275d34f53efdc6e96c0406dceec3c125fbd464db8458c4266be72dedc3cb4a76"
     },
     {
       "@type": "Source",
@@ -55,6 +66,16 @@
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
       "at": "2026-12-06T06:11:27Z",
       "sha256": "4e8ab5b96ee0a24aaa428f91015c983f99b39efa0d5c3cf44348bf6aba0b958b"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/1615",
+        "abbreviation": "DIN"
+      }
     }
   ]
 }

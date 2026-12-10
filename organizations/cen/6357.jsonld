@@ -8,6 +8,10 @@
         "@value": "Methods of chemical analysis of ferrous products",
         "@language": "en"
       },
+      "description": {
+        "@value": "The Scope of ECISS/TC 20 is: To satisfy the requirements of the steel industry for standardisation of methods and equipment for determination of chemical composition of iron and steel and related materials; - to ensure the availability of analytical procedures to support the implementation of European legislation; - to propose and encourage the production and certification of European certified reference materials.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -50,8 +54,15 @@
       "@type": "Source",
       "feed": "cen-apex-register-disbanded",
       "page": "https://standards.cencenelec.eu/ords/f?p=205:6:::::FSP_DISB,FSP_LANG_ID:YES,25",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "41edd8775c5564de6534500d7125452a71c1e772a5fcba1f6e980babb900df53"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "2bba512d31553895cbe9e55086093e4fffcff63b0e790e724feb03263674f24e"
+    },
+    {
+      "@type": "Source",
+      "feed": "cen-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=205:7:::::FSP_ORG_ID:6357",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "0fdef6009366ed997e364ae80fbb82382aeec9325ca22545e1f7fcfaedd147f8"
     },
     {
       "@type": "Source",

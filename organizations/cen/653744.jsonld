@@ -8,6 +8,10 @@
         "@value": "Photocatalysis",
         "@language": "en"
       },
+      "description": {
+        "@value": "Photocatalysis is based on absorption of light and consequent production of oxidizing and reducing species both on the semiconductor and in the surrounding medium capable of partly or wholly mineralising the majority of organic compounds. The oxidation state of inorganic compounds could be changed as well.\nIts principle is based on the simultaneous action of photons and of a catalytic layer which allows to destroy the molecules. The most commonly used photocatalyst is titanium dioxide (TiO2), which is thermodynamically stable, non toxic and economical. It can be used in powder form in water or deposited on a substrate (glass fibre, fabrics, plates/sheets,...).\nPhotocatalysis applications in the following sectors:\n- Air purification\n- Water purification\n- Self cleaning application (surfaces: glass, metals, concretes, cements, plastics, ceramics, textils, paints and varnishes, etc.)\n- Medical application\n- Light sources (UV A, UVB, UVC, visible,...)\nThe objective is to introduce performance standards for photocatalytic effects (including photo induced effects).\nThe EN standards will mainly concern test and analysis methods.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,15 @@
       "@type": "Source",
       "feed": "cen-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "c4120afcccf1422cea9370034c9ab8a216092336b1d452228a98431351b93b05"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "fc41172573b2650d93f4f64bc35221e04097c775ab37e4f6d824791b07aab041"
+    },
+    {
+      "@type": "Source",
+      "feed": "cen-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=205:7:::::FSP_ORG_ID:653744",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "251541ba81f2834ec283de1a44f04f1f9a6d68e1396b67b53a21c2ca24df2fda"
     },
     {
       "@type": "Source",
@@ -55,6 +66,16 @@
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
       "at": "2026-12-06T06:11:27Z",
       "sha256": "4e8ab5b96ee0a24aaa428f91015c983f99b39efa0d5c3cf44348bf6aba0b958b"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/2764",
+        "abbreviation": "AFNOR"
+      }
     }
   ]
 }

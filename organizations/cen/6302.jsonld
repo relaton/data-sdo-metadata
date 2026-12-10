@@ -8,6 +8,10 @@
         "@value": "Explosives for civil uses",
         "@language": "en"
       },
+      "description": {
+        "@value": "Standardization of explosives substances and articles, including safety requirements, terminology, categorization and test methods. Pyrotechnic articles and ammunition are excluded and explosives intended for use by the armed forces ot the police are also excluded",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,15 @@
       "@type": "Source",
       "feed": "cen-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "c4120afcccf1422cea9370034c9ab8a216092336b1d452228a98431351b93b05"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "fc41172573b2650d93f4f64bc35221e04097c775ab37e4f6d824791b07aab041"
+    },
+    {
+      "@type": "Source",
+      "feed": "cen-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=205:7:::::FSP_ORG_ID:6302",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "61e3646a1c534dc68c3018b0905ea58cccd576825de29888aa76ad989d0f59ae"
     },
     {
       "@type": "Source",
@@ -55,6 +66,16 @@
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
       "at": "2026-12-06T06:11:27Z",
       "sha256": "4e8ab5b96ee0a24aaa428f91015c983f99b39efa0d5c3cf44348bf6aba0b958b"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/2565",
+        "abbreviation": "UNE"
+      }
     }
   ]
 }

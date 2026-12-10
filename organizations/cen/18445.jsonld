@@ -8,6 +8,10 @@
         "@value": "Valves and fittings to equip radiators",
         "@language": "en"
       },
+      "description": {
+        "@value": "Valves and fittings operated automatically or manually with or without presetting to control the heat emission from radiators of heating installations in whichthe heat carrying agent is water circulating at a temperature not exceeding 120°C.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -51,8 +55,15 @@
       "@type": "Source",
       "feed": "cen-apex-register-disbanded",
       "page": "https://standards.cencenelec.eu/ords/f?p=205:6:::::FSP_DISB,FSP_LANG_ID:YES,25",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "41edd8775c5564de6534500d7125452a71c1e772a5fcba1f6e980babb900df53"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "2bba512d31553895cbe9e55086093e4fffcff63b0e790e724feb03263674f24e"
+    },
+    {
+      "@type": "Source",
+      "feed": "cen-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=205:7:::::FSP_ORG_ID:18445",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "359e689033d1884635c9c9acdd93a91a0e8b5718a841f971a6ba3237f4a558e7"
     },
     {
       "@type": "Source",

@@ -8,6 +8,10 @@
         "@value": "Audio, video and multimedia systems and equipment",
         "@language": "en"
       },
+      "description": {
+        "@value": "- To monitor, coordinate and allocate the work in the field of Audio, Video and Multimedia systems and equipment, primarily within the scopes and working areas of CENELEC Technical Bodies currently involved. - To establish a focal point for coordination with ICTSB (including EPIC), CEN, ETSI, European Commission, European industrial associations and consortia and other interested parties. - To ensure that European market requirements are recognized as the major driving force for standardization in this area and can also be used for international standardization. - To take care that European proposals are submitted for standardization work to IEC/TC 100 for international standardization. - To take care that IEC/TC 100 is kept informed of European requirements so that they may be considered for inclusions in IEC standards within the responsibility of IEC/TC 100 and all its Sub-Committees. - To take care that any deviation from the IEC standards, such as common modifications, is only in response to a clear and justifiable European need. - In principle TC 100X does not make its own standards. - To take care that European Standards will be prepared by one of the concerned bodies for special European needs",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,15 @@
       "@type": "Source",
       "feed": "clc-apex-register-disbanded",
       "page": "https://standards.cencenelec.eu/ords/f?p=305:6:::::FSP_DISB,FSP_LANG_ID:YES,25",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "a72073520ff36e5a57595a7dbdf9b0bbb635a698137305162b8279430020b4fb"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "406023de87155c686d63e31007043627a682dcac4f217f88bdcf43c5a3fb11ca"
+    },
+    {
+      "@type": "Source",
+      "feed": "clc-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=305:7:::::FSP_ORG_ID:1258327",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "d803724df0ab69b884eff707b739c7855070212c9bd5c201cfc94b46b6adeda5"
     }
   ]
 }

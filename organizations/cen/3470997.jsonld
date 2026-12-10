@@ -8,6 +8,10 @@
         "@value": "Processes for ink-based mono and multi-material fabrication of additive manufactured implants",
         "@language": "en"
       },
+      "description": {
+        "@value": "The planned Workshop intends to deliver 3 different documents related to the ink-based hybrid multi-material fabrication of next generation implants. Their tittles and scopes of the envisioned CWAs are the following:\n\n-\tCWA 1. Library of scaffolds and samples.\nThe planned CEN Workshop Agreement defines a set of standardized geometries to be employed as tissue engineering scaffolds. \n\n-\tCWA 2. Workflow from medical images towards optimal personalized scaffolds\n\nThe planned CEN Workshop Agreement defines a workflow to design scaffold implants from patient clinical imaging (such as CT-scans). \n\n-\tCWA 3. Methods for the process control of high-resolution mono- and multimaterial additive manufacturing.\nThe planned CEN Workshop Agreement defines reference constructs and calculation methods for resolution, exactness and reproducibility controls for high-resolution printing systems including multimaterial prints.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,15 @@
       "@type": "Source",
       "feed": "cen-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "c4120afcccf1422cea9370034c9ab8a216092336b1d452228a98431351b93b05"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "fc41172573b2650d93f4f64bc35221e04097c775ab37e4f6d824791b07aab041"
+    },
+    {
+      "@type": "Source",
+      "feed": "cen-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=205:7:::::FSP_ORG_ID:3470997",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "5635e1dbb3abc6d0513e37dc51081b1eb028d77bbf8dcc79e82f493e16073d26"
     },
     {
       "@type": "Source",
@@ -55,6 +66,16 @@
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
       "at": "2026-12-06T06:11:27Z",
       "sha256": "4e8ab5b96ee0a24aaa428f91015c983f99b39efa0d5c3cf44348bf6aba0b958b"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/2565",
+        "abbreviation": "UNE"
+      }
     }
   ]
 }

@@ -8,6 +8,10 @@
         "@value": "Ethical impact assessment framework for research and innovation",
         "@language": "en"
       },
+      "description": {
+        "@value": "The CEN Workshop Agreement sets requirements and provides guidelines for ethics assessment of research and innovation. It aims to improve the quality of ethics assessment and harmonize ethics assessment practices.  The CWA applies to organizations or agents involved in performing, commissioning, funding or assessing research and innovation, and therefore have a responsibility to address ethical issues.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -51,8 +55,15 @@
       "@type": "Source",
       "feed": "cen-apex-register-disbanded",
       "page": "https://standards.cencenelec.eu/ords/f?p=205:6:::::FSP_DISB,FSP_LANG_ID:YES,25",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "41edd8775c5564de6534500d7125452a71c1e772a5fcba1f6e980babb900df53"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "2bba512d31553895cbe9e55086093e4fffcff63b0e790e724feb03263674f24e"
+    },
+    {
+      "@type": "Source",
+      "feed": "cen-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=205:7:::::FSP_ORG_ID:2056817",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "048b8cb3a47533518b72061be751e5abf1512862c8bf6b75494d8895f2bcaf2c"
     },
     {
       "@type": "Source",

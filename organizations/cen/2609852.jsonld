@@ -8,6 +8,10 @@
         "@value": "Bionic Aircraft - ALM technology and bionic design",
         "@language": "en"
       },
+      "description": {
+        "@value": "The purpose of this CEN Workshop is to agree well-defined specifications for: \n-Optimized ALM support structures made from AL alloys \n-Quality control of metal ALM parts using the Ultrasonic technique \nThe agreement will be formalized by two CEN Workshop agreements (CWA’s). \n-BIONIC Aircraft - Optimized ALM support structures made from AL alloys 6 V 4.1\nThis document provides a mutual international understanding of optimized support structures in the laser beam melting of Al alloys. It provides the missing design guidelines for the choice of adequate support types for different use cases. Therefore, five different support types in total have been chosen and characterized regarding various target figures: Material consumption, removability and tensile strength of the supports themselves, as well as surface influence on and dimensional accuracy of the supported part. Additionally, novel biomimetic support types have been developed and tested for material consumption and removability, showing great potential for further optimization. \nAdequate application of supports increases the productivity by preventing build job failures and is one key factor to ensure a reproducible part quality. Results of this document reveal that proper selection of supports can greatly reduce post-processing effort regarding removability of supports and overall material consumption, while the post processing effort for surface finishing is not positively affected. The novel biomimetic support structures show promising results considering material consumption and removability. \n-BIONIC Aircraft - Quality control of metal ALM parts using the Ultrasonic technique...",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,15 @@
       "@type": "Source",
       "feed": "cen-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "c4120afcccf1422cea9370034c9ab8a216092336b1d452228a98431351b93b05"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "fc41172573b2650d93f4f64bc35221e04097c775ab37e4f6d824791b07aab041"
+    },
+    {
+      "@type": "Source",
+      "feed": "cen-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=205:7:::::FSP_ORG_ID:2609852",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "5cb70c89c33d48a56f61eaee0385eef60d20af333b65fdd62b8c2fad51f106a2"
     },
     {
       "@type": "Source",
@@ -55,6 +66,16 @@
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
       "at": "2026-12-06T06:11:27Z",
       "sha256": "4e8ab5b96ee0a24aaa428f91015c983f99b39efa0d5c3cf44348bf6aba0b958b"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/2565",
+        "abbreviation": "UNE"
+      }
     }
   ]
 }

@@ -8,6 +8,10 @@
         "@value": "Food Authenticity",
         "@language": "en"
       },
+      "description": {
+        "@value": "Standardization of analytical methods for verification of food authenticity and data evaluation aspects including validation concepts and terms and definitions, as appropriate. The methods shall be validated, to the extent possible.\nThe CEN/TC will deal with horizontal and vertical methods regarding food authenticity.\nVertical authenticity methods which are already dealt with by vertical CEN/TCs (i.e. cereals, fats and oils, cocoa, milk) are excluded. New methods for specific matrices which could be covered by vertical CEN/TCs (i.e. cereals, fats and oils, cocoa, milk) will only be included in the work program of CEN/TC \"Food authenticity\" after consultation and in agreement with the respective vertical CEN/TC.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,15 @@
       "@type": "Source",
       "feed": "cen-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "c4120afcccf1422cea9370034c9ab8a216092336b1d452228a98431351b93b05"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "fc41172573b2650d93f4f64bc35221e04097c775ab37e4f6d824791b07aab041"
+    },
+    {
+      "@type": "Source",
+      "feed": "cen-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=205:7:::::FSP_ORG_ID:2565430",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "193a941e7af90504fa15156ebbfcbb92653feb6af527f362cea376fa14014774"
     },
     {
       "@type": "Source",
@@ -55,6 +66,16 @@
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
       "at": "2026-12-06T06:11:27Z",
       "sha256": "4e8ab5b96ee0a24aaa428f91015c983f99b39efa0d5c3cf44348bf6aba0b958b"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/1615",
+        "abbreviation": "DIN"
+      }
     }
   ]
 }

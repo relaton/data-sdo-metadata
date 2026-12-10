@@ -8,6 +8,10 @@
         "@value": "IEC 65 (Safety requirements for mains operated electronic and related apparatus for household and similar general use)",
         "@language": "en"
       },
+      "description": {
+        "@value": "To prepare a document to go to vote as prEN, on basis of HD 195 S6 + Amdts 1 and 2 to IEC 65 + comments in BT(BXL/SG)342",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -44,8 +48,15 @@
       "@type": "Source",
       "feed": "clc-apex-register-disbanded",
       "page": "https://standards.cencenelec.eu/ords/f?p=305:6:::::FSP_DISB,FSP_LANG_ID:YES,25",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "a72073520ff36e5a57595a7dbdf9b0bbb635a698137305162b8279430020b4fb"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "406023de87155c686d63e31007043627a682dcac4f217f88bdcf43c5a3fb11ca"
+    },
+    {
+      "@type": "Source",
+      "feed": "clc-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=305:7:::::FSP_ORG_ID:1257319",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "3ee58af07b1ecd2b1158f9cc8b337ea782ee7686ddeab15a496cc5fe8ad586cf"
     }
   ]
 }

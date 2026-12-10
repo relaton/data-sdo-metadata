@@ -8,6 +8,10 @@
         "@value": "Fire detection and fire alarm systems",
         "@language": "en"
       },
+      "description": {
+        "@value": "To prepare standards, harmonised where necessary to meet the essential requirement 'Safety in case of fire' of the Construction Products Directive, in the field of fire detection and fire alarm systems in and around buildings, covering test methods, requirements and recommendations for: - components; - the combination of components into systems; - the planning, design and installation of systems for use in and around buildings; - usage, maintenance and servicing; - the connections to and control of other fire protection systems; - the combination with other systems to form integrated systems; - the combination with fixed firefighting systems; - the contribution of fire detection and fire alarm systems to fire safety engineering.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,15 @@
       "@type": "Source",
       "feed": "cen-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "c4120afcccf1422cea9370034c9ab8a216092336b1d452228a98431351b93b05"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "fc41172573b2650d93f4f64bc35221e04097c775ab37e4f6d824791b07aab041"
+    },
+    {
+      "@type": "Source",
+      "feed": "cen-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=205:7:::::FSP_ORG_ID:6055",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "84f8c6bc67d9da451335c2c204c18904b56b95a4703f814986d647c325e4dbba"
     },
     {
       "@type": "Source",
@@ -55,6 +66,16 @@
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
       "at": "2026-12-06T06:11:27Z",
       "sha256": "4e8ab5b96ee0a24aaa428f91015c983f99b39efa0d5c3cf44348bf6aba0b958b"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/3578",
+        "abbreviation": "BSI"
+      }
     }
   ]
 }

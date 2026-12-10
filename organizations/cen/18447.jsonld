@@ -8,6 +8,10 @@
         "@value": "Mechanical and physical tests",
         "@language": "en"
       },
+      "description": {
+        "@value": "Standardization of steel mechanical tests (method, calibration and verification of machines) and physico-chemical tests. Note: If the mechanical testing standards are based on ISO standards applicable to all metallic standards, this domain of application is maintained.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,15 @@
       "@type": "Source",
       "feed": "cen-apex-register-disbanded",
       "page": "https://standards.cencenelec.eu/ords/f?p=205:6:::::FSP_DISB,FSP_LANG_ID:YES,25",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "41edd8775c5564de6534500d7125452a71c1e772a5fcba1f6e980babb900df53"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "2bba512d31553895cbe9e55086093e4fffcff63b0e790e724feb03263674f24e"
+    },
+    {
+      "@type": "Source",
+      "feed": "cen-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=205:7:::::FSP_ORG_ID:18447",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "afb1a9f83542a13034d8d8de7afb19feed9f985518e9d462e4ee49a1393e4c68"
     },
     {
       "@type": "Source",

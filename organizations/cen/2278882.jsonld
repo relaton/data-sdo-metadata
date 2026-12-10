@@ -8,6 +8,10 @@
         "@value": "Algae and algae products",
         "@language": "en"
       },
+      "description": {
+        "@value": "Specification, classification, terminology and determination methods for algae (genera) and algae-based products immediately derived from or used in algae production processes. In addition, guidance on the specific application of algae products as feedstock or intermediates for energy and non-energy products may be developed. Where specific standards for properties (quality or determination) of such feedstock for a certain industry exist, these will be referenced and considered as beyond the scope of the committee. For the purpose of this committee algae and algae-based products (and their intermediates) are defined as algal biomass, algae extracts or purified compounds from algae, including photoautotrophic, autotrophic, mixotrophic and heterotrophic algae, harvested in the wild, or produced in open cultivation systems, as for example raceway ponds, lagoons and natural environment, and produced in closed systems, as for example photobioreactors, fermenters and other systems.\nFor the purpose of this committee also Cyanobacteria  are included, and Labyrinthulomycetes  are also included because of the decision of the European Commission 2003/427/EC.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,15 @@
       "@type": "Source",
       "feed": "cen-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "c4120afcccf1422cea9370034c9ab8a216092336b1d452228a98431351b93b05"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "fc41172573b2650d93f4f64bc35221e04097c775ab37e4f6d824791b07aab041"
+    },
+    {
+      "@type": "Source",
+      "feed": "cen-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=205:7:::::FSP_ORG_ID:2278882",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "b02ddb64e83f916e34c0cc05463f669d84c26dae4d6fe00f020775b174b4c2b0"
     },
     {
       "@type": "Source",
@@ -55,6 +66,16 @@
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
       "at": "2026-12-06T06:11:27Z",
       "sha256": "4e8ab5b96ee0a24aaa428f91015c983f99b39efa0d5c3cf44348bf6aba0b958b"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/5050",
+        "abbreviation": "NEN"
+      }
     }
   ]
 }

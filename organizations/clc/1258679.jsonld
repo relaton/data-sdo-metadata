@@ -8,6 +8,10 @@
         "@value": "Instrumentation, control and electrical power systems of nuclear facilities",
         "@language": "en"
       },
+      "description": {
+        "@value": "To prepare the endorsement of IEC/SC45A standards as EN standards and, if necessary, common modifications. This proceeds after having confirmation that the IEC candidate standards were approved at the IEC final stage of development by the majority of the European national committees entitled to vote and that no European national committee raised significant concerns for the application of these standards in the European countries. The common modifications prepared have to be limited as far as possible and to be consistent with the WENRA (Western European Nuclear Regulators' Association) aims for an international harmonised approach to reactor safety. All proposals for common modifications have to be justified. If a common modification proposal is controversial then the fall-back position is to keep the text of the IEC/SC45A standard unchanged, given that the IEC/SC45A standards implement the IAEA\n(International Atomic Energy Agency) safety and security principles.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,25 @@
       "@type": "Source",
       "feed": "clc-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CENELEC:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "4b38ff4186683563004187a3db64b7be73170c8fa16c75d4bd39ad1eb5d31d47"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "df086dd6832b59313bc395b6b5b6523c30d4f9a5e14e6d26cd7899731763f155"
+    },
+    {
+      "@type": "Source",
+      "feed": "clc-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=305:7:::::FSP_ORG_ID:1258679",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "e425f0ffb319ed3ffc543c0894cdda149940ff7cc042cb45a7ff7837b78cff42"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/2793",
+        "abbreviation": "AFNOR-CEF"
+      }
     }
   ]
 }

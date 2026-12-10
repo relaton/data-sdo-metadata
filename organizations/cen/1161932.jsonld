@@ -8,6 +8,10 @@
         "@value": "CEN-CENELEC-ETSI Sector Forum on Smart and Sustainable Cities and Communities",
         "@language": "en"
       },
+      "description": {
+        "@value": "SSCC-CG advises on European interests and needs relating to standardization on SSCC within the overall smart and sustainable cities approach, considering existing ISO/IEC/ITU deliverables and activities in view of consistency at the international level.\nThe development of the smart and sustainable city framework is done in partnership with cities and communities (e.g. through their networks) particularly those that are implementing strategies to become smarter and more sustainable.\nThe SSCC-CG receives and provide input to the European Commission, in particular through the EIP-SCC, to align the SSCC-CG activity and the EIP Operational Implementation Plan, for the development of a common landscape and strategic programme for SSCC. One of the objectives of strengthening links with European Commission activities is to develop a holistic and integrated approach and not to limit the SSCC-CG range of actions to the three vertical areas of the EIP-SIP (Strategic Implementation Plan) but to widen the focus on other aspects such as well-being, citizens and city awareness, life cycle assessment.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -51,8 +55,15 @@
       "@type": "Source",
       "feed": "cen-apex-register-disbanded",
       "page": "https://standards.cencenelec.eu/ords/f?p=205:6:::::FSP_DISB,FSP_LANG_ID:YES,25",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "41edd8775c5564de6534500d7125452a71c1e772a5fcba1f6e980babb900df53"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "2bba512d31553895cbe9e55086093e4fffcff63b0e790e724feb03263674f24e"
+    },
+    {
+      "@type": "Source",
+      "feed": "cen-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=205:7:::::FSP_ORG_ID:1161932",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "15e01a1d05b415c2a5e14615b483b885834be03a863ad7618cac4255372de735"
     },
     {
       "@type": "Source",

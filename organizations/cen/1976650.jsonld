@@ -8,6 +8,10 @@
         "@value": "Electronic Public Procurement",
         "@language": "en"
       },
+      "description": {
+        "@value": "Standardization in the field of e-procurement to support the electronic public procurement processes and their accompanying information flows in the physical and financial supply chain. This is to facilitate end-to-end e-procurement including both Pre-award and Post-award processes for public procurement covering:\ne-notification\n- Publication of and access to notices related to procurement opportunities such as Prior information Notices, Contract Notices and Contract Award Notices.\ne-access\n- Electronic access to tender documents and specifications, including electronic access to supporting documents for suppliers in the preparation of a Tender response, e.g. clarifications, questions and answers.\ne-submission\n- Secure submission of tenders and/or catalogues in electronic format to the contracting body (contracting authority/ contracting entity), which is able to receive and process it in compliance with applicable legal requirements.\ne-evaluation\n- Evaluation of the electronic tenders and/or catalogues received by the contracting body following the closing deadline of a tender competition, including electronic exchange to support for evaluators to clarify the tender.\ne-awarding\n- Information exchange regarding award of the contract, including electronic exchange to support tenderers request for additional information about the result of the procedure.\ne-contract\n- Signing, enactment of a contract / agreement and possibly its related catalogue through electronic means between the contracting authority/entity and the winning tenderer(s), as well as signing of contract amendments and possibly their related catalogue.\ne-sourcing\n- Activities preparatory to issuing an order. It can consist in exchanging electronic messages with winning tenderers who have signed a framework agreement with the contracting body, a request for quotation and its response (quotation) (e.g. framework agreements with reopening competition), etc.\ne-ordering\n- Issuing of an electronic order by the contracting body and its acceptance by the supplier or conversely issuing of an electronic order agreement by the supplier.\ne-fulfilment\n- Electronic exchange of documents that enable monitoring the execution of the order or the contract.\nDeliverables for these processes will support the electronic exchange of information in public procurement as well as in B2B transactions.\nAttention will be given to the establishment of a semantic data model and at least one syntax data binding for the application of XML in both pre-award and post-award.\nThe work of CEN/PC 440 will be developed from the deliverables of CEN/BII (2)3 in alignment with the deliverables of CEN/PC 434. Other initiatives such as ISO/IEC/JTC 1/SC 32, OpenPEPPOL and eSENS will be taken into consideration as appropriate.\"",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,15 @@
       "@type": "Source",
       "feed": "cen-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "c4120afcccf1422cea9370034c9ab8a216092336b1d452228a98431351b93b05"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "fc41172573b2650d93f4f64bc35221e04097c775ab37e4f6d824791b07aab041"
+    },
+    {
+      "@type": "Source",
+      "feed": "cen-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=205:7:::::FSP_ORG_ID:1976650",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "13619f60013c6286ad345521daa960e852567f0c38bb4354259ae989855bff2a"
     },
     {
       "@type": "Source",
@@ -55,6 +66,16 @@
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
       "at": "2026-12-06T06:11:27Z",
       "sha256": "4e8ab5b96ee0a24aaa428f91015c983f99b39efa0d5c3cf44348bf6aba0b958b"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/1615",
+        "abbreviation": "DIN"
+      }
     }
   ]
 }

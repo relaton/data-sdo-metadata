@@ -8,6 +8,10 @@
         "@value": "Steels for heat treatment, alloy steels and free-cutting steels - Qualities and dimensions",
         "@language": "en"
       },
+      "description": {
+        "@value": "Standardization of technical delivery requirements for heat treatable and alloy steel including free-cutting, stainless, heat-resisting, valve and tool steels used mainly in the machine and automotive industry in either the non-heat treated or the heat treated condition.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -50,8 +54,15 @@
       "@type": "Source",
       "feed": "cen-apex-register-disbanded",
       "page": "https://standards.cencenelec.eu/ords/f?p=205:6:::::FSP_DISB,FSP_LANG_ID:YES,25",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "41edd8775c5564de6534500d7125452a71c1e772a5fcba1f6e980babb900df53"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "2bba512d31553895cbe9e55086093e4fffcff63b0e790e724feb03263674f24e"
+    },
+    {
+      "@type": "Source",
+      "feed": "cen-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=205:7:::::FSP_ORG_ID:6360",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "64a328f2cc988f178e9e6efb44a61b63ed260ff7e3c84c9add8524471f9848ca"
     },
     {
       "@type": "Source",

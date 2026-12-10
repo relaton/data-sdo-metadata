@@ -8,6 +8,10 @@
         "@value": "Electronic Design Automation (EDA)",
         "@language": "en"
       },
+      "description": {
+        "@value": "To deal with the standardization in the area of Electronic Design Automation with emphasis on: - electronic system specification languages including hardware description languages - interchange formats - EDA frameworks - common design interface between semiconductor technology suppliers and system houses. To ensure liaisons with other bodies active in Electronic Design Automation. Available documents of IEEE/DASS (concerning VHDL), ISO, IEC, ISO 184 SC 4 (concerning STEP), ANSI/EIA 548 (concerning EDIF), CFI (concerning CAD frameworks), and other relevant documents shall be taken into account. To contribute to other EDA standard activities. To advise the BT on harmonization in all matters concerning EDA and in particular results of IEC TC 93 (Design Automation).",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,15 @@
       "@type": "Source",
       "feed": "clc-apex-register-disbanded",
       "page": "https://standards.cencenelec.eu/ords/f?p=305:6:::::FSP_DISB,FSP_LANG_ID:YES,25",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "a72073520ff36e5a57595a7dbdf9b0bbb635a698137305162b8279430020b4fb"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "406023de87155c686d63e31007043627a682dcac4f217f88bdcf43c5a3fb11ca"
+    },
+    {
+      "@type": "Source",
+      "feed": "clc-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=305:7:::::FSP_ORG_ID:1258301",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "88c2af1a95c92b2ca35ad86a31893f71cac0518c42bcd65caa4f1df5f2df332b"
     }
   ]
 }

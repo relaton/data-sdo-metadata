@@ -8,6 +8,10 @@
         "@value": "PROVISIONAL TITLE: Electrotechnical aspects of telecommunication equipment",
         "@language": "en"
       },
+      "description": {
+        "@value": "PROVISIONAL SCOPE: To coordinate standardization in the field of electrotechnical aspects of Telecommunication Equipment. - To prepare harmonized standards (EN and/or ENV) for communication cabling management (e.g. transmision and installation aspects for ISDN, LAN) within all types of premises as well as for specific installation rules for telecommunication equipment (The existing WG CPC will continue its work ensuring the continuity of standardization). - To serve as a mediator in those cases where ETSI indicates to CENELEC the need of standardization activities of electrotechnical aspects related to its work. Identification of the appropriate TC within CENELEC, thereby providing proper assignment of the technical work to the responsible group of experts. Alternatively to decide on establishing a working group within TC 108 to resolve a specific task. Standardization items for this kind of management include - electrical safety characteristics and related tests - specialized requirements on EMC - specialized power supplies - specialized mechanical structures for installation and mounting - free commercialized terminal equipment - specialized commercial apparates or black boxes (e.g. unscrambling equipment, surveillance equipment, etc.) - To review international standardization results of ISO/IEC JTC 1 as far as telecommunication equipment resp. CPC is concerned. This includes coordination of harmonization and assignment to the responsible organisation in close cooperation with CEN bearing in mind JTC 1 being a joint ISO/IEC-Committee.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,15 @@
       "@type": "Source",
       "feed": "clc-apex-register-disbanded",
       "page": "https://standards.cencenelec.eu/ords/f?p=305:6:::::FSP_DISB,FSP_LANG_ID:YES,25",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "a72073520ff36e5a57595a7dbdf9b0bbb635a698137305162b8279430020b4fb"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "406023de87155c686d63e31007043627a682dcac4f217f88bdcf43c5a3fb11ca"
+    },
+    {
+      "@type": "Source",
+      "feed": "clc-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=305:7:::::FSP_ORG_ID:1258305",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "a51a1ea8133cf52da032ab8a3991f695fd8757e762281dce22e5f6ec6a40072c"
     }
   ]
 }

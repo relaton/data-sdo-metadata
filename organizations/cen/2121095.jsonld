@@ -8,6 +8,10 @@
         "@value": "Hydrogen in energy systems",
         "@language": "en"
       },
+      "description": {
+        "@value": "Standardization in the field of systems, devices and connections for the production, storage, transport and distribution, measurement and use of hydrogen from renewable energy sources and other sources, in the context of the European strategy for the development and acceptance of the hydrogen market.\nThe scope includes cross cutting items such as: terminology, Guarantee of Origin, interfaces, operational management, relevant hydrogen safety issues, training and education.\nExcluded are:\n- Storage and transport of liquid hydrogen which is covered in the scope of CEN/TC 268.\n- Storage and transport of compressed hydrogen which is covered in the scope of CEN/TC 23.\n- Vehicle refueling stations and associated equipment and procedures as related to the standardization Request M/533.\n- The injection of hydrogen and the mixture of hydrogen with natural gas (H2NG) in the gas infrastructure, which is covered in the scope of CEN/TC 234.\n- The use of mixtures of natural gas with hydrogen (H2NG).",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -47,8 +51,15 @@
       "@type": "Source",
       "feed": "cen-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "c4120afcccf1422cea9370034c9ab8a216092336b1d452228a98431351b93b05"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "fc41172573b2650d93f4f64bc35221e04097c775ab37e4f6d824791b07aab041"
+    },
+    {
+      "@type": "Source",
+      "feed": "cen-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=205:7:::::FSP_ORG_ID:2121095",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "f07aa476b8d0aa83ec646d6870fa11af2074f2407c9b20541672044d457917b3"
     },
     {
       "@type": "Source",
@@ -56,6 +67,16 @@
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
       "at": "2026-12-06T06:11:27Z",
       "sha256": "4e8ab5b96ee0a24aaa428f91015c983f99b39efa0d5c3cf44348bf6aba0b958b"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/5050",
+        "abbreviation": "NEN"
+      }
     }
   ]
 }

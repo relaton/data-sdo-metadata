@@ -8,6 +8,10 @@
         "@value": "Audio, video and multimedia systems and equipment and related sub-systems",
         "@language": "en"
       },
+      "description": {
+        "@value": "To monitor the adoption in CENELEC of the technical work from IEC/TC 100 standards in the field of audio, video and multimedia systems and equipment. These standards include specification of the performance, methods of measurement for consumer and professional equipment and their system application as well as interoperability with other systems and equipment. To ensure that any deviation from the IEC standards, such as common modifications, special national conditions and A-deviations, is only in response to a clear and justifiable European need, such as European and national legislative requirements. To strive towards keeping international and European requirements aligned as far as possible (applying the different mechanisms of the Dresden Agreement). To coordinate the work with other standardisation organisations on European level, taking responsibility for applicable mandates from the European Commission and developing its own standards only when necessary. Standards and other deliverables prepared by Technical Area 5 (TA5) of IEC/TC 100 do not fall under the scope of CLC/TC 100X but are covered on European level by CLC/TC 209",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,25 @@
       "@type": "Source",
       "feed": "clc-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CENELEC:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "4b38ff4186683563004187a3db64b7be73170c8fa16c75d4bd39ad1eb5d31d47"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "df086dd6832b59313bc395b6b5b6523c30d4f9a5e14e6d26cd7899731763f155"
+    },
+    {
+      "@type": "Source",
+      "feed": "clc-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=305:7:::::FSP_ORG_ID:1258737",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "7c8193a4b464d9e8bd7b86aa55785bae68fafed79b805df7cb246cbdf880131b"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/139",
+        "abbreviation": "CEB-BEC"
+      }
     }
   ]
 }

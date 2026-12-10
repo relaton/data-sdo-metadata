@@ -8,6 +8,10 @@
         "@value": "Electrical installations of ships and of mobile and fixed offshore units",
         "@language": "en"
       },
+      "description": {
+        "@value": "To prepare standards for electrical installations and equipment of ships and of mobile and fixed offshore units, including subsea systems and equipment, incorporating good practice and aligning as far as possible existing regulations and CENELEC/IEC Publications. \nThe standards will chiefly concern: \na) factors promoting the safety of ships and of mobile and fixed offshore units, including subsea systems and equipment \nb) factors promoting safety of life \nc) factors promoting preservation of the environment \nThe standards specify: \ni) practical interpretation and implementation of the requirements of the International Convention on Safety of Life at Sea (IMO SOLAS), and International Convention on Mobile Offshore Drilling Unit (IMO MODU); \nii) documents for Authorities and Administrators to refer to in their regulations; \niii) a coherent set of requirements, based on recommended practices, to be used by owners, builders and appropriate organizations. \nThe standards also foster interchangeability of parts and ease the selection and procurement of equipment, including cables for transport of energy, signals and data, by indicating, as appropriate, IEC standards of ratings, types, dimensions, materials, quality, test methods, etc., whether or not these are influenced by regulations, and will thus facilitate interchanges between purchaser and supplier.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,25 @@
       "@type": "Source",
       "feed": "clc-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CENELEC:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "4b38ff4186683563004187a3db64b7be73170c8fa16c75d4bd39ad1eb5d31d47"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "df086dd6832b59313bc395b6b5b6523c30d4f9a5e14e6d26cd7899731763f155"
+    },
+    {
+      "@type": "Source",
+      "feed": "clc-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=305:7:::::FSP_ORG_ID:1258733",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "792b26c3c2d415031d94c3e93f12869d97a6c9bfe62d7d37be73f53e85fd8875"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/5360",
+        "abbreviation": "NEK"
+      }
     }
   ]
 }

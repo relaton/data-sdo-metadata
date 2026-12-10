@@ -8,6 +8,10 @@
         "@value": "Performance of household and similar electrical appliances",
         "@language": "en"
       },
+      "description": {
+        "@value": "To prepare European Standards on methods of measurement of characteristics which are of importance to determine the performance and material efficiency aspects, in particular – but not limited to – repairability, reliability and durability of electrical appliances for household use or of electrical appliances for commercial use and that are of interest for the user. Associated aspects related to the use of the appliances and aspects such as accessibility and usability of appliances and conditions for the information provided at the point of sale are addressed, too. The standards are developed to suit the needs of EU Regulations and Directives and in the context of the European market. \nNOTE 1 Appliances for household use designates equipment intended for housekeeping functions such as washing, cleaning, heating, cooling, cooking, etc. and appliances intended 2for use in the home environment such as shavers, hair care appliances, food preparation appliances, etc. Appliances for household use cover use by non-expert users in similar conditions as in households, for example: - in shops, offices or other similar work environments; - in farmhouses; - by clients in hotels, motels and other residential type environments; - in bed and breakfast type environments, which are also considered as household appliances. \nNOTE 2 Appliances for commercial use designates equipment to be used by persons that have been trained on the use of such appliances and appliances and machines which are declared to be for commercial use by laypersons. \nNOTE 3 Appliances for industrial use are not covered by the standards prepared by CLC/TC 59X. \nNOTE 4 CLC/TC 59X does not deal with appliances which are already explicitly covered by the scope of other CENELEC/TCs or CEN/TCs. \nNOTE 5 CLC/TC 59X works on material efficiency aspects based on the generic and horizontal deliverables of CEN-CLC/JTC 10 and CLC/TC 111X but product specific modifications can be considered.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,25 @@
       "@type": "Source",
       "feed": "clc-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CENELEC:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "4b38ff4186683563004187a3db64b7be73170c8fa16c75d4bd39ad1eb5d31d47"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "df086dd6832b59313bc395b6b5b6523c30d4f9a5e14e6d26cd7899731763f155"
+    },
+    {
+      "@type": "Source",
+      "feed": "clc-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=305:7:::::FSP_ORG_ID:1257245",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "15d07acd81c3b2c9ec2484528da11c845a7377a8ac48e11b6795979c9f4ab929"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/1596",
+        "abbreviation": "DKE"
+      }
     }
   ]
 }

@@ -8,6 +8,10 @@
         "@value": "Reference Architecture for AI solutions’ application within process industry - the EU project s-X-AIPI experience",
         "@language": "en"
       },
+      "description": {
+        "@value": "The scope of this WS is to define a Reference Architecture for the integration of AI technologies in process industries. This Reference Architecture aims to: \n- Provide a comprehensive framework for implementing AI technologies across various sectors within process industries \n- Establish guidelines for the adoption of advanced autonomic management systems \n- Ensure compatibility with existing European standards while fostering innovation \n\nThe Reference Architecture will contextualize the MAPE-K methodology, analyze relevant existing frameworks (including RAMI 4.0, IIRA, FIWARE, IDS RAM 4.0, BEinCPPS, and CAPRI), and address specific industrial implementation scenarios. \nThe scope limitations are as follows: \n- The CWA will not develop requirements related to machinery safety \n- Safety-related requirements are outside the scope \n- The document is intended to be informative, complementing rather than replacing existing standards and mandatory production procedures",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,15 @@
       "@type": "Source",
       "feed": "cen-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "c4120afcccf1422cea9370034c9ab8a216092336b1d452228a98431351b93b05"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "fc41172573b2650d93f4f64bc35221e04097c775ab37e4f6d824791b07aab041"
+    },
+    {
+      "@type": "Source",
+      "feed": "cen-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=205:7:::::FSP_ORG_ID:3593303",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "0790782b3b05b35734c20e60bae3ccc119eb392c6faac67b303a90cc8c2f06b5"
     },
     {
       "@type": "Source",
@@ -55,6 +66,16 @@
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
       "at": "2026-12-06T06:11:27Z",
       "sha256": "4e8ab5b96ee0a24aaa428f91015c983f99b39efa0d5c3cf44348bf6aba0b958b"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/2565",
+        "abbreviation": "UNE"
+      }
     }
   ]
 }

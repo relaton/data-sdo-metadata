@@ -8,6 +8,10 @@
         "@value": "A Methodology for Measurement of Worker Satisfaction",
         "@language": "en"
       },
+      "description": {
+        "@value": "This CWA sets out guidance for the application of a systematic and reliable methodology which may be used to develop bespoke worker satisfaction (3.7) measurement tools for automated work systems (3.1) design. In doing so, it aims to promote the availability and consistency of robust psychometric (3.5) measurement tools for the design of future manufacturing systems in order to enhance worker satisfaction and, in turn, wider workforce wellbeing and performance outcomes. It does not advocate a single satisfaction measurement tool, because no single measure is universally applicable across different contexts.\nThe methodology described in this CWA document focuses on worker satisfaction measurement but, as it is based on social science principles for psychometric tool development, is transferable to the development of psychometric measures for measurement of other latent psychological variables (3.4) and other contexts.\nThe document offers a methodology for assessing psychosocial impacts of automation/human-robot cell design which is independent from risk assessment but could be used to support it. The methodology is not mandatory for a PSR-related workplace design or companies OSH-prevention policies.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -51,8 +55,15 @@
       "@type": "Source",
       "feed": "cen-apex-register-disbanded",
       "page": "https://standards.cencenelec.eu/ords/f?p=205:6:::::FSP_DISB,FSP_LANG_ID:YES,25",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "41edd8775c5564de6534500d7125452a71c1e772a5fcba1f6e980babb900df53"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "2bba512d31553895cbe9e55086093e4fffcff63b0e790e724feb03263674f24e"
+    },
+    {
+      "@type": "Source",
+      "feed": "cen-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=205:7:::::FSP_ORG_ID:2902404",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "0397ee12f4dde9bb9eecb3b2226ff2519d74dc774f1c89b5f83209df0910b308"
     },
     {
       "@type": "Source",
@@ -60,6 +71,16 @@
       "page": "https://standards.cencenelec.eu/ords/f?p=205:6:::::FSP_DISB,FSP_LANG_ID:YES,25",
       "at": "2026-12-06T06:11:27Z",
       "sha256": "9a81a911ae9323dfd41dd26318504dc082bef4ace4a18859970270bfcacfd3fe"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/2565",
+        "abbreviation": "UNE"
+      }
     }
   ]
 }

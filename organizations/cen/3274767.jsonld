@@ -8,6 +8,10 @@
         "@value": "Trusted Data Transaction",
         "@language": "en"
       },
+      "description": {
+        "@value": "For digital ecosystems trustworthiness is key to enable data exchanges between stakeholders. The International Data Space Association (IDSA), Gaia-X AISBL, IEEE SA Data Trading System Working Group, among others, are debating about corresponding terminology, concepts, and mechanisms for trusted data transactions. Common elements can be identified, although differences can also be seen in the details. \nThe aim of the workshop is to establish terminology, concepts, and mechanisms for common elements to form a foundational understanding on which trusted data transactions can be based independent of any architectural choices or technical implementation. It can be used in all use cases where stakeholders need to establish trust for the purpose of data exchange and interconnection.\nThe scope of the CWA is therefore to describe key concepts and mechanisms in the field of data exchange with the goal of identifying attribute-based criteria for the decision-making grid that baseline how to create trust in data transactions.\nCriteria can be of business, technical, organizational, contractual, legal, or regulatory nature. They can be imposed, for example by regulation or industry practice, or recommended. Additional criteria can be added by each party and used to arrange the level of trust suitable to the parties in the context of a particular data transaction.\nThe CWA may be used in the development of other standards in support of data transactions among diverse, interested parties or stakeholders and contribute to the activities of European initiatives like the Data Space Support Center (DSSC) by proposing a common ground that debates can refer to.                    \nIf successful, the CWA could be transformed into CEN-CENELEC standards and then effectively support the different EU regulation acts.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,15 @@
       "@type": "Source",
       "feed": "cen-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "c4120afcccf1422cea9370034c9ab8a216092336b1d452228a98431351b93b05"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "fc41172573b2650d93f4f64bc35221e04097c775ab37e4f6d824791b07aab041"
+    },
+    {
+      "@type": "Source",
+      "feed": "cen-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=205:7:::::FSP_ORG_ID:3274767",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "25d4ca036e8bc0d440f99c5523f28e2912ef653047a1f2eecfac00c63ddde43b"
     },
     {
       "@type": "Source",
@@ -55,6 +66,16 @@
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
       "at": "2026-12-06T06:11:27Z",
       "sha256": "4e8ab5b96ee0a24aaa428f91015c983f99b39efa0d5c3cf44348bf6aba0b958b"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/2764",
+        "abbreviation": "AFNOR"
+      }
     }
   ]
 }

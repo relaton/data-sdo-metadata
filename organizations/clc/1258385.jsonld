@@ -8,6 +8,10 @@
         "@value": "Capacitors and EMI suppression components",
         "@language": "en"
       },
+      "description": {
+        "@value": "To prepare European standards, which are required to facilitate the trading activities of European component users and manufacturers, in the following areas: a) capacitors, fixed and variable, for use in electronic equipment; b) capacitors, resistors and inductors, and combinations of these, used for electro-magnetic interference suppression, and complete electro-magnetic interference suppression filter units; c) networks and passive integrated circuits containing capacitors, or combinations of resistors, capacitors and inductors. Close liaison is maintained with IEC TC 40 which includes parallel voting enabling IEC documents to be adopted in Europe. Liaison is also maintained with relevant IEC Technical Committees, such as 47, 91, 104, and, in the area of safety, 61, 62 and 108, where such liaison will promote the convergence of the two systems. Note : This committee does not deal with - lighting capacitors, which are the responsibility of CLC/TC 34Z; - power capacitors and power filters, which are covered by TC 33 in IEC, and ratified under the parallel vote procedure in Europe.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,25 @@
       "@type": "Source",
       "feed": "clc-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CENELEC:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "4b38ff4186683563004187a3db64b7be73170c8fa16c75d4bd39ad1eb5d31d47"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "df086dd6832b59313bc395b6b5b6523c30d4f9a5e14e6d26cd7899731763f155"
+    },
+    {
+      "@type": "Source",
+      "feed": "clc-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=305:7:::::FSP_ORG_ID:1258385",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "5e8f993697c2b94d39ddf51591ce1bdd1d8e569d3f3efce34a932f1145a4b82d"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/1596",
+        "abbreviation": "DKE"
+      }
     }
   ]
 }

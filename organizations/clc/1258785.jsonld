@@ -8,6 +8,10 @@
         "@value": "High frequency EM radiation",
         "@language": "en"
       },
+      "description": {
+        "@value": "To deal with various aspects of human exposure to electromagnetic fields in the frequency range above 30 kHz to 300 GHz",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,15 @@
       "@type": "Source",
       "feed": "clc-apex-register-disbanded",
       "page": "https://standards.cencenelec.eu/ords/f?p=305:6:::::FSP_DISB,FSP_LANG_ID:YES,25",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "a72073520ff36e5a57595a7dbdf9b0bbb635a698137305162b8279430020b4fb"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "406023de87155c686d63e31007043627a682dcac4f217f88bdcf43c5a3fb11ca"
+    },
+    {
+      "@type": "Source",
+      "feed": "clc-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=305:7:::::FSP_ORG_ID:1258785",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "0fd5536e3853b3470e95b284f03707546986c59769e2125236593f5dd0552173"
     }
   ]
 }

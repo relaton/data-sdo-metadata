@@ -8,6 +8,10 @@
         "@value": "Stainless steels",
         "@language": "en"
       },
+      "description": {
+        "@value": "Standardization of properties of stainless steels and cobalt and nickel base alloys, and their product dimensions, tolerances and technical delivery conditions. Those steels and alloys are mainly used in the engineering, construction, chemical and automotive industries. It includes grades that are defined by their resistance to corrosive environments at ambient and increased temperatures up to 550 °C, or by their creep resistance above 500 °C, or by their resistance to the effect of hot gases and products of combustion at temperatures of above 550 °C. \nThe scope does not cover the standardization of special applications, such as\n pressure purposes\n concrete reinforcement\n medical\n oil and gas\n aerospace\n tubes and hollow sections and hollow bars\n forgings and castings.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,15 @@
       "@type": "Source",
       "feed": "cen-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "c4120afcccf1422cea9370034c9ab8a216092336b1d452228a98431351b93b05"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "fc41172573b2650d93f4f64bc35221e04097c775ab37e4f6d824791b07aab041"
+    },
+    {
+      "@type": "Source",
+      "feed": "cen-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=205:7:::::FSP_ORG_ID:3571002",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "f768d1a4e984cdf3b45edc9a8563b1fc9f0cba62bfbf18dcfb6d32eabf16841c"
     },
     {
       "@type": "Source",
@@ -55,6 +66,16 @@
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
       "at": "2026-12-06T06:11:27Z",
       "sha256": "4e8ab5b96ee0a24aaa428f91015c983f99b39efa0d5c3cf44348bf6aba0b958b"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/5545",
+        "abbreviation": "SIS"
+      }
     }
   ]
 }

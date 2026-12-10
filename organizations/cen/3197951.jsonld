@@ -8,6 +8,10 @@
         "@value": "Quantum Technologies",
         "@language": "en"
       },
+      "description": {
+        "@value": "The JTC shall produce standardization deliverables in the field of quantum technologies. This field includes quantum enabling technologies, quantum sub-systems, quantum platforms & systems, quantum composite systems and applications. The standardization deliverables cover but are not limited to the following areas: quantum metrology, sensing and enhanced imaging; quantum computing and simulation; quantum communication and quantum cryptography. The JTC will provide guidance to other technical committees concerned with quantum technologies. The JTC shall also consider the adoption of and contribution to relevant international standards and standards from other organizations, like ISO/IEC JTC 1 and its subcommittees. The JTC shall produce standardization deliverables to address European market and societal needs, as well as underpinning EU legislation, policies, principles, and values.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -47,8 +51,15 @@
       "@type": "Source",
       "feed": "cen-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "c4120afcccf1422cea9370034c9ab8a216092336b1d452228a98431351b93b05"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "fc41172573b2650d93f4f64bc35221e04097c775ab37e4f6d824791b07aab041"
+    },
+    {
+      "@type": "Source",
+      "feed": "cen-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=205:7:::::FSP_ORG_ID:3197951",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "606fb727261dc20ddeb096ba56ef3ddcfba3b8fd9f03d6ab96e26d435af5a945"
     },
     {
       "@type": "Source",
@@ -56,6 +67,16 @@
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
       "at": "2026-12-06T06:11:27Z",
       "sha256": "4e8ab5b96ee0a24aaa428f91015c983f99b39efa0d5c3cf44348bf6aba0b958b"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/1615",
+        "abbreviation": "DIN"
+      }
     }
   ]
 }

@@ -8,6 +8,10 @@
         "@value": "The Standardisation of the Impression Creep Test",
         "@language": "en"
       },
+      "description": {
+        "@value": "The planned CEN/CENELEC Workshop is intended to establish a common test methodology and data interpretation for the impression creep test amongst laboratories using, or planning to use, this specialised technique. \nThe planned CEN/CENELEC Workshop is intended to be used by laboratories using this specialised technique to generate data equivalent to the rupture life and strain rate data obtained in conventional uniaxial creep testing.\nThe planned CEN/CENELEC Workshop is not intended to be used for any other purpose.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,15 @@
       "@type": "Source",
       "feed": "cen-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "c4120afcccf1422cea9370034c9ab8a216092336b1d452228a98431351b93b05"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "fc41172573b2650d93f4f64bc35221e04097c775ab37e4f6d824791b07aab041"
+    },
+    {
+      "@type": "Source",
+      "feed": "cen-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=205:7:::::FSP_ORG_ID:2946147",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "f78251c1508ee9ab6e49fa63bcb56d92b323e68f443de7555ff83089cedd7d2d"
     },
     {
       "@type": "Source",
@@ -55,6 +66,16 @@
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
       "at": "2026-12-06T06:11:27Z",
       "sha256": "4e8ab5b96ee0a24aaa428f91015c983f99b39efa0d5c3cf44348bf6aba0b958b"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/3578",
+        "abbreviation": "BSI"
+      }
     }
   ]
 }

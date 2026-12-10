@@ -8,6 +8,10 @@
         "@value": "Quality along the patient pathway in medical imaging",
         "@language": "en"
       },
+      "description": {
+        "@value": "Standardization in the field of medical imaging and radio diagnostics.\nIt includes medical imaging for diagnostic and interventional purposes. The objective is to ensure quality and safety in patient care.\nIt covers procedures using ionizing and electromagnetic radiation or ultrasonography, performed on the human being, in person or remotely (telemedicine).\nThis standardization is intended for all medical imaging structures.\nExcluded are:\n- radiotherapy,\n- conventional optical imaging (such as endoscopy or fundus),\n- photography of patients or lesions,\n- anatomical pathology.\nStandardization related to equipment and radiation protection is also excluded as it already covered by IEC (IEC TC/SC 62B 'Diagnostic imaging equipment' and IEC TC/SC 62C 'Equipment for radiotherapy, nuclear medicine and radiation dosimetry') and ISO/TC 85 and CEN/TC 430 'Nuclear energy, nuclear technologies, and radiological protection'.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,15 @@
       "@type": "Source",
       "feed": "cen-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "c4120afcccf1422cea9370034c9ab8a216092336b1d452228a98431351b93b05"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "fc41172573b2650d93f4f64bc35221e04097c775ab37e4f6d824791b07aab041"
+    },
+    {
+      "@type": "Source",
+      "feed": "cen-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=205:7:::::FSP_ORG_ID:3102473",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "44b3f20193af2253d24205519deb791ead95621fea5b3267e27d42403ba58f94"
     },
     {
       "@type": "Source",
@@ -55,6 +66,16 @@
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
       "at": "2026-12-06T06:11:27Z",
       "sha256": "4e8ab5b96ee0a24aaa428f91015c983f99b39efa0d5c3cf44348bf6aba0b958b"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/2764",
+        "abbreviation": "AFNOR"
+      }
     }
   ]
 }

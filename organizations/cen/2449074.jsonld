@@ -8,6 +8,10 @@
         "@value": "Urban search and rescue (USaR) robotic platform technical and procedural interoperability",
         "@language": "en"
       },
+      "description": {
+        "@value": "This CWA provides recommendations to enable interoperability between urban search and rescue (USaR) robotic platforms and the equipment, sensors and tools that are attached to them. This CWA also provides guidance on the principles for enabling USaR robotic platforms to operate in all ground search environments. In this way a generic platform can be adapted, designed and built for any possible search and rescue (SAR) scenario on the ground. The CWA also covers sensors and equipment developed for SAR purposes. The CWA is for use by organizations responsible for designing, manufacturing, configuring, customizing and maintaining USaR robotic platforms, tools, equipment and sensors. The CWA is also for use by integrators and providers of SAR platforms in general. The CWA is of interest to first responder organizations, operators, public authorities and end-users dealing with USaR mission organization and execution. The CWA is also of interest in the procurement of USaR platforms",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -47,8 +51,15 @@
       "@type": "Source",
       "feed": "cen-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "c4120afcccf1422cea9370034c9ab8a216092336b1d452228a98431351b93b05"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "fc41172573b2650d93f4f64bc35221e04097c775ab37e4f6d824791b07aab041"
+    },
+    {
+      "@type": "Source",
+      "feed": "cen-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=205:7:::::FSP_ORG_ID:2449074",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "f4f221da51c4339a1ebe8a4d435d2b9a888e9525a771b9e844e49fa466d0fc3f"
     },
     {
       "@type": "Source",
@@ -56,6 +67,16 @@
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
       "at": "2026-12-06T06:11:27Z",
       "sha256": "4e8ab5b96ee0a24aaa428f91015c983f99b39efa0d5c3cf44348bf6aba0b958b"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/3578",
+        "abbreviation": "BSI"
+      }
     }
   ]
 }

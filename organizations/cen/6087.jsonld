@@ -8,6 +8,10 @@
         "@value": "Concrete and related products",
         "@language": "en"
       },
+      "description": {
+        "@value": "CEN/TC 104  deals with the standardisation of provisions for concrete and related products,  in particular with respect to properties and requirements for:  - fresh and hardened concrete; - production and delivery of fresh concrete; - constituent materials of concrete, e.g. mixing water, additions and admixtures; - sheaths for prestressing tendons; grout for prestressing tendons; - fibres for use in concrete; - execution of concrete structures; - production and execution of sprayed concrete; - products for the protection and repair of concrete structures. Additionally relevant test methods and provisions for the assessment of conformity for the products and procedures mentioned above are standardized. Not covered by the scope of TC 104 are: - the constituent materials; aggregate (see CEN/TC 154), Pigments (see CEN/TC 298) and Cement (see CEN/TC 51); - the design of concrete structures and components (see CEN/TC 250/SC 2); - precast concrete products (see CEN/TC 229); - prefabricated autoclave aerated and no-fines light weight concrete components (see CEN/TC 177).",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,15 @@
       "@type": "Source",
       "feed": "cen-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "c4120afcccf1422cea9370034c9ab8a216092336b1d452228a98431351b93b05"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "fc41172573b2650d93f4f64bc35221e04097c775ab37e4f6d824791b07aab041"
+    },
+    {
+      "@type": "Source",
+      "feed": "cen-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=205:7:::::FSP_ORG_ID:6087",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "c22b95d652c6a094a4f422c7caefed913be4e266da94b1dcfc5c7c3e4cff1501"
     },
     {
       "@type": "Source",
@@ -55,6 +66,16 @@
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
       "at": "2026-12-06T06:11:27Z",
       "sha256": "4e8ab5b96ee0a24aaa428f91015c983f99b39efa0d5c3cf44348bf6aba0b958b"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/5356",
+        "abbreviation": "SN"
+      }
     }
   ]
 }

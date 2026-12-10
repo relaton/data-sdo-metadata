@@ -8,6 +8,10 @@
         "@value": "Electrotechnical aspects of telecommunication equipment",
         "@language": "en"
       },
+      "description": {
+        "@value": "- To address standardization in the field of electrotechnical aspects of telecommunication equipment and associated infrastructures and liaise with other standardization bodies as appropriate. - To prepare harmonized standards (EN, TS or TR) covering all aspects of generic and application-specific telecommunications cabling (e.g. ISDN, LAN and others) within all types of premises. - These documents also cover the requirements and recommendations for building infrastructures related to the effective installation and operation of associated telecommunication equipment by reference to the existing or forthcoming standards provided by the relevant committees or using technical inputs from them. - To provide contributions to ETSI standards (EN and/or other deliverables) in areas related to those detailed above. - To serve as a mediator in those cases where in accordance with the CENELEC-ETSI-Agreement ETSI indicates to CENELEC the need of standardization activities (EN/TS/TR or contributions to ETSI deliverables) of electrotechnical aspects related to its work.  - Identification of the appropriate TC within CENELEC, thereby providing proper assignment of the technical work to the responsible group of experts. - Where an appropriate TC within CENELEC cannot be identified, TC 215 may decide to establish a Working Group to resolve a specific task. - To review international standardization results of ISO/IEC JTC 1 as far as telecommunication equipment with respect to Customer Premises Cabling and Energy Efficient Data Centres are concerned. This includes coordination of harmonization and assignment to the responsible organisation in close cooperation with CEN bearing in mind JTC 1 being a joint ISO/IEC-Committee.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,25 @@
       "@type": "Source",
       "feed": "clc-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CENELEC:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "4b38ff4186683563004187a3db64b7be73170c8fa16c75d4bd39ad1eb5d31d47"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "df086dd6832b59313bc395b6b5b6523c30d4f9a5e14e6d26cd7899731763f155"
+    },
+    {
+      "@type": "Source",
+      "feed": "clc-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=305:7:::::FSP_ORG_ID:1258297",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "59fe6784f8e9fa7bc7ee5daadb19e1f4cf154fcdaa2a1d8afaf072c0f114b650"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/1596",
+        "abbreviation": "DKE"
+      }
     }
   ]
 }

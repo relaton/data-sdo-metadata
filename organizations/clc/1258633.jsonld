@@ -8,6 +8,10 @@
         "@value": "Environment",
         "@language": "en"
       },
+      "description": {
+        "@value": "To deal with environmental aspects for electrical and electronic products and systems. To deal with the environmental items coming up in time in the European arena and respond to the environmental needs expressed by its stakeholders. To promote activities in CENELEC relevant to minimising any detrimental impact of electrotechnical activities/products/systems. To communicate with and to give advice to CENELEC BT and technical committees on questions related to work on environmental issues. EMS and EMF aspects are excluded, but relevant developments will be noted. To enhance CENELEC's environmental links with the European legal framework. To prepare the necessary standards framework and co-ordinate the development, in co-operation with other CENELEC Technical Bodies, or, when necessary, produce the needed standard documents (guides, basic and horizontal standards, including technical reports). To assist product committees, which remain autonomous in dealing with the environmental aspects relevant to their products, in the elaboration of environmental requirements of product standards in order to avoid that different technical approaches and solutions are taken for the same problem and thus assure consistency in CENELEC standards. To liaise with CEN and ETSI Technical Bodies for all matters dealing with generic aspects.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,15 @@
       "@type": "Source",
       "feed": "clc-apex-register-disbanded",
       "page": "https://standards.cencenelec.eu/ords/f?p=305:6:::::FSP_DISB,FSP_LANG_ID:YES,25",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "a72073520ff36e5a57595a7dbdf9b0bbb635a698137305162b8279430020b4fb"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "406023de87155c686d63e31007043627a682dcac4f217f88bdcf43c5a3fb11ca"
+    },
+    {
+      "@type": "Source",
+      "feed": "clc-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=305:7:::::FSP_ORG_ID:1258633",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "b30a00a393e8e66d901c530575d172d2ee62a5bc707eb7f3c8eb1246a86540f8"
     }
   ]
 }

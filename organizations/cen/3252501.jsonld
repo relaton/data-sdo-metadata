@@ -8,6 +8,10 @@
         "@value": "Advanced materials and processing in organic electronics",
         "@language": "en"
       },
+      "description": {
+        "@value": "The planned Workshop is applicable to hybridization and injection moulding of rigid control units on in-mould flexible devices process, it establishes best practices for the printing of plastronic devices taking into account the reproducibility, yield, functionality and cost of the In Mould Electronics processing.  \n\nThe purpose of the planned CEN/ Workshop Agreement(s) related In Mould Electronics is to develop two CWA’s., namely:  \"Injection moulding on hibridized rigic control units on flexible substrates\"\n\nScope: \n- Establish best practices for hybridization and injection moulding of rigid control units on in-mould flexible devices, in the case of study, an in-mould battery-free geolocation tag, a FR4-based control unit which has the function of enabling energy harvesting and communication of dedicated printed antennas, is directly hybridised on a flexible substrate which is ultimately integrated in a plastic piece through injection moulding. Procedures for the accurate attachment, alignment of the control unit on substrate with the injection mould and for reliable plastic over-moulding process are defined. Reproducibility, yield, and cost-effectiveness are evaluated.  \n\n\"Integration of PI-based flexible electronics on conformable plastic subtsrate\"\n\nScope: \n- Establish a common requirement to integrate a device stack fabricated on PI carrier onto a plastic substrate suitable for in-mould processing as polycarbonate (PC), using a thermoplastic polyurethane (TPU) as intermediate layer. The adhesion of a TPU interlayer enables to overcome the poor stretchability and poor adhesion of PI with most polymers.  The purpose of the planned CEN/ Workshop Agreement(s) related design of antennas is to develop a CWA, namely: \"Design rules for simulations of in-mould antennas\"  \n\nScope: \n- Establish best practices on the design of printed antennas (UHF and UWB) by simulation considering the presence of a TPU layer. Performance and dimensions of the antennas are linked to the dielectric permittivity and the thickness of the used substrate and superstrate. Therefore, any material used for over-moulding should be considered in the simulation for an accurate antenna design.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -47,8 +51,15 @@
       "@type": "Source",
       "feed": "cen-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "c4120afcccf1422cea9370034c9ab8a216092336b1d452228a98431351b93b05"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "fc41172573b2650d93f4f64bc35221e04097c775ab37e4f6d824791b07aab041"
+    },
+    {
+      "@type": "Source",
+      "feed": "cen-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=205:7:::::FSP_ORG_ID:3252501",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "6e785a55712596f7645deb6ea806cc53aac246d86cd3a75846f198a02c7e4264"
     },
     {
       "@type": "Source",
@@ -56,6 +67,16 @@
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
       "at": "2026-12-06T06:11:27Z",
       "sha256": "4e8ab5b96ee0a24aaa428f91015c983f99b39efa0d5c3cf44348bf6aba0b958b"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/2565",
+        "abbreviation": "UNE"
+      }
     }
   ]
 }

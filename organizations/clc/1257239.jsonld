@@ -8,6 +8,10 @@
         "@value": "Safety of machinery: electrotechnical aspects",
         "@language": "en"
       },
+      "description": {
+        "@value": "To prepare harmonized standards primarily relating to electrical and electronic equipment and systems of machines (including a group of machines working together in a co-ordinated manner excluding higher-level systems aspects) not portable by hand while working but which may include mobile equipment. The equipment covered commences at the point of connection of the electrical supply to the machine.  To prepare harmonized standards for safety related equipment, using electrotechnology, intended to be used to satisfy the essential safety requirements of the Council of the European Communities directives covering safety of machinery that is outside the scope of any other Technical Committee.  To co-ordinate with CEN, all matters concerning the safety of machinery.  To advise the Technical Board (BT) on all matters concerning machinery.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,25 @@
       "@type": "Source",
       "feed": "clc-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CENELEC:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "4b38ff4186683563004187a3db64b7be73170c8fa16c75d4bd39ad1eb5d31d47"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "df086dd6832b59313bc395b6b5b6523c30d4f9a5e14e6d26cd7899731763f155"
+    },
+    {
+      "@type": "Source",
+      "feed": "clc-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=305:7:::::FSP_ORG_ID:1257239",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "defc3556c77ea755fe76d6f0752d8ad290848781bdc8a13767038f8fb0b88f24"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/3578",
+        "abbreviation": "BSI"
+      }
     }
   ]
 }

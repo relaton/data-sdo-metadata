@@ -8,6 +8,10 @@
         "@value": "\"AMBIANCE\" Advanced Manufacturing of Biobased products for urban outdoor applications through iNnovative CharactErisation, digital technologies, and circular approach",
         "@language": "en"
       },
+      "description": {
+        "@value": "The planned CEN Workshop aims to develop a detailed and comprehensive document that will outline the key durability requirements of biobased products specifically designed for recreational outdoor applications. This document will serve as a valuable reference for manufacturers, regulators, and end-users by providing essential information on how these products perform under various external environmental conditions. In particular, the document will examine the impact of factors such as exposure to sunlight, temperature fluctuations, humidity, and precipitation on the durability and functionality of biobased materials. It will also assess their resistance to mechanical stress, and aspects such as fire retardancy, resistance to graffiti, VOC content, smell and colour stability to ensure that these products meet quality criteria while maintaining their aesthetic and structural integrity over time. By developing this document, the CEN Workshop aims to support the adoption of high-quality biobased materials for recreational outdoor use, promoting sustainability, innovation, and resilience in construction, landscaping, and other relevant industries and it also does not apply to synthetic turf surfaces for sport applications that are covered by CEN/TC 217.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,15 @@
       "@type": "Source",
       "feed": "cen-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "c4120afcccf1422cea9370034c9ab8a216092336b1d452228a98431351b93b05"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "fc41172573b2650d93f4f64bc35221e04097c775ab37e4f6d824791b07aab041"
+    },
+    {
+      "@type": "Source",
+      "feed": "cen-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=205:7:::::FSP_ORG_ID:3654152",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "1fa68280c64d6cde95ceb3e88f41c9b38df255040c43551ba219e38bcf8ef30e"
     },
     {
       "@type": "Source",
@@ -55,6 +66,16 @@
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
       "at": "2026-12-06T06:11:27Z",
       "sha256": "4e8ab5b96ee0a24aaa428f91015c983f99b39efa0d5c3cf44348bf6aba0b958b"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/4616",
+        "abbreviation": "UNI"
+      }
     }
   ]
 }

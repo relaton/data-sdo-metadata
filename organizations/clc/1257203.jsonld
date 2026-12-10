@@ -8,6 +8,10 @@
         "@value": "Electrotechnical aspects of telecommunication equipment",
         "@language": "en"
       },
+      "description": {
+        "@value": "- To coordinate standardization in the field of electrotechnical aspects of telecommunication equipment and liaise with other standardization bodies as appropriate. - To prepare harmonized standards (EN and/or ENV) or contributions to ETSI standards (ETS and/or I-ETS) for communication cabling management (e.g. installation and configuration aspects for ISDN, LAN, and others) within all types of premises as well as for specific installation rules for telecommunication equipment (the existing WG Customer Premises Cabling of the former TC 108 will continue its work ensuring the continuity of standardization). - To serve as a mediator on those cases where in accordance with the CENELEC-ETSI-agreement ETSI indicates to CENELEC the need of standardization activities (EN/ENV or contributions to ETS/I-ETS) of electrotechnical aspects related to its work. Identification of the appropriate TC within CENELEC, thereby providing proper assignment of the technical work to the responsible group of experts. Where an appropriate TC within CENELEC cannot be identified, TC 115 may decide to establish a Working Group to resolve a specific task. - To review international standardization results of ISO/IEC JTC1 as far as telecommunication equipment with respect to customer premises cabling. This includes coordination of harmonization and assignment to the responsible organisation in close cooperation with CEN bearing in mind JTC 1 being a joint/IEC-Committee",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,15 @@
       "@type": "Source",
       "feed": "clc-apex-register-disbanded",
       "page": "https://standards.cencenelec.eu/ords/f?p=305:6:::::FSP_DISB,FSP_LANG_ID:YES,25",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "a72073520ff36e5a57595a7dbdf9b0bbb635a698137305162b8279430020b4fb"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "406023de87155c686d63e31007043627a682dcac4f217f88bdcf43c5a3fb11ca"
+    },
+    {
+      "@type": "Source",
+      "feed": "clc-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=305:7:::::FSP_ORG_ID:1257203",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "9953c27f15676d12f46f4eb3d0bde8009554a0563b0645cfadbb62b3724624f1"
     }
   ]
 }

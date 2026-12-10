@@ -8,6 +8,10 @@
         "@value": "Qualification of electrical installation contractors",
         "@language": "en"
       },
+      "description": {
+        "@value": "To prepare a draft standard defining the characteristics and relevant general criteria and references for qualification of electrical contractors undertaking electrical power works, electronic and telecommunication works and other electrical installations, included under directive 93/37/EEC. The qualification will be generaland will not be limited to a single contract application. It will also be possible to relate it to given types of contracts. To provide the input of CENELEC into the corresponding work of CEN under co-operation mode to be defined. Scope: The work of the task force will aim at the qualification of electrical contractors under application of directive 93/37/EEC",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -44,8 +48,15 @@
       "@type": "Source",
       "feed": "clc-apex-register-disbanded",
       "page": "https://standards.cencenelec.eu/ords/f?p=305:6:::::FSP_DISB,FSP_LANG_ID:YES,25",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "a72073520ff36e5a57595a7dbdf9b0bbb635a698137305162b8279430020b4fb"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "406023de87155c686d63e31007043627a682dcac4f217f88bdcf43c5a3fb11ca"
+    },
+    {
+      "@type": "Source",
+      "feed": "clc-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=305:7:::::FSP_ORG_ID:1258195",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "83e2b52d3fe0585d803ca85906f2cc5ba732886c327347a47f411ab51ad3326e"
     }
   ]
 }

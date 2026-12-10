@@ -8,6 +8,10 @@
         "@value": "Overhead electrical lines exceeding 1 kV a.c. (1,5 kV d.c.)",
         "@language": "en"
       },
+      "description": {
+        "@value": "To prepare harmonized standard for overhead electrical lines.  The standard(s) will specify the general requirements that should be met by the design and construction of an overhead line to ensure that the line is suitable for its purpose with regard to safety of persons, maintenance, operation and environmental consideration. CENELEC, CEN, IEC publications and other relevant documents have to be considered.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,25 @@
       "@type": "Source",
       "feed": "clc-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CENELEC:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "4b38ff4186683563004187a3db64b7be73170c8fa16c75d4bd39ad1eb5d31d47"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "df086dd6832b59313bc395b6b5b6523c30d4f9a5e14e6d26cd7899731763f155"
+    },
+    {
+      "@type": "Source",
+      "feed": "clc-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=305:7:::::FSP_ORG_ID:1257149",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "13e6da343efa462aa503d76684ab34c86d215fc39d49f379ea4f9cf9594acd7b"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/2793",
+        "abbreviation": "AFNOR-CEF"
+      }
     }
   ]
 }

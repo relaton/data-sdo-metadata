@@ -8,6 +8,10 @@
         "@value": "Underground plastic conduits for protection of cables",
         "@language": "en"
       },
+      "description": {
+        "@value": "To reconsider the structure and technical contents of EN 50086-2-4:1994 \"Conduit systems for cable management - Part 2-4: Particular requirements for conduit systems buried underground\"; prEN 14280 \"Plastic piping systems for buried cable ducting - Unplasticized poly(venyl chloride) (PVC-U) - Specifications for pipes, fittings and the system\"; prEN 14821 \"Plastic piping systems for buried cable ducting - Polyethylene (PE) - Specifications for pipes, fittings and the system\" and prEN 14282 \"Plastic piping systems for buried cable ducting - Polypropylene (PP) - Specifications for pipes, fittings and the system\", in order to achieve (a) common CEN/CENELEC draft standard(s).",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -47,8 +51,15 @@
       "@type": "Source",
       "feed": "cen-apex-register-disbanded",
       "page": "https://standards.cencenelec.eu/ords/f?p=205:6:::::FSP_DISB,FSP_LANG_ID:YES,25",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "41edd8775c5564de6534500d7125452a71c1e772a5fcba1f6e980babb900df53"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "2bba512d31553895cbe9e55086093e4fffcff63b0e790e724feb03263674f24e"
+    },
+    {
+      "@type": "Source",
+      "feed": "cen-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=205:7:::::FSP_ORG_ID:1260270",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "f04d59602eaa4b343caa0f1b7bcbc43fac498b9851c22f9b5d13437c36846f91"
     },
     {
       "@type": "Source",
@@ -56,6 +67,16 @@
       "page": "https://standards.cencenelec.eu/ords/f?p=205:6:::::FSP_DISB,FSP_LANG_ID:YES,25",
       "at": "2026-12-06T06:11:27Z",
       "sha256": "9a81a911ae9323dfd41dd26318504dc082bef4ace4a18859970270bfcacfd3fe"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/2793",
+        "abbreviation": "AFNOR-CEF"
+      }
     }
   ]
 }

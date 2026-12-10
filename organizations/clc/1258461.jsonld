@@ -8,6 +8,10 @@
         "@value": "Wind turbines",
         "@language": "en"
       },
+      "description": {
+        "@value": "- To develop and maintain standards in the field of generation of electrical energy from wind power plants onshore and offshore, and their integration in, and interaction with, systems with which energy is exchanged inside the power plant (including power-to-X applications*1). The standards shall ensure international harmonization of technical requirements to secure that wind power plants can be operated safely with minimum impact to the environment. To this end, the scope includes standards for wind resource assessment, site-specific conditions and site suitability, functional safety and structural integrity as well as requirements to engineering models, measurement techniques and test procedures. The standards cover the complete lifecycle from design through production, construction, operation, maintenance, to decommissioning, dismantlement, material recovery and recycling. \n- To facilitate the integration of wind energy as a sustainable and dependable significant generation source in the global energy systems and support technology innovation. \n- CLC/TC 88 develops and maintains a portfolio of technical standards for all systems and sub-systems of wind power plants and wind turbines, including mechanical and electrical systems, support structures, control and protection systems as well as information exchange\nand communication systems inside the power plant, as well as the implementation of grid connection requirements for wind power plants. The standard portfolio also addresses the interaction of wind turbines with other electricity generating technologies, energy storage means and technologies to generate and refine electro fuels inside the power plant*2). \n- CLC/TC 88 develops standards based on, and in agreement with, other appropriate EN-, IEC- and ISO-standards, and collaborates and will pursue liaisons with other Technical Committees to achieve a coherence between standards from multiple domains. Focus of TC 88’s standards are on functionality, performance, reliability and safety while allowing and promoting innovation and cost-efficiency. Their purpose is also to provide a basis for quality assurance and conformity assessment. \n1*) power-to-X: collective for processes using electricity (and heat) to generate primarily hydrogen as an intermediate for producing a useful substance (chemical, fuel, syngas) as final product in power-to-X applications such as power-to-fuel, power-to-syngas, and power-to-chemical with the latter subdivided into power-to-ammonia, power-to-ethanol, power-to-methane and power-to-methanol [SOURCE: draft ISO 24708] \n2*) inside the power plant: behind the point of connection defined as: “reference point on the electric power system where the user’s electrical facility is connected [SOURCE: IEV 617- 04-01].",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,25 @@
       "@type": "Source",
       "feed": "clc-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CENELEC:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "4b38ff4186683563004187a3db64b7be73170c8fa16c75d4bd39ad1eb5d31d47"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "df086dd6832b59313bc395b6b5b6523c30d4f9a5e14e6d26cd7899731763f155"
+    },
+    {
+      "@type": "Source",
+      "feed": "clc-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=305:7:::::FSP_ORG_ID:1258461",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "ca1b4b76c29a1b82c1dc404c39159556b0e3263874f74373f3c09611b40019f4"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/5748",
+        "abbreviation": "TSE"
+      }
     }
   ]
 }

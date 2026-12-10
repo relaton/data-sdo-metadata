@@ -8,6 +8,10 @@
         "@value": "Materials obtained from End-of-Life Tyres (ELT)",
         "@language": "en"
       },
+      "description": {
+        "@value": "Standardisation of the materials produced from end-of-life tyre treatment (e.g. cuts, shreds, chips, granulates, powders, steels, textiles) including:\n- Validating the CEN/TS 14243 in order to replace it in three years with an EN;\n- Developing standards for certain physical characteristics of the materials produced from ELTs;\n- Developing standards for certain composition characteristics of the materials produced from ELTs;\n- In addition, determining general properties of whole tyres as required for subsequent ELTs processing;\n- Strengthening links with other CEN/TCs and ISO/TCs which may be relevant to ELTs field.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,15 @@
       "@type": "Source",
       "feed": "cen-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "c4120afcccf1422cea9370034c9ab8a216092336b1d452228a98431351b93b05"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "fc41172573b2650d93f4f64bc35221e04097c775ab37e4f6d824791b07aab041"
+    },
+    {
+      "@type": "Source",
+      "feed": "cen-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=205:7:::::FSP_ORG_ID:628903",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "3c69aaa302478cf278233bc2273c68ae605770ad53d2855f58f35bffa5d409ef"
     },
     {
       "@type": "Source",
@@ -55,6 +66,16 @@
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
       "at": "2026-12-06T06:11:27Z",
       "sha256": "4e8ab5b96ee0a24aaa428f91015c983f99b39efa0d5c3cf44348bf6aba0b958b"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/4616",
+        "abbreviation": "UNI"
+      }
     }
   ]
 }

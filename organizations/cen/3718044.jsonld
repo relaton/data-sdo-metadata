@@ -8,6 +8,10 @@
         "@value": "Electrochemical characterisation at laboratory scale of non-noble porous metal-based electrodes for hydrogen generation in acidic medium",
         "@language": "en"
       },
+      "description": {
+        "@value": "The objective of the Workshop is to develop a CWA that provides recommendations for the electrochemical characterization of non-noble, porous metal-based electrodes for hydrogen generation in acidic media at the laboratory scale. The CWA will establish standardized procedures to ensure the reproducibility and comparability of experimental data across different research groups. The document will define key aspects of the testing protocol, including:\n-The construction and setup of an appropriate electrochemical cell,                   \n-The necessary electrode pretreatment steps,                                                          \n- The standardized electrochemical techniques for evaluating catalytic activity and durability,                                                                       - The key operating parameters and control strategies to be followed during testing, and                                                                              - Guidelines for data collection, interpretation, and reporting to facilitate consistency in characterization.By addressing the current lack of standardized laboratory-scale protocols for hydrogen evolution reaction (HER) materials, the CWA aims to support research groups, laboratories, and technology developers in benchmarking new electrocatalysts, ensuring reliable early-stage data, and accelerating the transition of promising materials from research to application.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,15 @@
       "@type": "Source",
       "feed": "cen-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "c4120afcccf1422cea9370034c9ab8a216092336b1d452228a98431351b93b05"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "fc41172573b2650d93f4f64bc35221e04097c775ab37e4f6d824791b07aab041"
+    },
+    {
+      "@type": "Source",
+      "feed": "cen-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=205:7:::::FSP_ORG_ID:3718044",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "dc69746cf5aab2822975c300162d8569dfd6d8cb65c2adceb85dce4c57b7ae71"
     },
     {
       "@type": "Source",
@@ -55,6 +66,16 @@
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
       "at": "2026-12-06T06:11:27Z",
       "sha256": "4e8ab5b96ee0a24aaa428f91015c983f99b39efa0d5c3cf44348bf6aba0b958b"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/2565",
+        "abbreviation": "UNE"
+      }
     }
   ]
 }

@@ -8,6 +8,10 @@
         "@value": "Plugs, Socket-outlets and Couplers for industrial and similar applications, and for Electric Vehicles",
         "@language": "en"
       },
+      "description": {
+        "@value": "To prepare standards for industrial plugs, socket-outlets and couplers suitable for use in industrial, commercial, private or public locations, either indoors or outdoors.  To prepare standards for other accessories, such as industrial cable reels among others, intended for use with industrial plugs, socket-outlets and couplers.  To prepare standards for connection products intended for the connection of electric vehicles to the supply network and/or to dedicated supply equipment.  The rated voltages of products covered by these standards lie within IEC 60038",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,25 @@
       "@type": "Source",
       "feed": "clc-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CENELEC:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "4b38ff4186683563004187a3db64b7be73170c8fa16c75d4bd39ad1eb5d31d47"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "df086dd6832b59313bc395b6b5b6523c30d4f9a5e14e6d26cd7899731763f155"
+    },
+    {
+      "@type": "Source",
+      "feed": "clc-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=305:7:::::FSP_ORG_ID:2054077",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "8462de616a71bb21fb36a38d8af94555baed9f998399de64f7e2820fb79758a0"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/2793",
+        "abbreviation": "AFNOR-CEF"
+      }
     }
   ]
 }

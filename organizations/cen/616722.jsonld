@@ -8,6 +8,10 @@
         "@value": "Light motorized vehicles for the transportation of persons and goods and related facilities and not subject to type-approval for on-road use",
         "@language": "en"
       },
+      "description": {
+        "@value": "Standardization concerning safety, testing and performance requirements in the field of light motorized vehicles (with combustion engine or electric motor) intended for the transportation of persons and goods: go-karts, recreational and utility quads, mini quads, powered two wheelers, mini-motorcycles, dirt bikes, side-by-side vehicles, light electric vehicles and self-balancing vehicles when not subject to type-approval (i.e. covered by Machinery Directive 2006/42/EC). This Technical Committee also covers safety requirements for infrastructures when these vehicles are used, for leisure, in specific environments and protected under the responsibility of circuit operator (e.g. karting facilities).\nWith the exclusion of:\n- Vehicles intended exclusively for competition,\n- Vehicles subject to a type-approval,\n- Amusement devices (e.g. rollercoasters) and toys vehicles (CEN/TC 52 \"Safety of toys\" and CEN/TC 152 \"Fairground and amusement park machinery and structures - Safety\"),\n- Playground equipment (CEN/TC 136 \"Sports, playground and other recreational facilities and equipment\"),\n- Vehicles designed for medical use or under medical supervision,\n- Cycles, their components and accessories (covered by CEN/TC 333 \"Cycles\").",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,15 @@
       "@type": "Source",
       "feed": "cen-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "c4120afcccf1422cea9370034c9ab8a216092336b1d452228a98431351b93b05"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "fc41172573b2650d93f4f64bc35221e04097c775ab37e4f6d824791b07aab041"
+    },
+    {
+      "@type": "Source",
+      "feed": "cen-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=205:7:::::FSP_ORG_ID:616722",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "94a110b0bdeb910fb67e2be0a17473d18af1497d47477934f25c3221ef34d6b3"
     },
     {
       "@type": "Source",
@@ -55,6 +66,16 @@
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
       "at": "2026-12-06T06:11:27Z",
       "sha256": "4e8ab5b96ee0a24aaa428f91015c983f99b39efa0d5c3cf44348bf6aba0b958b"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/2764",
+        "abbreviation": "AFNOR"
+      }
     }
   ]
 }

@@ -8,6 +8,10 @@
         "@value": "High-voltage switchgear and controlgear",
         "@language": "en"
       },
+      "description": {
+        "@value": "To prepare harmonized standards for high-voltage switchgear and controlgear including their assemblies for rated voltages above AC 1 kV or above DC 1,5 kV.  Note : In general, relevant IEC standards will be transposed into EN via the Dresden Agreement.  To prepare and revise harmonized standards for enclosures of gas-filled high-voltage switchgear having a design pressure higher than atmospheric pressure.  To observe and support European activities related to standardization in the field of high voltage switchgear and controlgear in order to ensure the availability of EN suitable to cover the essential requirements of European Directives.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,25 @@
       "@type": "Source",
       "feed": "clc-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CENELEC:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "4b38ff4186683563004187a3db64b7be73170c8fa16c75d4bd39ad1eb5d31d47"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "df086dd6832b59313bc395b6b5b6523c30d4f9a5e14e6d26cd7899731763f155"
+    },
+    {
+      "@type": "Source",
+      "feed": "clc-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=305:7:::::FSP_ORG_ID:1258623",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "77fd62d7c2545235f94ef39598dd70f33a1a87ed560b15c53cb6a6be925b512e"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/1596",
+        "abbreviation": "DKE"
+      }
     }
   ]
 }

@@ -8,6 +8,10 @@
         "@value": "Guidelines on Action Research for Large Scale Piloting",
         "@language": "en"
       },
+      "description": {
+        "@value": "The planned Workshop will define Action Research and its role in large scale pilots. It will identify the key stakeholders involved and outline the necessary steps to conduct Action Research including planning, pre-validation, deployment, data collection and analysis. This workshop will provide guidance on ethical consideration as well as addressing challenges and solutions like managing data, communication and collaboration among stakeholders. It will specify ways to ensure the sustainability and scalability of the Action Research outcomes. Key competencies and skills researchers and other stakeholders need to conduct Action Research will be outlined. The planned workshop will establish a framework for the identification of opportunities for future research and collaboration in this area. This planned workshop is intended to mainly be used by researchers and pilot managers, but can also be useful to other involved stakeholders like health and care providers, ethics boards and technology providers.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,15 @@
       "@type": "Source",
       "feed": "cen-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "c4120afcccf1422cea9370034c9ab8a216092336b1d452228a98431351b93b05"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "fc41172573b2650d93f4f64bc35221e04097c775ab37e4f6d824791b07aab041"
+    },
+    {
+      "@type": "Source",
+      "feed": "cen-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=205:7:::::FSP_ORG_ID:3320353",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "9eefe6e4c24e88ad0300f01b18737ded4135506e3ba6162d818a4b38439063d6"
     },
     {
       "@type": "Source",
@@ -55,6 +66,16 @@
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
       "at": "2026-12-06T06:11:27Z",
       "sha256": "4e8ab5b96ee0a24aaa428f91015c983f99b39efa0d5c3cf44348bf6aba0b958b"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/1615",
+        "abbreviation": "DIN"
+      }
     }
   ]
 }

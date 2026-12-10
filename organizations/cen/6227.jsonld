@@ -8,6 +8,10 @@
         "@value": "Natural stones",
         "@language": "en"
       },
+      "description": {
+        "@value": "Definitions, requirements and test methods for natural stones relating to rough blocks, slabs, semi-finished and finished products intended for use in building and for monuments with the exception of items in the field of work covered by other Technical Committees.\nThe WG 4 (JWG 229/246) covers the agglomerated stones for floor coverings, wall coverings and ancillary uses, for interior and exterior use, with resin or cement binders or a combination of the two and does not cover pressed tiles such as terrazzo tiles which are the territory of CEN/TC 229, or natural stone which is the territory of CEN/TC 246. Note: Reference should be made as far as possible to existing test methods. Submission of WG 4 documents for the formal vote must be decided by resolutions of the two CEN/TCs.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,15 @@
       "@type": "Source",
       "feed": "cen-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "c4120afcccf1422cea9370034c9ab8a216092336b1d452228a98431351b93b05"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "fc41172573b2650d93f4f64bc35221e04097c775ab37e4f6d824791b07aab041"
+    },
+    {
+      "@type": "Source",
+      "feed": "cen-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=205:7:::::FSP_ORG_ID:6227",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "5f404c62404b11edd7c51ed561f0618703fb731ad1e81787fba13d4364f042b0"
     },
     {
       "@type": "Source",
@@ -55,6 +66,16 @@
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
       "at": "2026-12-06T06:11:27Z",
       "sha256": "4e8ab5b96ee0a24aaa428f91015c983f99b39efa0d5c3cf44348bf6aba0b958b"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/4616",
+        "abbreviation": "UNI"
+      }
     }
   ]
 }

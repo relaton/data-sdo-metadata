@@ -8,6 +8,10 @@
         "@value": "Semiconductors and Trusted Chips Implementation",
         "@language": "en"
       },
+      "description": {
+        "@value": "The CLC/TC 47X ‘Semiconductor device and trusted chips’ fostering the development and use of trustworthy semiconductor devices for microelectronics and embedded systems in the European Union. TC 47X aims to establish a common framework in accordance with environmentally good practices for the design, manufacture, and use of semiconductor devices and trusted chips, with a focus on improving security, privacy, and resilience against cyber-attacks. The TC 47X is part of a broader effort by the European Union to improve cybersecurity and protect critical infrastructure against cyber threats.\nThe TC 47X will:\n- Provide the necessary infrastructure to the European industry and experts to discuss the related future standardization activities.\n- Adopt the relevant standards developed by IEC/TC 47 and its subcommittees, as per the provisions of the Frankfurt Agreement.\n- Address the standardization gaps identified by TC 47X and liaisons partners or a future European standardization roadmap.\n- Develop European standards in response to the relevant standardization requests prepared by the European Commission (e.g. in support of the European Chips Act), particularly in terms of chips security, traceability and trustworthiness…\n- Seeks to establish a compliance process to develop chips safely, enabling\nconsumers and businesses to identify and choose products that meet scalable\nsecurity standards.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,25 @@
       "@type": "Source",
       "feed": "clc-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CENELEC:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "4b38ff4186683563004187a3db64b7be73170c8fa16c75d4bd39ad1eb5d31d47"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "df086dd6832b59313bc395b6b5b6523c30d4f9a5e14e6d26cd7899731763f155"
+    },
+    {
+      "@type": "Source",
+      "feed": "clc-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=305:7:::::FSP_ORG_ID:3289823",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "2ccaed895c8387473f6d1714209a7c0cd13d9f9d86a2463e3d81afd68ee24bba"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/2793",
+        "abbreviation": "AFNOR-CEF"
+      }
     }
   ]
 }

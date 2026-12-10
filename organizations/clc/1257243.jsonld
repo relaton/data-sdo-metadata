@@ -8,6 +8,10 @@
         "@value": "LF Connectors",
         "@language": "en"
       },
+      "description": {
+        "@value": "To prepare and maintain specifications for direct current (DC) and low-frequency (LF) connectors, DC and LF connector and cable assemblies and/or wiring harnesses, allowing for the influence of cable type or design. This will be done in accordance with the requirements of document CECC 00 111, for use within the CECC system for the quality assessment of electronic components",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,15 @@
       "@type": "Source",
       "feed": "clc-apex-register-disbanded",
       "page": "https://standards.cencenelec.eu/ords/f?p=305:6:::::FSP_DISB,FSP_LANG_ID:YES,25",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "a72073520ff36e5a57595a7dbdf9b0bbb635a698137305162b8279430020b4fb"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "406023de87155c686d63e31007043627a682dcac4f217f88bdcf43c5a3fb11ca"
+    },
+    {
+      "@type": "Source",
+      "feed": "clc-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=305:7:::::FSP_ORG_ID:1257243",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "9342d3ada53cf8d6cdc15978d7bd6f23ae0092ef7d66baa78e61d52377f41073"
     }
   ]
 }

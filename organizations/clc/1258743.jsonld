@@ -8,6 +8,10 @@
         "@value": "Measuring equipment for electrical and electromagnetic quantities",
         "@language": "en"
       },
+      "description": {
+        "@value": "To develop European standards for equipment and systems for measuring, testing, monitoring, generating, and analyzing simple and complex electrical and electromagnetic quantities, as well as their calibrators. These standards apply to measuring equipment for industrial, commercial and building electrical installations (networks) always with the aim to preserve the quality of power supply in order to avoid malfunction and overheating of the connected devices, in particular due to an alteration of the mains voltage. The development of harmonized standards is also intended to meet the challenges of controlling energy consumption and is likely to be used as a support to the Technical Bodies involved in the Smart Grid and Smart Metering activities, or to be used as a support for EC Directives. Equipment in the scope of CLC/TC 85X include power meters and power quality instruments, calibrated measurement devices, signal generators, monitoring equipment, recorders and electrical measuring transducers, and devices for testing, measuring or monitoring of protective measures as given by European installation standards, together with their accessories.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,25 @@
       "@type": "Source",
       "feed": "clc-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CENELEC:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "4b38ff4186683563004187a3db64b7be73170c8fa16c75d4bd39ad1eb5d31d47"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "df086dd6832b59313bc395b6b5b6523c30d4f9a5e14e6d26cd7899731763f155"
+    },
+    {
+      "@type": "Source",
+      "feed": "clc-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=305:7:::::FSP_ORG_ID:1258743",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "30ee2bd97b4ff83295cd2004219f66251bcc740264adae5974690fc339f113d4"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/1596",
+        "abbreviation": "DKE"
+      }
     }
   ]
 }

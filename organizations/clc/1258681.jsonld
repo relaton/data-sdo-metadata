@@ -8,6 +8,10 @@
         "@value": "Radiation protection instrumentation",
         "@language": "en"
       },
+      "description": {
+        "@value": "CLC/TC 45B adopts IEC standards developed by IEC/SC 45B 'Radiation protection\ninstrumentation' and the workings groups directly settled under IEC/TC 45 'Nuclear\ninstrumentation', with or without common modifications. These standards address\ninstrumentation used for:\n‒ the measurement of ionizing radiation in the workplace, to the public, and in the\nenvironment for radiation protection purposes;\n‒ illicit trafficking detection and identification of radionuclides;\n‒ ionizing radiation-based security screening;\n‒ industrial and commercial uses of ionizing radiation nuclear technology",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,25 @@
       "@type": "Source",
       "feed": "clc-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CENELEC:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "4b38ff4186683563004187a3db64b7be73170c8fa16c75d4bd39ad1eb5d31d47"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "df086dd6832b59313bc395b6b5b6523c30d4f9a5e14e6d26cd7899731763f155"
+    },
+    {
+      "@type": "Source",
+      "feed": "clc-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=305:7:::::FSP_ORG_ID:1258681",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "f0081da8b3a1957dc3bc16e2d2289ca2953b27651ef89cda520ee73bb2a3ffeb"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/2793",
+        "abbreviation": "AFNOR-CEF"
+      }
     }
   ]
 }

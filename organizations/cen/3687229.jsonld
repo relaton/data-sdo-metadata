@@ -8,6 +8,10 @@
         "@value": "Guidelines for Disaster Risk Preparedness Solutions",
         "@language": "en"
       },
+      "description": {
+        "@value": "Jointly led by the SYNERGIES and PARATUS projects under the Horizon Europe programme, the proposal aims to develop a CEN Workshop Agreement (CWA) focused on the standardisation of how preparedness solutions for disaster risk preparedness are presented, maintained, and made discoverable.\nThe initiative reflects a shared commitment to enhancing resilience across Europe by harmonising methodologies, frameworks, and tools through which solutions are accessed and understood, thereby enabling more effective preparedness and coordination in the face of increasingly complex, cross-sectoral, and compounding disaster risks.\nBuilding on the respective strengths of SYNERGIES in systems-based preparedness frameworks and PARATUS in dynamic risk assessment for multi-hazard environments, the Workshop will serve as a collaborative platform to standardise the way technical outputs are described, shared, and sustained, promoting alignment among stakeholders and facilitating the uptake of solutions developed by diverse projects.\nThe scope encompasses the development of standardised approaches that promote collaboration across organizations, support effective planning, and optimize the use of resources in preparedness activities. The CWA will also reflect the value of data-driven decision-making, leveraging open-source tools, stakeholder co-creation, and broader system-level insights to ensure that preparedness measures are searchable, scalable, adaptable, and replicable across geographic and institutional contexts.\nInformed by the SYNERGIES Advisory Board, the PARATUS stakeholder hubs, and a wide range of contributors from across the disaster risk preparedness community, the Workshop will engage policymakers, emergency services, humanitarian actors, researchers, and civil society through structured dialogue and consensus-building.\nFurthermore, the CWA process will be open to contributions from other Horizon Europe projects operating within and beyond the Societal Resilience Cluster (SRC), including those from the Responder Technology Cluster (RTC) and the CBRNe and Standardisation Cluster (CSTAC), as facilitated by CMINE. This reinforces cross-cluster knowledge exchange, alignment, and collaboration.\nAligned with the objectives of Work Package 5 of SYNERGIES, the participatory service-oriented approach of PARATUS, and the broader ambition of Task 5.4, this Workshop will significantly contribute to the dissemination, exploitation, and long-term usability of key project outcomes. Ultimately, it aims to support the development of a more coherent, sustainable, and operationally effective European disaster preparedness landscape.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,15 @@
       "@type": "Source",
       "feed": "cen-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "c4120afcccf1422cea9370034c9ab8a216092336b1d452228a98431351b93b05"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "fc41172573b2650d93f4f64bc35221e04097c775ab37e4f6d824791b07aab041"
+    },
+    {
+      "@type": "Source",
+      "feed": "cen-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=205:7:::::FSP_ORG_ID:3687229",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "20225d0196516cdc2a2eea7125ac20cddbccac1c2683f3cfa5b8f4a0b80a2f09"
     },
     {
       "@type": "Source",
@@ -55,6 +66,16 @@
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
       "at": "2026-12-06T06:11:27Z",
       "sha256": "4e8ab5b96ee0a24aaa428f91015c983f99b39efa0d5c3cf44348bf6aba0b958b"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/4616",
+        "abbreviation": "UNI"
+      }
     }
   ]
 }

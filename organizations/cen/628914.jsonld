@@ -8,6 +8,10 @@
         "@value": "Business Support Services",
         "@language": "en"
       },
+      "description": {
+        "@value": "Standardization in the field of business support services.\nThe aim of this work is to establish the general elements of services of appropriate quality, as delivered to the expectations of micro and small enterprises, whatever the technical part of the activity and whoever delivers it (public, private, professional network structures, consulting organisations). The work should concentrate on the service provided rather than the internal organisation involved in providing it.\nNOTE: Facility management is outside the scope.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -51,8 +55,15 @@
       "@type": "Source",
       "feed": "cen-apex-register-disbanded",
       "page": "https://standards.cencenelec.eu/ords/f?p=205:6:::::FSP_DISB,FSP_LANG_ID:YES,25",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "41edd8775c5564de6534500d7125452a71c1e772a5fcba1f6e980babb900df53"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "2bba512d31553895cbe9e55086093e4fffcff63b0e790e724feb03263674f24e"
+    },
+    {
+      "@type": "Source",
+      "feed": "cen-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=205:7:::::FSP_ORG_ID:628914",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "fe19a0f513c4d6db0b79ab2908a38fc00d41b7d999c07df36e4b0dec2110f3b5"
     },
     {
       "@type": "Source",

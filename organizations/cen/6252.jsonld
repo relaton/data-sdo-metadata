@@ -8,6 +8,10 @@
         "@value": "Surface treatment equipment - Safety",
         "@language": "en"
       },
+      "description": {
+        "@value": "Standardization in the field of safety for the design and construction of machinery and installations used for the application of organic coatings (paints, varnishes and similar products) including pre-treatment plants, coating equipment, compound feed equipment, coating plants and varnish dryers, but excluding equipment used e.g. in foundries, in thermoprocessing plants, etc.already covered by existing CEN/TC's.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,15 @@
       "@type": "Source",
       "feed": "cen-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "c4120afcccf1422cea9370034c9ab8a216092336b1d452228a98431351b93b05"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "fc41172573b2650d93f4f64bc35221e04097c775ab37e4f6d824791b07aab041"
+    },
+    {
+      "@type": "Source",
+      "feed": "cen-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=205:7:::::FSP_ORG_ID:6252",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "e5245002af28f260cce151454433b0778191881e23c4b0e5232ce6f0481b7947"
     },
     {
       "@type": "Source",
@@ -55,6 +66,16 @@
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
       "at": "2026-12-06T06:11:27Z",
       "sha256": "4e8ab5b96ee0a24aaa428f91015c983f99b39efa0d5c3cf44348bf6aba0b958b"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/1615",
+        "abbreviation": "DIN"
+      }
     }
   ]
 }

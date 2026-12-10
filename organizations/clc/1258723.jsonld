@@ -8,6 +8,10 @@
         "@value": "Power systems management and associated information exchange",
         "@language": "en"
       },
+      "description": {
+        "@value": "To prepare international standards for power systems control equipment and systems including EMS (Energy Management Systems), SCADA (Supervisory Control And Data Acquisition), distribution automation, teleprotection, and associated information exchange for real-time and non-real-time information, used in the planning, operation and maintenance of power systems. Power systems management comprises control within control centres, substations and individual pieces of primary equipment including telecontrol and interfaces to equipment, systems and databases, which may be outside the scope of TC 57. The special conditions in a high voltage environment have to be taken into consideration. NOTE 1: Standards prepared by other technical committees of the IEC and organizations such as ITU and ISO shall be used where applicable. NOTE 2: Although the work of TC 57 is chiefly concerned with standards for electric power systems, these standards may also be useful for application by the relevant bodies to other geographical widespread processes. NOTE3: Whereas standards related to measuring and protection relays and to the control and monitoring equipment used with these systems are treated by TC 95, TC 57 deals with the interface to the control systems and the transmission aspects for teleprotection systems. Whereas standards related to equipment for electrical measurement and load control are treated by TC 13, TC 57 deals with the interface of equipment for interconnection lines and industrial consumers and producers requiring energy management type interfaces to the control system",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,25 @@
       "@type": "Source",
       "feed": "clc-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CENELEC:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "4b38ff4186683563004187a3db64b7be73170c8fa16c75d4bd39ad1eb5d31d47"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "df086dd6832b59313bc395b6b5b6523c30d4f9a5e14e6d26cd7899731763f155"
+    },
+    {
+      "@type": "Source",
+      "feed": "clc-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=305:7:::::FSP_ORG_ID:1258723",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "82b241ee6ddd55e9909ab92c693217874f838a81d1858eeb02a6e604bc6ff701"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/1596",
+        "abbreviation": "DKE"
+      }
     }
   ]
 }

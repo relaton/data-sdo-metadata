@@ -8,6 +8,10 @@
         "@value": "CEN-CENELEC-ETSI Coordination Group on Smart Grids (CG-SG)",
         "@language": "en"
       },
+      "description": {
+        "@value": "The CG-SG advises on European standardization requirements relating to smart electrical grid and multi-commodity smart metering standardization, including interactions between commodity systems (e.g. electricity, gas, heat, water), and assesses ways to address them. This includes interactions with end-users, including consumers/prosumers.\nIts aim is to promote the deployment of open and interoperable data architectures, based on European and international standards. The scope also includes any standards needed to design, operate and maintain electrical grids securely and efficiently. In the specific area of metering, its scope includes electricity, water, gas and heat/cooling metering devices and systems, and associated architectures.\nWithin its scope the Group will address the European requirements resulting from the Clean Energy Package, including secondary legislation, and any other relevant Commission initiatives.\nThe CG-SG shall also receive inputs from and provide input to the European Commission’s activities related to standardization in the field of smart grids and meters.\nWith respect to international standardization activities on smart grids and meters, the Group shall monitor the progress of the relevant standardization activities in ISO, IEC and ITU, and promote coordination between the European activities and those at the international level and promote when needed the consideration of European requirements within international standardization.\nThe Group shall not develop standardization deliverables (e.g. European Standards, Technical Specifications, Technical Reports), but may develop informative material intended for the public domain after approval by the CEN and CENELEC Technical Boards (BTs) and ETSI Board.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,15 @@
       "@type": "Source",
       "feed": "cen-apex-register-disbanded",
       "page": "https://standards.cencenelec.eu/ords/f?p=205:6:::::FSP_DISB,FSP_LANG_ID:YES,25",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "41edd8775c5564de6534500d7125452a71c1e772a5fcba1f6e980babb900df53"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "2bba512d31553895cbe9e55086093e4fffcff63b0e790e724feb03263674f24e"
+    },
+    {
+      "@type": "Source",
+      "feed": "cen-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=205:7:::::FSP_ORG_ID:2252899",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "6fc19d9fd27feb311688b78a9fa096beb0cf6373b3519d5baab698eb02e0423e"
     },
     {
       "@type": "Source",

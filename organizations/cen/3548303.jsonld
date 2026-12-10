@@ -8,6 +8,10 @@
         "@value": "TRICK - Product data traceability from cradle to cradle by blockchains interoperability and sustainability service marketplace",
         "@language": "en"
       },
+      "description": {
+        "@value": "The planned CEN/CENELEC Workshop Agreement establishes a set of guidelines for data collection along textile and textile products supply chains to support the collection of validated information both for the purpose of traceability of goods as well as of transparency and sustainability claims. The CWA starts from the TRICK project outcomes but could also include contributions from other European project, to provide a comprehensive view of the circular approach required by the European Commission. It addresses processes related to traceability and transparency but also, transversally, addressing the need to collect blockchain references and footprints of the information to guarantee their source and integrity. A mapping will be proposed between the expected categories of information foreseen for the Digital Product Passport (DPP, from ESPR regulations) and the information collected from the textile and textile products supply chains in the two project’s pilots. The proposers are aware that sectorial Delegated Act for textile and textile products industry about DPP are expected for late 2025, therefore after the conclusion of this CWA. However, a list of macro categories of information is already defined by the recently approved ESPR regulation recently approved and therefore it will start from these. Basically, the planned CWA is not intended to be used for data exchange and representation of the information within the DPP foreseen by the ESPR regulations (they will be regulated by outcomes of the CEN JTC24). The main aim of this CWA is to support the collection of information along the supply chain on which the declaration to be published on the DPP will be based. Furthermore, the planned CWA is intended to be used by any industry in textile and textile products sector, along the whole supply chain, with ‘ready to use’ specifications and training material that could be freely adopted either by internal IT offices of the industry or by IT providers involved in the textile and textile products data ecosystem (that includes developers of ERPs, PLMs, Traceability Systems, Customs Operation software, Sustainability and Impact evaluation tools,  as well as provider of services for traceability and sustainability impact evaluation, both for software on premises as well as third party platforms). The idea is to offer public common sectorial reference guidelines for the textile and textile products industry based on existing sectorial specifications but built upon a cross-sectorial paradigm.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,15 @@
       "@type": "Source",
       "feed": "cen-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "c4120afcccf1422cea9370034c9ab8a216092336b1d452228a98431351b93b05"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "fc41172573b2650d93f4f64bc35221e04097c775ab37e4f6d824791b07aab041"
+    },
+    {
+      "@type": "Source",
+      "feed": "cen-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=205:7:::::FSP_ORG_ID:3548303",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "ab657b19bc9534a51197fdc3cc7749cb7e4af69065c9a66718dea767241846b8"
     },
     {
       "@type": "Source",
@@ -55,6 +66,16 @@
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
       "at": "2026-12-06T06:11:27Z",
       "sha256": "4e8ab5b96ee0a24aaa428f91015c983f99b39efa0d5c3cf44348bf6aba0b958b"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/4616",
+        "abbreviation": "UNI"
+      }
     }
   ]
 }

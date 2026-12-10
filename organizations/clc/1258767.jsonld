@@ -8,6 +8,10 @@
         "@value": "Losses of small transformers : methods of measurement, marking and other requirements related to eco-design regulation",
         "@language": "en"
       },
+      "description": {
+        "@value": "To prepare a standard dealing with the measurement of the load and of the no load losses for general purpose small power transformers with a highest voltage for equipment not exceeding 1 kV, and other requirements related to eco design regulation.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -44,8 +48,15 @@
       "@type": "Source",
       "feed": "clc-apex-register-disbanded",
       "page": "https://standards.cencenelec.eu/ords/f?p=305:6:::::FSP_DISB,FSP_LANG_ID:YES,25",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "a72073520ff36e5a57595a7dbdf9b0bbb635a698137305162b8279430020b4fb"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "406023de87155c686d63e31007043627a682dcac4f217f88bdcf43c5a3fb11ca"
+    },
+    {
+      "@type": "Source",
+      "feed": "clc-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=305:7:::::FSP_ORG_ID:1258767",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "0a8656876ad9192ea4d8d04304b936b6d0142c500055a888e734734e462a0ef0"
     }
   ]
 }
