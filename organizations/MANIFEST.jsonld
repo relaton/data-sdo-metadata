@@ -2,10 +2,10 @@
   "@context": "https://relaton.org/jsonld/manifest",
   "@id": "https://relaton.org/manifest",
   "generated_by": {
-    "relaton": "3.1.46",
-    "at": "2026-12-09T14:06:34Z"
+    "relaton": "3.1.48",
+    "at": "2026-12-10T01:54:14Z"
   },
-  "documents": 6264,
+  "documents": 6267,
   "directories": [
     {
       "dir": "3gpp",
@@ -165,14 +165,14 @@
     },
     {
       "dir": "ietf",
-      "documents": 1357,
+      "documents": 1360,
       "organizations": 1,
       "feeds": [
         "ietf-datatracker-group",
         "ietf-datatracker-group-state",
         "ietf-datatracker-group-type"
       ],
-      "fetched_at": "2026-12-09T12:23:38Z"
+      "fetched_at": "2026-12-10T01:52:32Z"
     },
     {
       "dir": "iho",
