@@ -1,0 +1,53 @@
+{
+  "@context": "https://vprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/cen/2118829",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "Walk-in cold rooms packaged Refrigerating Units",
+        "@language": "en"
+      },
+      "type": "group"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/units/cen/6028"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "cen-reference",
+      "notation": "CEN/TC 44/WG 7",
+      "canonical": true
+    },
+    {
+      "@type": "Identifier",
+      "scheme": "cen-org-id",
+      "notation": "2118829"
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Working Group",
+    "shared": "working-group",
+    "duration": "time-bound",
+    "scheme": "cen"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "certainty": "stated"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "cen-apex-structure",
+      "page": "https://standards.cencenelec.eu/ords/f?p=205:29:::::FSP_ORG_ID,FSP_LANG_ID:6028,25",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "d65c18626432512dcc116b61dd8140f8022fc1ce35eec114eefeb579f99c666e"
+    }
+  ]
+}

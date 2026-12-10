@@ -8,6 +8,10 @@
         "@value": "Lightning protection components",
         "@language": "en"
       },
+      "description": {
+        "@value": "To prepare draft standards, as described in BT(DE/NOT)67 (Lightning protection systems) and BT(DE/NOT)68 (Lightning Protection Components and Devices; Requirements and Testing). Remarks 66 BT decided that BTTF 62-2 should concentrate on BT(DE/NOT)68 (Components and devices). SR 81 was asked to prepare a proposal for endorsing IEC 1024-1 (systems), which was covered by BT(DE/NOT)67 68 BT decided that IEC 1024-1 (together with its draft Guide A and B) should be endorsed as prENV 73 BT decided to submit the draft prENV 61024-1 to vote as well as Guide A",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -44,8 +48,15 @@
       "@type": "Source",
       "feed": "clc-apex-register-disbanded",
       "page": "https://standards.cencenelec.eu/ords/f?p=305:6:::::FSP_DISB,FSP_LANG_ID:YES,25",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "a72073520ff36e5a57595a7dbdf9b0bbb635a698137305162b8279430020b4fb"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "406023de87155c686d63e31007043627a682dcac4f217f88bdcf43c5a3fb11ca"
+    },
+    {
+      "@type": "Source",
+      "feed": "clc-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=305:7:::::FSP_ORG_ID:1257307",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "6aa3d33b392fcf8e1aacc573e150d06798ba0f64bb202c26bcdda48a1af0035c"
     }
   ]
 }

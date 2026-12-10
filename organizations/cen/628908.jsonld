@@ -51,8 +51,15 @@
       "@type": "Source",
       "feed": "cen-apex-register-disbanded",
       "page": "https://standards.cencenelec.eu/ords/f?p=205:6:::::FSP_DISB,FSP_LANG_ID:YES,25",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "41edd8775c5564de6534500d7125452a71c1e772a5fcba1f6e980babb900df53"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "2bba512d31553895cbe9e55086093e4fffcff63b0e790e724feb03263674f24e"
+    },
+    {
+      "@type": "Source",
+      "feed": "cen-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=205:7:::::FSP_ORG_ID:628908",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "f0f42904f55c05e5421ae23be5a3a3246327aa0efe4f8adcb7dc7a5950061e44"
     },
     {
       "@type": "Source",

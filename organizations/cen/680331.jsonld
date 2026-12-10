@@ -8,6 +8,10 @@
         "@value": "Societal and Citizen Security",
         "@language": "en"
       },
+      "description": {
+        "@value": "The main objective of CEN/TC 391 is to elaborate a family of European standards, standard-like documents (e.g. procedures, guidelines, best practices, minimal codes of practice and similar recommendations) in the Societal and Citizen Security sector including aspects of prevention, response, mitigation, continuity and recovery before, during and after a destabilising or disruptive event. Verification and training will also be considered.\nCEN/TC 391 will not deal with issues already dealt in other TCs. Concerning technology, CEN/TC 391 may identify needs in product standardisation, but this will not lead to direct action by this CEN/TC. These issues shall be communicated to those CEN, ISO or other TCs working within the framework of these specific products.\nWhere other TCs do not address the identified areas, then CEN/TC 391 will develop the standard(s) or proposed deliverables where appropriate. \nThe standardisation activities will consider the following main issues related to Societal and Citizen Security:\n-\tProducts and services (equipment, communication, information, goods, transport, energy, cultural inheritance and properties);\n-\tInfrastructures (roads, ports, airports, rail stations, bridges, factories...);\n-\tStakeholder needs and requirements, potential conflicts;\n-\tRelationship (cultural and geographical diversity);\n-\tCitizen requirements and vulnerabilities, including privacy.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,15 @@
       "@type": "Source",
       "feed": "cen-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "c4120afcccf1422cea9370034c9ab8a216092336b1d452228a98431351b93b05"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "fc41172573b2650d93f4f64bc35221e04097c775ab37e4f6d824791b07aab041"
+    },
+    {
+      "@type": "Source",
+      "feed": "cen-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=205:7:::::FSP_ORG_ID:680331",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "c9b8e5cc79600a4e7548b5154530b743512a2cbf880f9969ffc0a4f41bb4569b"
     },
     {
       "@type": "Source",
@@ -55,6 +66,16 @@
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
       "at": "2026-12-06T06:11:27Z",
       "sha256": "4e8ab5b96ee0a24aaa428f91015c983f99b39efa0d5c3cf44348bf6aba0b958b"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/2764",
+        "abbreviation": "AFNOR"
+      }
     }
   ]
 }

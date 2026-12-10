@@ -1,0 +1,53 @@
+{
+  "@context": "https://vprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/cen/2102727",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "e-Catalogue",
+        "@language": "en"
+      },
+      "type": "group"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/units/cen/1976650"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "cen-reference",
+      "notation": "CEN/TC 440/WG 5",
+      "canonical": true
+    },
+    {
+      "@type": "Identifier",
+      "scheme": "cen-org-id",
+      "notation": "2102727"
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Working Group",
+    "shared": "working-group",
+    "duration": "time-bound",
+    "scheme": "cen"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "certainty": "stated"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "cen-apex-structure",
+      "page": "https://standards.cencenelec.eu/ords/f?p=205:29:::::FSP_ORG_ID,FSP_LANG_ID:1976650,25",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "3c649638b044f467b824fd18cca3e14fd641f8adfd822d01e6e499202f0906b4"
+    }
+  ]
+}

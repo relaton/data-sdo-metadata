@@ -8,6 +8,10 @@
         "@value": "Steel tubes and fittings for steel tubes",
         "@language": "en"
       },
+      "description": {
+        "@value": "Standardization of: - steel tubes for all applications; - threaded fittings (steel and iron); - steel fittings for butt welding; - threading (including gauging).  Included are definitions and symbols, qualities, dimensions and tolerances, mechanical and non-destructive testing relating specifically to tubular products, and coatings (metallic and organic).  Excluded are flanges, hollow sections and the design, calculation and testing of metallic piping systems.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -50,8 +54,15 @@
       "@type": "Source",
       "feed": "cen-apex-register-disbanded",
       "page": "https://standards.cencenelec.eu/ords/f?p=205:6:::::FSP_DISB,FSP_LANG_ID:YES,25",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "41edd8775c5564de6534500d7125452a71c1e772a5fcba1f6e980babb900df53"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "2bba512d31553895cbe9e55086093e4fffcff63b0e790e724feb03263674f24e"
+    },
+    {
+      "@type": "Source",
+      "feed": "cen-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=205:7:::::FSP_ORG_ID:6365",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "20db78374907957cada0a0baa7e35569a20ff5915cd2309fb57745da50e1b49d"
     },
     {
       "@type": "Source",

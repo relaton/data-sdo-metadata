@@ -8,6 +8,10 @@
         "@value": "Alcohol interlocks",
         "@language": "en"
       },
+      "description": {
+        "@value": "Development of a series of European standards on alcohol interlocks to improve road, transport, workplace and individual safety by preventing people with a alcohol level above a specified limit from operating vehicles and equipment or engaging in unsafe activities. And, if necessary, to extend the series of European standards to include drug detection.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,25 @@
       "@type": "Source",
       "feed": "clc-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CENELEC:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "4b38ff4186683563004187a3db64b7be73170c8fa16c75d4bd39ad1eb5d31d47"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "df086dd6832b59313bc395b6b5b6523c30d4f9a5e14e6d26cd7899731763f155"
+    },
+    {
+      "@type": "Source",
+      "feed": "clc-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=305:7:::::FSP_ORG_ID:3831538",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "cb68306e465e1edaeb2ee5aaa9ead90ff274951f75d18cf79c64e794fde71885"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/1596",
+        "abbreviation": "DKE"
+      }
     }
   ]
 }

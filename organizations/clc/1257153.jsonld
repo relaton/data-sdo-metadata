@@ -8,6 +8,10 @@
         "@value": "Power transformers",
         "@language": "en"
       },
+      "description": {
+        "@value": "Standardization in the field of:\n- power transformers,\n- reactors (inductors),\n- their auxiliary equipment (tap changers, cooling systems, etc.),\n- fittings and accessories,\n- neutral grounding devices (transformers, reactors, resistors etc. for grounding) for use in power generation, transmission and distribution as well as for industrial applications.\nPower transformers and reactors covered by CLC/TC 14 have at least one highest voltage for equipment above 1000 V and a power rating equal or above 1 kVA per phase.\nCLC/TC 14 technical standards may be applied to power transformers and reactors with lower voltages if the application is not covered by another TC. Insulated bushings are covered by CLC/TC 36A and insulating fluids are covered by CLC/SR 10.\nExcluded:\n- Instrument transformers\n- Testing transformers\n- Traction transformers mounted on rolling stock\n- Welding transformers\n- Transformers for applications covered by CLC/SR 96",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,25 @@
       "@type": "Source",
       "feed": "clc-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CENELEC:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "4b38ff4186683563004187a3db64b7be73170c8fa16c75d4bd39ad1eb5d31d47"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "df086dd6832b59313bc395b6b5b6523c30d4f9a5e14e6d26cd7899731763f155"
+    },
+    {
+      "@type": "Source",
+      "feed": "clc-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=305:7:::::FSP_ORG_ID:1257153",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "4651571c2a64ef78b6001e0d2cd5829a73766fb51da696d26ab7569761f4f9f5"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/4617",
+        "abbreviation": "CEI"
+      }
     }
   ]
 }

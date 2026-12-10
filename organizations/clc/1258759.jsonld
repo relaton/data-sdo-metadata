@@ -8,6 +8,10 @@
         "@value": "Lamps",
         "@language": "en"
       },
+      "description": {
+        "@value": "To prepare European standards based on concluded International Standards in the field of electrical light sources including lamps.\nTo ensure that any deviation from the IEC standards, such as common modifications, special national conditions and A-deviations, is only in response to a clear and justifiable European need, such as European mandates and European and national legislative needs.\nTo coordinate the work with other standardisation organisations at European level, taking responsibility for applicable mandates from the European Commission and developing European standards only when necessary.\nTo coordinate with IEC/SC 34A to encourage the inclusion of European requirements in IEC standards within the responsibility of IEC/SC 34A in order to avoid Common Modifications when adopted by CENELEC.\nStandards and other deliverables prepared by IEC/SC 34B, 34C and 34D do not fall within the scope of CLC/TC 34A",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -51,8 +55,15 @@
       "@type": "Source",
       "feed": "clc-apex-register-disbanded",
       "page": "https://standards.cencenelec.eu/ords/f?p=305:6:::::FSP_DISB,FSP_LANG_ID:YES,25",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "a72073520ff36e5a57595a7dbdf9b0bbb635a698137305162b8279430020b4fb"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "406023de87155c686d63e31007043627a682dcac4f217f88bdcf43c5a3fb11ca"
+    },
+    {
+      "@type": "Source",
+      "feed": "clc-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=305:7:::::FSP_ORG_ID:1258759",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "85b612b9ad68087d0cfa62b5d64a24bf150a5847223a5093c6fa24fae4e4384a"
     }
   ]
 }

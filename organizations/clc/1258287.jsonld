@@ -8,6 +8,10 @@
         "@value": "Cable networks for television signals, sound signals and interactive services",
         "@language": "en"
       },
+      "description": {
+        "@value": "To develop harmonised and other European standards and deliverables relating to cable networks including equipment and associated methods of measurement for headend reception, processing and distribution of television and sound signals and for processing, interfacing and transmitting all kinds of data signals for interactive services using all applicable transmission media. These signals are typically transmitted in networks by frequency-multiplexing techniques. This includes for instance    - regional and local broadband cable networks,    - extended satellite and terrestrial television distribution systems,    - individual satellite and terrestrial television receiving systems, and all kinds of equipment, systems and installations used in such cable networks, distribution and receiving systems. The extent of this standardization work is from the antennas and/or special signal source inputs to the headend or other interface points to the network up to the terminal input of the customer premises equipment. The standardization work will consider coexistence with users of the RF spectrum in wired and wireless transmission systems. The standardization of any user terminals (i.e. tuners, receivers, decoders, multimedia terminals etc.) as well as of any coaxial, balanced and optical cables and accessories thereof is excluded.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,25 @@
       "@type": "Source",
       "feed": "clc-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CENELEC:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "4b38ff4186683563004187a3db64b7be73170c8fa16c75d4bd39ad1eb5d31d47"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "df086dd6832b59313bc395b6b5b6523c30d4f9a5e14e6d26cd7899731763f155"
+    },
+    {
+      "@type": "Source",
+      "feed": "clc-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=305:7:::::FSP_ORG_ID:1258287",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "c5cf12a762f024cabb3e1dd9262047400b124b6600f039c6b0cbd8421f4eb302"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/1596",
+        "abbreviation": "DKE"
+      }
     }
   ]
 }

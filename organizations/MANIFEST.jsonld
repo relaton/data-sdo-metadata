@@ -3,9 +3,9 @@
   "@id": "https://relaton.org/manifest",
   "generated_by": {
     "relaton": "3.1.48",
-    "at": "2026-12-10T01:54:14Z"
+    "at": "2026-12-10T03:13:20Z"
   },
-  "documents": 6267,
+  "documents": 8146,
   "directories": [
     {
       "dir": "3gpp",
@@ -55,6 +55,13 @@
       "fetched_at": "2026-12-06T07:35:20Z"
     },
     {
+      "dir": "bttf 69-3",
+      "documents": 1,
+      "organizations": 1,
+      "feeds": [],
+      "fetched_at": null
+    },
+    {
       "dir": "calconnect",
       "documents": 35,
       "organizations": 1,
@@ -71,13 +78,15 @@
     },
     {
       "dir": "cen",
-      "documents": 1066,
+      "documents": 2569,
       "organizations": 1,
       "feeds": [
+        "cen-apex-record",
         "cen-apex-register",
-        "cen-apex-register-disbanded"
+        "cen-apex-register-disbanded",
+        "cen-apex-structure"
       ],
-      "fetched_at": "2026-12-09T12:23:26Z"
+      "fetched_at": "2026-12-10T01:56:11Z"
     },
     {
       "dir": "cie",
@@ -90,13 +99,15 @@
     },
     {
       "dir": "clc",
-      "documents": 609,
+      "documents": 984,
       "organizations": 1,
       "feeds": [
+        "clc-apex-record",
         "clc-apex-register",
-        "clc-apex-register-disbanded"
+        "clc-apex-register-disbanded",
+        "clc-apex-structure"
       ],
-      "fetched_at": "2026-12-09T12:23:26Z"
+      "fetched_at": "2026-12-10T01:56:11Z"
     },
     {
       "dir": "csa",

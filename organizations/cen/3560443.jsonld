@@ -8,6 +8,10 @@
         "@value": "Assessment of biosecurity in Farm to Fork chain",
         "@language": "en"
       },
+      "description": {
+        "@value": "This document establishes a rational basis and gives general guidelines for standardized procedures for assessing the level of biosecurity within various elements of the Farm to Fork chain. This document defines the biosecurity and risk assessment principles and outlines sampling protocols and details the methodology for measuring various parameters, including microorganisms. To make evaluations possible, procedures for assessment of biosecurity in farm to fork (F2F) establishments have to be elaborated. The procedures shall be based on a risk analysis approach. Risk in F2F settings have specific meaning: this is a combination of the severity of the various biological agents through the transport channels, and the probability assigned to these agents to be transported through the channels.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,15 @@
       "@type": "Source",
       "feed": "cen-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "c4120afcccf1422cea9370034c9ab8a216092336b1d452228a98431351b93b05"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "fc41172573b2650d93f4f64bc35221e04097c775ab37e4f6d824791b07aab041"
+    },
+    {
+      "@type": "Source",
+      "feed": "cen-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=205:7:::::FSP_ORG_ID:3560443",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "590bf027451cb722d175443c883b17f28b5c0c90fedfbba6c5e2553b7c6f184b"
     },
     {
       "@type": "Source",
@@ -55,6 +66,16 @@
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
       "at": "2026-12-06T06:11:27Z",
       "sha256": "4e8ab5b96ee0a24aaa428f91015c983f99b39efa0d5c3cf44348bf6aba0b958b"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/5517",
+        "abbreviation": "ASRO"
+      }
     }
   ]
 }

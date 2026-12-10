@@ -8,6 +8,10 @@
         "@value": "Mains communicating systems",
         "@language": "en"
       },
+      "description": {
+        "@value": "To prepare harmonized standards for communication systems using the electricity supply lines or the wiring of buildings as a transmission medium and using frequencies above 3 kHz.  This includes the allocation of frequency bands for signal transmissions on the mains",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,25 @@
       "@type": "Source",
       "feed": "clc-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CENELEC:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "4b38ff4186683563004187a3db64b7be73170c8fa16c75d4bd39ad1eb5d31d47"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "df086dd6832b59313bc395b6b5b6523c30d4f9a5e14e6d26cd7899731763f155"
+    },
+    {
+      "@type": "Source",
+      "feed": "clc-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=305:7:::::FSP_ORG_ID:2798242",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "25ce2117ac1a4c336be88b30718aab4af4d40083b50f96ff0c7c4a3ff76acb30"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/3578",
+        "abbreviation": "BSI"
+      }
     }
   ]
 }

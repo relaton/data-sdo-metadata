@@ -8,6 +8,10 @@
         "@value": "Private security services",
         "@language": "en"
       },
+      "description": {
+        "@value": "The scope of the CEN/TC 439 is to be responsible for the standardization in all civilian security services.\nExcluded from the scope are:\n− Standardization of the product related requirements;\n− The Societal and citizen sector including aspects of prevention, response, mitigation and recovery before, during and after a destabilizing or disruptive event, which falls under the responsibility of CEN/TC 391 ‘Societal and citizen security’,\n− CEN-CENELEC/TC 4 ‘Services for fire safety and security systems’\n− Cash-in-transit (CIT), cash processing and cash management activities.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,15 @@
       "@type": "Source",
       "feed": "cen-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "c4120afcccf1422cea9370034c9ab8a216092336b1d452228a98431351b93b05"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "fc41172573b2650d93f4f64bc35221e04097c775ab37e4f6d824791b07aab041"
+    },
+    {
+      "@type": "Source",
+      "feed": "cen-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=205:7:::::FSP_ORG_ID:1969247",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "c210ff344f5b9e7bac706e4832bacbc2ebd96b3a413430bbac6b0f187686bab5"
     },
     {
       "@type": "Source",
@@ -55,6 +66,16 @@
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
       "at": "2026-12-06T06:11:27Z",
       "sha256": "4e8ab5b96ee0a24aaa428f91015c983f99b39efa0d5c3cf44348bf6aba0b958b"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/1615",
+        "abbreviation": "DIN"
+      }
     }
   ]
 }

@@ -1,0 +1,53 @@
+{
+  "@context": "https://vprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/clc/3115840",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "Measuring systems for stationary supply equipment",
+        "@language": "en"
+      },
+      "type": "group"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/units/clc/1257151"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "clc-reference",
+      "notation": "CLC/TC 13/WG 03",
+      "canonical": true
+    },
+    {
+      "@type": "Identifier",
+      "scheme": "clc-org-id",
+      "notation": "3115840"
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Working Group",
+    "shared": "working-group",
+    "duration": "time-bound",
+    "scheme": "clc"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "certainty": "stated"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "clc-apex-structure",
+      "page": "https://standards.cencenelec.eu/ords/f?p=305:29:::::FSP_ORG_ID,FSP_LANG_ID:1257151,25",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "72eb33806ad2a7385b7eceac7e940bd7e85c7a6b4eb2be616ccbb8ed2ced421b"
+    }
+  ]
+}

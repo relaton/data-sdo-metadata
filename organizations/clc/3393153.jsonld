@@ -8,6 +8,10 @@
         "@value": "INnovative polymer-based COmposite systeMs for high-efficient Energy Scavenging and Storage",
         "@language": "en"
       },
+      "description": {
+        "@value": "The purpose of the planned Workshop is to develop a CENELEC Workshop Agreement that compiles the best practices identified for the recovery of novel and high-value materials from end-of-life energy harvesting devices used for IoT and wireless sensor networks. \n\nThe CWA is applicable to recoverable materials and components considered of interest based on the design and composition of the energy harvesting systems developed in the InComEss project: PVDF, silver electrodes, polyimide, fiberglass/resin composite, copper, SWCNT, polymeric matrices, CNT, Aluminium, PET and carbon particles.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,25 @@
       "@type": "Source",
       "feed": "clc-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CENELEC:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "4b38ff4186683563004187a3db64b7be73170c8fa16c75d4bd39ad1eb5d31d47"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "df086dd6832b59313bc395b6b5b6523c30d4f9a5e14e6d26cd7899731763f155"
+    },
+    {
+      "@type": "Source",
+      "feed": "clc-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=305:7:::::FSP_ORG_ID:3393153",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "a2663f98580671759c2f46b96d88578d1e4f3e264c112a7ad5e2f2d704de4d7e"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/2565",
+        "abbreviation": "UNE"
+      }
     }
   ]
 }

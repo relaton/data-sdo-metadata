@@ -8,6 +8,10 @@
         "@value": "CEN Workshop on 'Fracture toughness evaluation methodologies applied to advanced high strength steel sheets'",
         "@language": "en"
       },
+      "description": {
+        "@value": "The CEN Workshop on \"Fracture toughness evaluation methodologies applied to advanced high strength steel sheets\" will develop two CWAs. The first planned CEN Workshop Agreement (CWA) describes the existing methodologies for fracture toughness evaluation in metal sheets. It compiles relevant findings from research developed in previous and ongoing RFCS projects and academic research. It also provides recommendations to be applied during the planning, design, and operational phases of the manufacture of AHSS sheets and components, as well as successful industrial case studies. The second planned CEN Workshop Agreement describes a new testing procedure to estimate the crack propagation resistance of AHSS sheets using a Cracking Resistance Index (CRI) based on fracture mechanics. The procedure provides a fast and simple method that can be implemented as a routine procedure for in-plant quality control and material selection and/or acceptance.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,15 @@
       "@type": "Source",
       "feed": "cen-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "c4120afcccf1422cea9370034c9ab8a216092336b1d452228a98431351b93b05"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "fc41172573b2650d93f4f64bc35221e04097c775ab37e4f6d824791b07aab041"
+    },
+    {
+      "@type": "Source",
+      "feed": "cen-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=205:7:::::FSP_ORG_ID:3200929",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "06f7e4f94a772e6daa3f48724d29e8ef62d664cf4c113055f3805a1abd202265"
     },
     {
       "@type": "Source",
@@ -55,6 +66,16 @@
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
       "at": "2026-12-06T06:11:27Z",
       "sha256": "4e8ab5b96ee0a24aaa428f91015c983f99b39efa0d5c3cf44348bf6aba0b958b"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/2565",
+        "abbreviation": "UNE"
+      }
     }
   ]
 }

@@ -8,6 +8,10 @@
         "@value": "Aluminium conductors steel supported (ACSS type) for overhead electrical lines",
         "@language": "en"
       },
+      "description": {
+        "@value": "to handle the VILAMOURA notification BT/ES0023/NOT under Spanish convenorship with participation of AT, BE, DE, FR and IT NCs",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -44,8 +48,15 @@
       "@type": "Source",
       "feed": "clc-apex-register-disbanded",
       "page": "https://standards.cencenelec.eu/ords/f?p=305:6:::::FSP_DISB,FSP_LANG_ID:YES,25",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "a72073520ff36e5a57595a7dbdf9b0bbb635a698137305162b8279430020b4fb"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "406023de87155c686d63e31007043627a682dcac4f217f88bdcf43c5a3fb11ca"
+    },
+    {
+      "@type": "Source",
+      "feed": "clc-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=305:7:::::FSP_ORG_ID:1258685",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "32654871031140a54fe05bb465dc9cc839adf7757ffdb74b79a751a3e20dc4b9"
     }
   ]
 }

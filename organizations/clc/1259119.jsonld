@@ -1,0 +1,53 @@
+{
+  "@context": "https://vprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/clc/1259119",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "EMF and implants",
+        "@language": "en"
+      },
+      "type": "group"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/units/clc/1258483"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "clc-reference",
+      "notation": "CLC/TC 106X/WG 15",
+      "canonical": true
+    },
+    {
+      "@type": "Identifier",
+      "scheme": "clc-org-id",
+      "notation": "1259119"
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Working Group",
+    "shared": "working-group",
+    "duration": "time-bound",
+    "scheme": "clc"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "certainty": "stated"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "clc-apex-structure",
+      "page": "https://standards.cencenelec.eu/ords/f?p=305:29:::::FSP_ORG_ID,FSP_LANG_ID:1258483,25",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "a8629c2c168e1ad4be54102c5243a25c8e9b7c2ef9d8b21af47edc873c76c471"
+    }
+  ]
+}

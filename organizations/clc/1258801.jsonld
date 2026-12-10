@@ -8,11 +8,15 @@
         "@value": "Electrostatic painting and finishing equipment",
         "@language": "en"
       },
+      "description": {
+        "@value": "To standardize specific requirements for the construction, testing and use of electrostatic paint and powder equipment for spraying flammable materials.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
   "parentOrganization": [
-    "https://relaton.org/orgs/clc"
+    "https://relaton.org/units/clc/1257157"
   ],
   "relaton:identifiers": [
     {
@@ -46,8 +50,32 @@
       "@type": "Source",
       "feed": "clc-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CENELEC:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "4b38ff4186683563004187a3db64b7be73170c8fa16c75d4bd39ad1eb5d31d47"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "df086dd6832b59313bc395b6b5b6523c30d4f9a5e14e6d26cd7899731763f155"
+    },
+    {
+      "@type": "Source",
+      "feed": "clc-apex-structure",
+      "page": "https://standards.cencenelec.eu/ords/f?p=305:29:::::FSP_ORG_ID,FSP_LANG_ID:1257157,25",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "5fa6499c8a96644190374df48b6c45c636c9e4e3a490f3927c45e07a97092127"
+    },
+    {
+      "@type": "Source",
+      "feed": "clc-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=305:7:::::FSP_ORG_ID:1258801",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "0ac1bc7b233aae0e3a5f59f6c6e9644438bdaa7baa16d9c60a3575daa496871e"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/1596",
+        "abbreviation": "DKE"
+      }
     }
   ]
 }

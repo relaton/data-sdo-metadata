@@ -8,6 +8,10 @@
         "@value": "Guarantees of origin and Energy certificates",
         "@language": "en"
       },
+      "description": {
+        "@value": "Standardization on guarantees of origin for trading and/or disclosure/labelling of electricity and CHP and on energy certificates",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -52,8 +56,15 @@
       "@type": "Source",
       "feed": "cen-apex-register-disbanded",
       "page": "https://standards.cencenelec.eu/ords/f?p=205:6:::::FSP_DISB,FSP_LANG_ID:YES,25",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "41edd8775c5564de6534500d7125452a71c1e772a5fcba1f6e980babb900df53"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "2bba512d31553895cbe9e55086093e4fffcff63b0e790e724feb03263674f24e"
+    },
+    {
+      "@type": "Source",
+      "feed": "cen-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=205:7:::::FSP_ORG_ID:763502",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "1ce33b1f6ec215b253572aeff8f55d5448fcb21bd50ddac36ff0d87f81af995f"
     },
     {
       "@type": "Source",
@@ -61,6 +72,16 @@
       "page": "https://standards.cencenelec.eu/ords/f?p=205:6:::::FSP_DISB,FSP_LANG_ID:YES,25",
       "at": "2026-12-06T06:11:27Z",
       "sha256": "9a81a911ae9323dfd41dd26318504dc082bef4ace4a18859970270bfcacfd3fe"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/5545",
+        "abbreviation": "SIS"
+      }
     }
   ]
 }

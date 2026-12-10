@@ -8,6 +8,10 @@
         "@value": "Subsea equipment",
         "@language": "en"
       },
+      "description": {
+        "@value": "Subsea systems within the scope of TC 18X, including all seabed installed and downhole power and control, interacting with topside and shore based facilities' power and control systems. Addressing subsea electrical loads such as: motors and drives for pumps and compressors, energy distribution and storage, direct electric heating for pipe flow assurance, subsea controls - with elements instruments, sensors, controllers, modem communication all linked to the topside unit's power system and control gear. The applicable choice of transmission medium for power and signals, e.g. galvanic/fiber/radio/acoustic/pulsed, will be site specific and according to functional requirements; design will be aligned to existing ISO and IEC/CENELEC technical standards and engineering practices.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -51,8 +55,25 @@
       "@type": "Source",
       "feed": "clc-apex-register-disbanded",
       "page": "https://standards.cencenelec.eu/ords/f?p=305:6:::::FSP_DISB,FSP_LANG_ID:YES,25",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "a72073520ff36e5a57595a7dbdf9b0bbb635a698137305162b8279430020b4fb"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "406023de87155c686d63e31007043627a682dcac4f217f88bdcf43c5a3fb11ca"
+    },
+    {
+      "@type": "Source",
+      "feed": "clc-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=305:7:::::FSP_ORG_ID:1259631",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "e19c886d11349512407ca44d88f073a95e6e389e503a7c8792c7b04a806d20ca"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/5360",
+        "abbreviation": "NEK"
+      }
     }
   ]
 }

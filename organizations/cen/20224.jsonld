@@ -8,6 +8,10 @@
         "@value": "XML-EDI (eXtended Mark-up Language - Electronic Data Interchange)",
         "@language": "en"
       },
+      "description": {
+        "@value": "The use of XML for EDI, known as XML/EDI, combines two winning approaches in electronic commerce. The eXtensible Mark-up Language (XML) is a language developed by the World Wide Web Consortium (W3C), the organization that develops primary specifications for the Web. XML will form the basis for information interchange between the next generation of computer systems. It will make the electronic exchange of documents and other exchangeable information much easier and less expensive. EDI, with its proven messages for interchanging data between businesses, needs to be brought in line with current Internet developments - particularly XML - if it is to be able to deliver the same benefits to businesses using the interlinked open communications networks of the future. In particular, the complexity and high cost of EDI implementations today need to be reduced, to enable wider adoption across sectors and by small and medium sized enterprises. XML/EDI promises to offer a great advance in the field of Electronic Commerce. It has the potential to enable a breakthrough in doing business electronically at all levels, especially at the level of SMEs. The relevant groundwork, already carried out for EDI and EDIFACT standardization can and should be used in the development of this new technology. For XML/EDI to reach its full potential, there is a need for a common and standardised approach to its development and application. \nThe XML/EDI Workshop aims to provide a neutral, open and flexible platform for the identification, evaluation and progression of new developments in its subject area. Working from a European perspective, the Workshop will seek to contribute to the global dialogue on these developments. The workshop will draw on the inputs from all interested parties and, on the basis of these inputs, produce deliverables such as guidance material, technical specifications and other required deliverables. It will establish active liaisons with other relevant groups.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,15 @@
       "@type": "Source",
       "feed": "cen-apex-register-disbanded",
       "page": "https://standards.cencenelec.eu/ords/f?p=205:6:::::FSP_DISB,FSP_LANG_ID:YES,25",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "41edd8775c5564de6534500d7125452a71c1e772a5fcba1f6e980babb900df53"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "2bba512d31553895cbe9e55086093e4fffcff63b0e790e724feb03263674f24e"
+    },
+    {
+      "@type": "Source",
+      "feed": "cen-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=205:7:::::FSP_ORG_ID:20224",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "5d9d21d9b66a5eca24a3ece32ddb3e0f71bee65b85c8b933faf9cc6bd2b8e87c"
     },
     {
       "@type": "Source",
@@ -55,6 +66,16 @@
       "page": "https://standards.cencenelec.eu/ords/f?p=205:6:::::FSP_DISB,FSP_LANG_ID:YES,25",
       "at": "2026-12-06T06:11:27Z",
       "sha256": "9a81a911ae9323dfd41dd26318504dc082bef4ace4a18859970270bfcacfd3fe"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/2764",
+        "abbreviation": "AFNOR"
+      }
     }
   ]
 }

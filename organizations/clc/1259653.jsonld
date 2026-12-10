@@ -1,0 +1,53 @@
+{
+  "@context": "https://vprofile.org/jsonld/profile/organization",
+  "@id": "https://relaton.org/units/clc/1259653",
+  "information": [
+    {
+      "@type": "OrganizationalInformation",
+      "name": {
+        "@value": "CLC/SC 31-9/TC 216 JWG - Revision of EN 50270 (CLC/SC 31-9 lead)",
+        "@language": "en"
+      },
+      "type": "group"
+    }
+  ],
+  "parentOrganization": [
+    "https://relaton.org/units/clc/1258803"
+  ],
+  "relaton:identifiers": [
+    {
+      "@type": "Identifier",
+      "scheme": "clc-reference",
+      "notation": "CLC/SC 31-9/JWG 04",
+      "canonical": true
+    },
+    {
+      "@type": "Identifier",
+      "scheme": "clc-org-id",
+      "notation": "1259653"
+    }
+  ],
+  "relaton:kind": {
+    "@type": "Kind",
+    "concept": "Joint Working Group (JWG)",
+    "shared": "working-group",
+    "duration": "time-bound",
+    "scheme": "clc"
+  },
+  "relaton:status": [
+    {
+      "@type": "Status",
+      "value": "active",
+      "certainty": "stated"
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "clc-apex-structure",
+      "page": "https://standards.cencenelec.eu/ords/f?p=305:29:::::FSP_ORG_ID,FSP_LANG_ID:1258803,25",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "7cdd6f744780df07ef640c22fe6031402c1ae4baf3f788bd465ddb99be2d8f0d"
+    }
+  ]
+}

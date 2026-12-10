@@ -8,6 +8,10 @@
         "@value": "NESOI - Standardized Approach for the Management Optimization of a Technical Assistance Facility",
         "@language": "en"
       },
+      "description": {
+        "@value": "The planned CEN Workshop Agreement defines procedures for the management of technical/financial/legal support to energy transition projects implemented through a cascade funding approach. This includes procedures for the selection of projects to be supported, standardization of technical/financial/legal assistance menus for energy transition projects and procedures for the management of cascade funding initiatives.\nThe planned CEN Workshop Agreement is intended to be used by a wide range of stakeholders, including public institutions at local/regional/national/international level, as well as by Donors and International Financial Institutions for the management of the cascade funding initiatives they are implementing.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,15 @@
       "@type": "Source",
       "feed": "cen-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "c4120afcccf1422cea9370034c9ab8a216092336b1d452228a98431351b93b05"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "fc41172573b2650d93f4f64bc35221e04097c775ab37e4f6d824791b07aab041"
+    },
+    {
+      "@type": "Source",
+      "feed": "cen-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=205:7:::::FSP_ORG_ID:3491575",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "a4aee77ceda584a62d5d5b1e7de5d7e4f5c300268c79eab8be50e73d99fc6130"
     },
     {
       "@type": "Source",
@@ -55,6 +66,16 @@
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
       "at": "2026-12-06T06:11:27Z",
       "sha256": "4e8ab5b96ee0a24aaa428f91015c983f99b39efa0d5c3cf44348bf6aba0b958b"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/4616",
+        "abbreviation": "UNI"
+      }
     }
   ]
 }

@@ -8,6 +8,10 @@
         "@value": "Preservation of digital information",
         "@language": "en"
       },
+      "description": {
+        "@value": "Standardization of the functional and technical aspects of the preservation of digital\ninformation. In this field, the committee will develop a structured set of standards,\nspecifications and reports, addressing business requirements, including compliance with the\nEuropean legislative and regulatory framework (e.g. GDPR, eIDAS).\nThis includes the following issues:\n- Maintenance of characteristics (integrity, authenticity, reliability, usability etc.) of\ndigital information during its life cycle;\n- Design, implementation and management of preservation systems processes\n(availability, confidentiality, etc.);\n- Audit and quality control procedures for the preservation of digital information;\n- Interoperability and information exchange between systems and services;\n- Procedures and processes supporting legal admissibility.\nThe committee will not develop any document that overlaps or substitutes published\ninternational or European standards, such as those developed by ISO/TC 46, ISO/TC171,\nISO/TC20/SC13, and ETSI. It will liaise with these committees to avoid any overlapping in\nthe future.\nProducts in the scope of CEN/TC 457 “Digital preservation of cinematographic works” are\nexcluded from the scope.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,15 @@
       "@type": "Source",
       "feed": "cen-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "c4120afcccf1422cea9370034c9ab8a216092336b1d452228a98431351b93b05"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "fc41172573b2650d93f4f64bc35221e04097c775ab37e4f6d824791b07aab041"
+    },
+    {
+      "@type": "Source",
+      "feed": "cen-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=205:7:::::FSP_ORG_ID:2878378",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "7707f6f37cbd52544454302698b7d74bcb3774fea4eec57ae5b45a65732559c6"
     },
     {
       "@type": "Source",
@@ -55,6 +66,16 @@
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
       "at": "2026-12-06T06:11:27Z",
       "sha256": "4e8ab5b96ee0a24aaa428f91015c983f99b39efa0d5c3cf44348bf6aba0b958b"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/2764",
+        "abbreviation": "AFNOR"
+      }
     }
   ]
 }

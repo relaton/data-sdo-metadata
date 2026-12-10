@@ -8,6 +8,10 @@
         "@value": "Personal e-Transporters (PeTs)",
         "@language": "en"
       },
+      "description": {
+        "@value": "To mirror activities of IEC/TC 125",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,25 @@
       "@type": "Source",
       "feed": "clc-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CENELEC:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "4b38ff4186683563004187a3db64b7be73170c8fa16c75d4bd39ad1eb5d31d47"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "df086dd6832b59313bc395b6b5b6523c30d4f9a5e14e6d26cd7899731763f155"
+    },
+    {
+      "@type": "Source",
+      "feed": "clc-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=305:7:::::FSP_ORG_ID:2616250",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "187bb4e682ffe87abd897d1d3fc3ec8268b93f1675c4cc59ee6453b386ba24a1"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/139",
+        "abbreviation": "CEB-BEC"
+      }
     }
   ]
 }

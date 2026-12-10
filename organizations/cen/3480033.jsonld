@@ -8,6 +8,10 @@
         "@value": "Materials characterization - terminology and structured documentation",
         "@language": "en"
       },
+      "description": {
+        "@value": "Standardisation is relevant for an integrated technological development. Particularly, early standardisation of terminology has been identified as critical in and to European research projects. The need for standardisation of terminology and metadata in materials characterisation (and for wider materials digitalisation in general) has been outlined in the European Materials Characterisation Council Roadmap (2018), on which this CWA is based. The workshop scope follows the footsteps of the CEN Workshop on Materials modelling terminology, classification and metadata (CWA 17284). Similarly to the materials modelling field, the objective is to agree on a high-level materials characterisation terminology, categorization and a framework for documentation. Hence, this CWA includes definitions of fundamental terms for the field of materials characterisation. The definitions categorisation of materials characterisation methods based on a relatively small number of fundamental aspects of any type of characterisation such as the sample (which include testing environment and length scale), probe, environment and property concepts, replacing the current situation of opacity of materials characterisation methods that make the field hard to access for outsiders. Based on these categories, this CWA provides a systematic description and documentation of methods including the user case, method, raw data generation and analysis and post processing of data: the “materials CHAracterisation DAta” (CHADA). This is similar to the Materials Modelling Metadata (MODA) The CHADA seeks to organise the information so that even complex characterisation workflows can be conveyed more easily and key data about the methods, raw data generation and analysis, and post-processing of data and their implementation can be captured. A template CHADA is described in order to guide users towards a complete documentation of material characterisation.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,15 @@
       "@type": "Source",
       "feed": "cen-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "c4120afcccf1422cea9370034c9ab8a216092336b1d452228a98431351b93b05"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "fc41172573b2650d93f4f64bc35221e04097c775ab37e4f6d824791b07aab041"
+    },
+    {
+      "@type": "Source",
+      "feed": "cen-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=205:7:::::FSP_ORG_ID:3480033",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "5ac58f7102120c03bf3c628cd6ac21d8289a68e25d460c4ef390403348790584"
     },
     {
       "@type": "Source",
@@ -55,6 +66,16 @@
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
       "at": "2026-12-06T06:11:27Z",
       "sha256": "4e8ab5b96ee0a24aaa428f91015c983f99b39efa0d5c3cf44348bf6aba0b958b"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/4616",
+        "abbreviation": "UNI"
+      }
     }
   ]
 }

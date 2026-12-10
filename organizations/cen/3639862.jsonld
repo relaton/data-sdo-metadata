@@ -8,6 +8,10 @@
         "@value": "Water Resilience and Sustainable Use",
         "@language": "en"
       },
+      "description": {
+        "@value": "Standardization within the water cycle to specify methodologies for water resilience. It includes guidance for sustainable use and management methodologies of the interrelationship between water supply, use, reuse, conservation, efficiency, wastewater, and stormwater, at the level of the organisation, territory, and river basin.\nExclusions:\n- Standards, Technical Specifications and Technical Reports for the design, construction, installation, operation and maintenance of technical systems, components, assemblies and sub-assemblies within the scope of CEN/TC 164 and CEN/TC 165.\n- Establishing normative targets or threshold values for service quality criteria within the water cycle.\n- Analytical and sampling methods to determine water quality as well as performance requirements on water quality measurement devices covered by CEN/TC 230",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,15 @@
       "@type": "Source",
       "feed": "cen-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "c4120afcccf1422cea9370034c9ab8a216092336b1d452228a98431351b93b05"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "fc41172573b2650d93f4f64bc35221e04097c775ab37e4f6d824791b07aab041"
+    },
+    {
+      "@type": "Source",
+      "feed": "cen-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=205:7:::::FSP_ORG_ID:3639862",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "2ae4dc1b44c6c6a948f8595cbcaba1ce57fceba80399af3e76af4ab0af1c79cb"
     },
     {
       "@type": "Source",
@@ -55,6 +66,16 @@
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
       "at": "2026-12-06T06:11:27Z",
       "sha256": "4e8ab5b96ee0a24aaa428f91015c983f99b39efa0d5c3cf44348bf6aba0b958b"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/2764",
+        "abbreviation": "AFNOR"
+      }
     }
   ]
 }

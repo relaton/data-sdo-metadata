@@ -8,6 +8,10 @@
         "@value": "Home and Building Electronic Systems (HBES)",
         "@language": "en"
       },
+      "description": {
+        "@value": "To prepare standards for all aspects of home and building electronic systems in relation to the Information Society.  In more detail: To prepare standards to ensure integration of a wide spectrum of control applications and the control and management aspects of other applications in and around homes and buildings, including the gateways to different transmission media and public networks taking into account all matters of EMC and electrical and functional safety.  TC 105 will not prepare device standards but the necessary performance requirements and necessary hardware and software interfaces.  The standards should specify conformity tests.  TC 105 will perform the work in close co-operation with relevant CENELEC TCs and those in CEN and ETSI.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,15 @@
       "@type": "Source",
       "feed": "clc-apex-register-disbanded",
       "page": "https://standards.cencenelec.eu/ords/f?p=305:6:::::FSP_DISB,FSP_LANG_ID:YES,25",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "a72073520ff36e5a57595a7dbdf9b0bbb635a698137305162b8279430020b4fb"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "406023de87155c686d63e31007043627a682dcac4f217f88bdcf43c5a3fb11ca"
+    },
+    {
+      "@type": "Source",
+      "feed": "clc-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=305:7:::::FSP_ORG_ID:1257183",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "93c6e34c24b8e402108d367cd162145fa05951d01ec4252094c5775276d898ba"
     }
   ]
 }

@@ -8,6 +8,10 @@
         "@value": "Rotating machinery",
         "@language": "en"
       },
+      "description": {
+        "@value": "To prepare harmonized standards giving specifications and application rules for rotating machines based on IEC publication 34 \"Rotating electrical machines\" and its parts and also standards relating to the mechanical vibration of these machines. New work is concentrated only on subjects which have not already been proposed to IEC TC 2 or to one of its Working Groups.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,25 @@
       "@type": "Source",
       "feed": "clc-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CENELEC:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "4b38ff4186683563004187a3db64b7be73170c8fa16c75d4bd39ad1eb5d31d47"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "df086dd6832b59313bc395b6b5b6523c30d4f9a5e14e6d26cd7899731763f155"
+    },
+    {
+      "@type": "Source",
+      "feed": "clc-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=305:7:::::FSP_ORG_ID:1257145",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "452138d62542c80a24fe39b23fe563c98ce769f3ea61cf97e9631a6bfdd93b84"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/4617",
+        "abbreviation": "CEI"
+      }
     }
   ]
 }

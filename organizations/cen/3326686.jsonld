@@ -8,6 +8,10 @@
         "@value": "Circular Economy",
         "@language": "en"
       },
+      "description": {
+        "@value": "Standardization in the field of Circular Economy to develop horizontal standards that address European specific prerequisites, legislation, and policy. The standards aim to provide guidance, recommendations, requirements, methodologies and tools to implement,\nsupport and measure transition towards a Circular Economy at an organizational level. The deliverables aim to complement international and European standardization in the advancement in the transition towards a Circular Economy, while contributing to sustainable\ndevelopment. The work aligns with, but does not duplicate, activities falling into the scope of other Technical Committees*. The Technical Committee will promote and maintain open communication and active collaboration with all relevant committees.\n* see list of related TC/SC in TC 473 Business plan",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,15 @@
       "@type": "Source",
       "feed": "cen-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "c4120afcccf1422cea9370034c9ab8a216092336b1d452228a98431351b93b05"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "fc41172573b2650d93f4f64bc35221e04097c775ab37e4f6d824791b07aab041"
+    },
+    {
+      "@type": "Source",
+      "feed": "cen-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=205:7:::::FSP_ORG_ID:3326686",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "87d061c3b97336d06f47c1edf1c68f11a55df74cf442d49a0e2e70173f65239a"
     },
     {
       "@type": "Source",
@@ -55,6 +66,16 @@
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
       "at": "2026-12-06T06:11:27Z",
       "sha256": "4e8ab5b96ee0a24aaa428f91015c983f99b39efa0d5c3cf44348bf6aba0b958b"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/5545",
+        "abbreviation": "SIS"
+      }
     }
   ]
 }

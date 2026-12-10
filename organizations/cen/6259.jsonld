@@ -8,6 +8,10 @@
         "@value": "Intelligent transport systems",
         "@language": "en"
       },
+      "description": {
+        "@value": "Standardization in the field of intelligent transport systems (ITS), encompassing services and techniques to achieve road safety, environmental sustainability and traffic efficiency, and to improve the travel experience; applying information and communication technologies between vehicles/infrastructure/other road users.\nThe following are included: aspects of cooperation (C-ITS); intermodality and multimodality; traffic management; mobility information; mobility integration; mobility as a service; systems and services for vulnerable road users; ITS services for automated vehicles; parking management; user fee collection; public transport management; eCall; after-theft vehicle recovery systems; kerbside and pavement management; -mobility accessibility for all users.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,15 @@
       "@type": "Source",
       "feed": "cen-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "c4120afcccf1422cea9370034c9ab8a216092336b1d452228a98431351b93b05"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "fc41172573b2650d93f4f64bc35221e04097c775ab37e4f6d824791b07aab041"
+    },
+    {
+      "@type": "Source",
+      "feed": "cen-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=205:7:::::FSP_ORG_ID:6259",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "41ab93b6a05772f1c33760af588ffb6f86d7ab4d0cfc0b0a26bbc16f3ca4e77d"
     },
     {
       "@type": "Source",
@@ -55,6 +66,16 @@
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
       "at": "2026-12-06T06:11:27Z",
       "sha256": "4e8ab5b96ee0a24aaa428f91015c983f99b39efa0d5c3cf44348bf6aba0b958b"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/5050",
+        "abbreviation": "NEN"
+      }
     }
   ]
 }

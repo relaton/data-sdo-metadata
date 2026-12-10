@@ -8,6 +8,10 @@
         "@value": "Industry Best Practices and an Industry Code of Conduct for Licensing of Standard Essential Patents in the field of 5G and Internet of Things",
         "@language": "en"
       },
+      "description": {
+        "@value": "Our European vision is a positive one: we seek to promote fairness to all market participants, ensuring that European approaches benefit market participants in Europe, and as part of the international business community. The scope of the workshop will be to define a set of recommended best practices for licensing SEPs, in particular to benefit new sectors and verticals poised to recognize the new benefits associated with 5G and IoT adoption. \nThese best licensing practices will aim to foster investment in, and rapid adoption and proliferation of, new and existing technologies enabling the IoT across consumer and enterprise use cases. It is anticipated that such best practices will address, and offer a positive way forward on a variety of issues surrounding SEP licensing including: \n-\tThe background and history of the FRAND commitment, and the key competition law concerns requiring fair licensing of SEP technologies. \n-\tThe conduct expected of licensors that have made a FRAND promise, and how licensees can and should behave to promote a FRAND outcome to negotiations. \n-\tUse of injunctions following the CJEU decision in the case of Huawei vs. ZTE (case C170/13), the decisions of DG Competition, and the decisions and guidance of other European and international authorities. \n-\tFRAND’s requirement of licensing to any and all that seek a license, such as set forth in the ETSI IPR Policy, and how efficiency considerations favor licensing at upstream levels of the supply chain. \n-\tThe long history of FRAND licensing at all levels of the supply chain. \n-\tHow to determine the value of a standardised technology, and how to separate that from “hold up value” associated with standardisation. As the patent laws have traditionally required, the value of a patent must be based on the technology it expressly claimed therein, and a patent owner cannot seek to exaggerate the value of its patent by focusing on value created by downstream innovators and devices. \n-\tThe obligation to license patents without mandatory bundling on a “portfolio only” basis. \n-\tThe appropriate application of Non-Disclosure Agreements to protect the confidentiality of sensitive business secrets, while ensuring that other information regarding the FRAND process remains transparent. \n-\tHow to resolve licensing disputes efficiently in order to support continued investment in and adoption of wireless cellular technologies and other standardized technologies. \n-\tThe role of voluntary arbitration or mediation, balanced with the basic right of access to the courts unless both parties agree to an alternative forum, and \n-\tHow to prevent other patent hold up issues and other abuses. \n \nThe workshop will address these issues also in light of the recent guidance provided by the European Commission’s Communication Setting out the EU Approach to Standard Essential Patents. \nA further objective of the workshop will be developing a workable industry Code of Conduct based on the best practices identified by workshop participants and considering ways to improve the licensing process. Such a Code of Conduct will benefit not only stakeholders in the SEP licensing ecosystem today, but also new market entrants, promoting the rapid uptake of standardised technologies, furthering interoperability and competition.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -47,8 +51,15 @@
       "@type": "Source",
       "feed": "cen-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "c4120afcccf1422cea9370034c9ab8a216092336b1d452228a98431351b93b05"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "fc41172573b2650d93f4f64bc35221e04097c775ab37e4f6d824791b07aab041"
+    },
+    {
+      "@type": "Source",
+      "feed": "cen-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=205:7:::::FSP_ORG_ID:2409601",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "d69924115da112ace12e744c7dc88f92a2e5c237b1bcee93e1cbdf7d277f4082"
     },
     {
       "@type": "Source",
@@ -56,6 +67,16 @@
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
       "at": "2026-12-06T06:11:27Z",
       "sha256": "4e8ab5b96ee0a24aaa428f91015c983f99b39efa0d5c3cf44348bf6aba0b958b"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/1615",
+        "abbreviation": "DIN"
+      }
     }
   ]
 }

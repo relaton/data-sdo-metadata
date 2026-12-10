@@ -8,6 +8,10 @@
         "@value": "Alarm systems",
         "@language": "en"
       },
+      "description": {
+        "@value": "To prepare harmonized standards for detection, alarm and monitoring systems for protection of persons and property, and for elements used in these systems.  The scope includes in particular intruder and hold-up alarm systems, access control systems, periphery protection systems, combined alarm - fire alarm systems, social alarm systems, CCTV-systems, other monitoring and surveillance systems related to security applications,  as well as associated and dedicated transmission and communication systems.   The standards shall specify conformity tests.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,25 @@
       "@type": "Source",
       "feed": "clc-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CENELEC:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "4b38ff4186683563004187a3db64b7be73170c8fa16c75d4bd39ad1eb5d31d47"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "df086dd6832b59313bc395b6b5b6523c30d4f9a5e14e6d26cd7899731763f155"
+    },
+    {
+      "@type": "Source",
+      "feed": "clc-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=305:7:::::FSP_ORG_ID:1257171",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "e4b6315dae5ea9fc170387d925e37c4d60bdfc15715c3ab4c8ba1bb2adf3c282"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/3578",
+        "abbreviation": "BSI"
+      }
     }
   ]
 }

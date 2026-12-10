@@ -8,6 +8,10 @@
         "@value": "ICT Professionalism and Digital Competences",
         "@language": "en"
       },
+      "description": {
+        "@value": "CEN TC 428 is responsible for all aspects of standardization related to maturing the ICT Profession\nin all sectors, public and private. This includes, at a minimum, activity related to four major building\nblocks of ICT Professionalism:\n(1) competences (standardization of a common language of digital and ICT Professional\ncompetences, skills and knowledge applied in all domains),\n(2) education and certification,\n(3) Code of Ethics and\n(4) Body of Knowledge (BoK).\nThe main areas of standardization where CEN TC 428 will develop its activity are as follows:\n* Definition, maintenance and evolution of digital Professional competences in all sectors, always\nlooking at current business adoption and new emerging technologies and trends as they become\nrelevant to the ICT profession as a whole (e.g. security, fintech, cloud, blockchain)\n* Interaction with different frameworks\n* Curricula guidance\n* ICT Professional Role Profiles\n* Guidance for assessing the published standards\n* Body of Knowledge (BoK) for ICT\n* Development of an education and certification model related to e-CF,\n* Developing a sustainable code of ethics in the ever-changing ICT world.\nAll conceptual developments shall be consistent and interrelated.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,15 @@
       "@type": "Source",
       "feed": "cen-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "c4120afcccf1422cea9370034c9ab8a216092336b1d452228a98431351b93b05"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "fc41172573b2650d93f4f64bc35221e04097c775ab37e4f6d824791b07aab041"
+    },
+    {
+      "@type": "Source",
+      "feed": "cen-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=205:7:::::FSP_ORG_ID:1218399",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "48ab0bff4133733b90c5d8b991bc15db5520e1cc8454e3523471c656b23710d6"
     },
     {
       "@type": "Source",
@@ -55,6 +66,16 @@
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
       "at": "2026-12-06T06:11:27Z",
       "sha256": "4e8ab5b96ee0a24aaa428f91015c983f99b39efa0d5c3cf44348bf6aba0b958b"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/4616",
+        "abbreviation": "UNI"
+      }
     }
   ]
 }

@@ -8,6 +8,10 @@
         "@value": "Functional safety",
         "@language": "en"
       },
+      "description": {
+        "@value": "To advise the CENELEC Technical Board (BT) on the functional safety issues related to Electrical, Electronic and Programmable Electronic (E/E/PE) safety related systems. This would include, in particular: - the preparation of a report on functional safety and its relation to the harmonized standards under the LVD in the context of its total safety approach. Target date: in due time for 102 BT consideration; -issues arising from the implementation of IEC 61508 series \"Functional Safety of Electrical/Electronic/Programmable Electronic Safety Related Systems\" both as stand-alone standards and in relation to sectoral implementations of this series; -issues arising from standards developments within CENELEC relating to functional safety; issues arising from the applicability of the LVD and other EC directives to functional safety and any consequential implications to CENELEC harmonized standards.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -44,8 +48,15 @@
       "@type": "Source",
       "feed": "clc-apex-register-disbanded",
       "page": "https://standards.cencenelec.eu/ords/f?p=305:6:::::FSP_DISB,FSP_LANG_ID:YES,25",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "a72073520ff36e5a57595a7dbdf9b0bbb635a698137305162b8279430020b4fb"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "406023de87155c686d63e31007043627a682dcac4f217f88bdcf43c5a3fb11ca"
+    },
+    {
+      "@type": "Source",
+      "feed": "clc-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=305:7:::::FSP_ORG_ID:1258415",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "150f8fcc0eaed59c0f3120ccbec7fb9b4b6b07c7cdba88a5804216bd9019673a"
     }
   ]
 }

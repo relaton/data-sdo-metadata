@@ -8,6 +8,10 @@
         "@value": "Mining machinery and equipment - Safety",
         "@language": "en"
       },
+      "description": {
+        "@value": "Standardization relating to safety aspects of\n− specialized mining machinery and equipment for opencast mining (e.g. conveyors, high wall miners, rock drill rigs and continuous surface miners);\n− all underground mining machinery and equipment for the extraction of solid mineral substances (e. g. road headers, continuous miners, rock drill rigs, raise boring machines, shaft boring machines, mining auger boring machines, high wall miners, load haul dumper (LHD), special refuge/rescue chambers as well as machinery and equipment for underground mine development.\nStandardization concerning additional safety requirements for other machinery primarily designed for use outside mines but also intended for used in underground mines. \nExcluded are:\n− drill rigs for soil and rock mixture (covered by CEN/TC 151);\n− machines and equipment for the preparation and processing of minerals (covered CEN/TC 151);\n− machines and equipment for oil and gas extraction;\n− tunnel boring machines (TBM) and associated machines and equipment (covered by CEN/TC 151);",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,15 @@
       "@type": "Source",
       "feed": "cen-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "c4120afcccf1422cea9370034c9ab8a216092336b1d452228a98431351b93b05"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "fc41172573b2650d93f4f64bc35221e04097c775ab37e4f6d824791b07aab041"
+    },
+    {
+      "@type": "Source",
+      "feed": "cen-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=205:7:::::FSP_ORG_ID:6177",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "3620ac38e05db35c024e87b927380b194ada084acc37c8aeaf44255d116cc875"
     },
     {
       "@type": "Source",
@@ -55,6 +66,16 @@
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
       "at": "2026-12-06T06:11:27Z",
       "sha256": "4e8ab5b96ee0a24aaa428f91015c983f99b39efa0d5c3cf44348bf6aba0b958b"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/1615",
+        "abbreviation": "DIN"
+      }
     }
   ]
 }

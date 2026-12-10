@@ -8,6 +8,10 @@
         "@value": "Digital preservation of cinematographic works",
         "@language": "en"
       },
+      "description": {
+        "@value": "The scope of the committee includes the definition and standardisation of digital long-term archive formats for cinematographic works. In addition methods for ensuring data integrity and quality shall be specified. The standard is applicable for digitized analogue films as well\nas digital born content.\n2 Reference software to guarantee interoperability amongst vendors and heritage institutions shall be developed. The scope does not include the standardization of distribution formats",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,15 @@
       "@type": "Source",
       "feed": "cen-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "c4120afcccf1422cea9370034c9ab8a216092336b1d452228a98431351b93b05"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "fc41172573b2650d93f4f64bc35221e04097c775ab37e4f6d824791b07aab041"
+    },
+    {
+      "@type": "Source",
+      "feed": "cen-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=205:7:::::FSP_ORG_ID:2368598",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "6e01f62e33c354730051de487fc467bd852dc60975c65c67e283430662158912"
     },
     {
       "@type": "Source",
@@ -55,6 +66,16 @@
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
       "at": "2026-12-06T06:11:27Z",
       "sha256": "4e8ab5b96ee0a24aaa428f91015c983f99b39efa0d5c3cf44348bf6aba0b958b"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/1615",
+        "abbreviation": "DIN"
+      }
     }
   ]
 }

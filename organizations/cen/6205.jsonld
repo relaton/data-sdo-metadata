@@ -8,6 +8,10 @@
         "@value": "Personal identification and related personal devices with secure element, systems, operations and privacy in a multi sectorial environment",
         "@language": "en"
       },
+      "description": {
+        "@value": "The development of standards for strengthening the interoperability, privacy and security of personal identification and its related personal devices, systems, software and operations in a multi sectorial environment, relating both to legal and natural persons.\n\nIt includes digital identity wallets, personal identity data management, personal identity data storage, presentation and format, electronic identification and authentication, electronic signature, payment and charging, access and border control, biometric verification and identification.\n\nCEN/TC 224’s multi-sectorial environment involves sectors such as government/citizen, transport, banking, e-health, relying parties making use of personal identity related data and services as well as consumers and providers from the supply side (e.g. card manufacturers, security technology, conformity assessment body, software manufacturers.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,15 @@
       "@type": "Source",
       "feed": "cen-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "c4120afcccf1422cea9370034c9ab8a216092336b1d452228a98431351b93b05"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "fc41172573b2650d93f4f64bc35221e04097c775ab37e4f6d824791b07aab041"
+    },
+    {
+      "@type": "Source",
+      "feed": "cen-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=205:7:::::FSP_ORG_ID:6205",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "949599ce9503432fa6ade1b0b10578a169aaf35354e46de428ece0d562e89b3b"
     },
     {
       "@type": "Source",
@@ -55,6 +66,16 @@
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
       "at": "2026-12-06T06:11:27Z",
       "sha256": "4e8ab5b96ee0a24aaa428f91015c983f99b39efa0d5c3cf44348bf6aba0b958b"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/2764",
+        "abbreviation": "AFNOR"
+      }
     }
   ]
 }

@@ -8,6 +8,10 @@
         "@value": "Data-driven management of production processes",
         "@language": "en"
       },
+      "description": {
+        "@value": "This CEN-CENELEC Workshop intends to develop a CEN-CENELEC Workshop Agreement (CWA) describing a “Methodology for the data-driven management of production processes”, which allows to document the process lifecycle and gain knowledge through its application.\nThe objectives of this methodology involve:\n-\tStructured documentation of data related to observed parameters, materials, and the physical infrastructure equipment used in processes.\n-\tData acquisition, which facilitates collection of measured data.\n-\tData analysis, for extracting insights through charts or dashboards.\n-\tSimulation capabilities, enabling the execution of models to anticipate outcomes before production initiation.\nThe methodology is preferably to be integrated into an information system that offers the aforementioned capabilities. It also serves as a communication tool, fostering collaboration between stakeholders, such as producers and customers. However, the CWA will not impose any specific technological framework for this system.\nNOTE 1: This methodology does not constitute a use case for digital twin adoption, although their abilities may align with the capabilities of a digital twin.\nNOTE 2: This CWA is not a ‘management system standard’ following a PDCA approach and is not intended for certification purposes.\nThe CWA is intended to be used by industries characterized by the presence of production processes or engineering consultancies working with them. For instance: manufacturing of materials or products, water and waste treatment and valorisation of subproducts, etc.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -47,8 +51,15 @@
       "@type": "Source",
       "feed": "cen-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "c4120afcccf1422cea9370034c9ab8a216092336b1d452228a98431351b93b05"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "fc41172573b2650d93f4f64bc35221e04097c775ab37e4f6d824791b07aab041"
+    },
+    {
+      "@type": "Source",
+      "feed": "cen-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=205:7:::::FSP_ORG_ID:3443530",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "11d1dd71fb92ee3c3b2f152638353c51833688b95f68545547ca354ff3d53345"
     },
     {
       "@type": "Source",
@@ -56,6 +67,16 @@
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
       "at": "2026-12-06T06:11:27Z",
       "sha256": "4e8ab5b96ee0a24aaa428f91015c983f99b39efa0d5c3cf44348bf6aba0b958b"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/2565",
+        "abbreviation": "UNE"
+      }
     }
   ]
 }

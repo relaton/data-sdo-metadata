@@ -8,6 +8,10 @@
         "@value": "Quality of care for older people",
         "@language": "en"
       },
+      "description": {
+        "@value": "The development of standards for care that is provided for older people regardless of where they live, based on the older person's individual needs and choices.\nThe focus is to promote secure and safe old age care with self-determination and participation for the older person and his/her family and close friends. Focus is also to provide support to the staff in creating an accessible and supportive physical and psychosocial environment that provides the opportunity for maintaining function and meaningful activities for older people as well as ensuring a good work environment for the staff. Old age care is a complex activity that requires a common understanding and cooperation between all the contributory actors to promote and develop the quality of the services.\nThe standard(s) covers services however they are financed.\nThe term care is a comprehensive notion that includes social and nursing care, rehabilitation, service and other related areas.\nThe scope does not include standardization of products (medical devices and associated software), clinical and professional knowledge and the built environment.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,15 @@
       "@type": "Source",
       "feed": "cen-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "c4120afcccf1422cea9370034c9ab8a216092336b1d452228a98431351b93b05"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "fc41172573b2650d93f4f64bc35221e04097c775ab37e4f6d824791b07aab041"
+    },
+    {
+      "@type": "Source",
+      "feed": "cen-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=205:7:::::FSP_ORG_ID:2130749",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "8a18f55d3461d59dd61633642a595509d566fc0b4008f8ba85142684c64d8c8e"
     },
     {
       "@type": "Source",
@@ -55,6 +66,16 @@
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
       "at": "2026-12-06T06:11:27Z",
       "sha256": "4e8ab5b96ee0a24aaa428f91015c983f99b39efa0d5c3cf44348bf6aba0b958b"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/5545",
+        "abbreviation": "SIS"
+      }
     }
   ]
 }

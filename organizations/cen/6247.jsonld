@@ -8,6 +8,10 @@
         "@value": "Thermoplastic static tanks",
         "@language": "en"
       },
+      "description": {
+        "@value": "Standardization on thermoplastic static tanks for the storage of liquids other than drinking water.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -51,8 +55,15 @@
       "@type": "Source",
       "feed": "cen-apex-register-disbanded",
       "page": "https://standards.cencenelec.eu/ords/f?p=205:6:::::FSP_DISB,FSP_LANG_ID:YES,25",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "41edd8775c5564de6534500d7125452a71c1e772a5fcba1f6e980babb900df53"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "2bba512d31553895cbe9e55086093e4fffcff63b0e790e724feb03263674f24e"
+    },
+    {
+      "@type": "Source",
+      "feed": "cen-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=205:7:::::FSP_ORG_ID:6247",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "c5ac4c2b2cbf2d4dbe17f7aa5073ff9187a4ae352726d42abb77de199c890f19"
     },
     {
       "@type": "Source",

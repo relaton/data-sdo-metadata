@@ -8,6 +8,10 @@
         "@value": "Fuel cell gas appliances",
         "@language": "en"
       },
+      "description": {
+        "@value": "Product standards are to be elaborated for gas fired appliances with combined heating and power to be harmonised with the essential requirements of the Gas Appliance Directive (90/396/EC). To avoid overlapping with other technical bodies, the focus of the standards to be elaborated is materials, design, construction of the appliances to ensure safe operation and performance",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -47,8 +51,15 @@
       "@type": "Source",
       "feed": "cen-apex-register-disbanded",
       "page": "https://standards.cencenelec.eu/ords/f?p=205:6:::::FSP_DISB,FSP_LANG_ID:YES,25",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "41edd8775c5564de6534500d7125452a71c1e772a5fcba1f6e980babb900df53"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "2bba512d31553895cbe9e55086093e4fffcff63b0e790e724feb03263674f24e"
+    },
+    {
+      "@type": "Source",
+      "feed": "cen-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=205:7:::::FSP_ORG_ID:407783",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "67fd22a68e12de8007f979b7465f8a809e3854c1cc15470ab8aba56b0390d70a"
     },
     {
       "@type": "Source",

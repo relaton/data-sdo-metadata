@@ -8,6 +8,10 @@
         "@value": "Industrial electroheating and electromagnetic processing",
         "@language": "en"
       },
+      "description": {
+        "@value": "Standardization in the field of industrial equipment and installations intended for electroheating, electromagnetic processing of materials and electroheat based treatment technologies  Note: The scope of interest covers industrial installations with the use of the following equipment:  - equipment for direct and indirect resistance heating;  equipment for electric resistance trace heating;  - equipment for induction heating;  - equipment using the effect of electromagnetic forces on materials;  - equipment for arc heating, including submerged arc heating;  - equipment for electroslag remelting;  - equipment for plasma heating;  - equipment for microwave heating;  - equipment for dielectric heating;  - equipment for electron beam heating;  - equipment for laser heating;  - equipment for infrared radiation heating.  The list presents typical examples of equipment and its applications and is not exhaustive.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,25 @@
       "@type": "Source",
       "feed": "clc-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CENELEC:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "4b38ff4186683563004187a3db64b7be73170c8fa16c75d4bd39ad1eb5d31d47"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "df086dd6832b59313bc395b6b5b6523c30d4f9a5e14e6d26cd7899731763f155"
+    },
+    {
+      "@type": "Source",
+      "feed": "clc-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=305:7:::::FSP_ORG_ID:1257959",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "adf531446be12d86459267475503eda141af623b011a1001650a4c2d8d6608e0"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/5472",
+        "abbreviation": "PKN"
+      }
     }
   ]
 }

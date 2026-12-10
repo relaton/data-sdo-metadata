@@ -8,6 +8,10 @@
         "@value": "Non-refillable metallic gas cartridges",
         "@language": "en"
       },
+      "description": {
+        "@value": "Definitions of material, construction, inspection and marking requirements for non refillable metallic gas cartridges with or without a valve for use with portable appliances.  The scope is limited to containers with a total capacity between 50 ml and 1000 ml, designed to contain liquefied petroleum gas and similar gas to be specified by the TC, where the filling pressure does not exceed 12 bar gauge at 50 °C.  The scope does not include aerosol containers, as defined in the Aerosol Directive 75/324/EEC.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,15 @@
       "@type": "Source",
       "feed": "cen-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "c4120afcccf1422cea9370034c9ab8a216092336b1d452228a98431351b93b05"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "fc41172573b2650d93f4f64bc35221e04097c775ab37e4f6d824791b07aab041"
+    },
+    {
+      "@type": "Source",
+      "feed": "cen-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=205:7:::::FSP_ORG_ID:17427",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "7fe8512c52a949581bfaf0729d3359b1524d30e094152a062c263749094d7b8e"
     },
     {
       "@type": "Source",
@@ -55,6 +66,16 @@
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
       "at": "2026-12-06T06:11:27Z",
       "sha256": "4e8ab5b96ee0a24aaa428f91015c983f99b39efa0d5c3cf44348bf6aba0b958b"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/2764",
+        "abbreviation": "AFNOR"
+      }
     }
   ]
 }

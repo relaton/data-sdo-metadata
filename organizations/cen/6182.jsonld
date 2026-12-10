@@ -8,6 +8,10 @@
         "@value": "Leather and imitation leather goods and footwear manufacturing machinery - Safety",
         "@language": "en"
       },
+      "description": {
+        "@value": "Standardization in the field of safety of machines used in the manufacture of footwear, leather and imitation leather products and other related components as listed.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -51,8 +55,15 @@
       "@type": "Source",
       "feed": "cen-apex-register-disbanded",
       "page": "https://standards.cencenelec.eu/ords/f?p=205:6:::::FSP_DISB,FSP_LANG_ID:YES,25",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "41edd8775c5564de6534500d7125452a71c1e772a5fcba1f6e980babb900df53"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "2bba512d31553895cbe9e55086093e4fffcff63b0e790e724feb03263674f24e"
+    },
+    {
+      "@type": "Source",
+      "feed": "cen-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=205:7:::::FSP_ORG_ID:6182",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "3885d57ef841a1c54e1e763025b2f3bced8e8851e0b912026e9d48ef70bb0af8"
     },
     {
       "@type": "Source",

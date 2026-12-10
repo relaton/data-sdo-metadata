@@ -8,6 +8,10 @@
         "@value": "Resistors",
         "@language": "en"
       },
+      "description": {
+        "@value": "To prepare and maintain European Standards in the field of fixed and variable resistors and networks for use in electronic equipment. These standards are for use within a suitable system for quality assessment of electronic components, and aim to support the trading activities of European component users and manufacturers. Close liaison is maintained with IEC/TC 40, which includes parallel voting on similar documents where possible and enable IEC documents to be adopted in Europe. Co-operation is also maintained with other relevant IEC Technical Committees, such as TC 91 and TC 104, where such co-operation will promote the convergence of the two systems.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,25 @@
       "@type": "Source",
       "feed": "clc-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CENELEC:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "4b38ff4186683563004187a3db64b7be73170c8fa16c75d4bd39ad1eb5d31d47"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "df086dd6832b59313bc395b6b5b6523c30d4f9a5e14e6d26cd7899731763f155"
+    },
+    {
+      "@type": "Source",
+      "feed": "clc-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=305:7:::::FSP_ORG_ID:1258387",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "bc8afc6aa333544be2c2808d810767633d2b4bdcd7b0a784fbd1ca92de17f509"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/1596",
+        "abbreviation": "DKE"
+      }
     }
   ]
 }

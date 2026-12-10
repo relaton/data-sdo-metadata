@@ -8,6 +8,10 @@
         "@value": "Active Assisted Living",
         "@language": "en"
       },
+      "description": {
+        "@value": "The Systems Committee shall:\n\nCreate a vision of Active Assisted Living that takes account of the evolution of the market\n\nFoster standardisation which: enables usability and accessibility of AAL systems and services \n\nEnables cross-vendor interoperability of AAL systems, services, products and components\n\nAddresses systems level aspects such as safety, security and privacy\n\nCommunicate the work of the SyC appropriately to foster a strong community of stakeholders",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,25 @@
       "@type": "Source",
       "feed": "clc-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CENELEC:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "4b38ff4186683563004187a3db64b7be73170c8fa16c75d4bd39ad1eb5d31d47"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "df086dd6832b59313bc395b6b5b6523c30d4f9a5e14e6d26cd7899731763f155"
+    },
+    {
+      "@type": "Source",
+      "feed": "clc-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=305:7:::::FSP_ORG_ID:2977773",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "13f5a194c79c126890af576af58f80fb512eb5c90dbd883a9f34c32dc870ef04"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/1596",
+        "abbreviation": "DKE"
+      }
     }
   ]
 }

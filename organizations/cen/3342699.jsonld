@@ -8,6 +8,10 @@
         "@value": "Digital Product Passport - Framework and System",
         "@language": "en"
       },
+      "description": {
+        "@value": "Development of deliverables for the Digital Product Passport (DPP) framework and system, based on but not limited to standards on:\n- unique identifiers;\n- data carriers and links between physical product and digital representation;\n- access rights management, information, system security, and business\nconfidentiality;\n- interoperability (technical, semantic, organisation);\n- data processing, data exchange protocols and data formats;\n- data storage, archiving, and data persistence;\n- data authentication, reliability, integrity;\n- Application Programming Interfaces (APIs) for the product passport lifecycle\nmanagement and searchability;\nand the data delivering system, data specification method while ensuring cross-sectoral\nand cross-system interoperability.\nExcluded are:\n- Sector specific standards,\n- deliverables already covered by the scope of other CEN and CENELEC TCs,\n- definition of the content of data belonging to different product types or segments.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -47,8 +51,15 @@
       "@type": "Source",
       "feed": "cen-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "c4120afcccf1422cea9370034c9ab8a216092336b1d452228a98431351b93b05"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "fc41172573b2650d93f4f64bc35221e04097c775ab37e4f6d824791b07aab041"
+    },
+    {
+      "@type": "Source",
+      "feed": "cen-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=205:7:::::FSP_ORG_ID:3342699",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "a75634d73661f6f9a23dcaf46d0e055ee70b7e35952f1d5e9b0c3271f6c37aeb"
     },
     {
       "@type": "Source",
@@ -56,6 +67,16 @@
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
       "at": "2026-12-06T06:11:27Z",
       "sha256": "4e8ab5b96ee0a24aaa428f91015c983f99b39efa0d5c3cf44348bf6aba0b958b"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/1615",
+        "abbreviation": "DIN"
+      }
     }
   ]
 }

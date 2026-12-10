@@ -8,6 +8,10 @@
         "@value": "Response to COVID-19 - Health and safety protocols for tourism establishments and services",
         "@language": "en"
       },
+      "description": {
+        "@value": "The CEN/WS EUROSAFETOUR should consider the following aspects:\n- Complete the ISO/PAS 5643 with specific European requirements that are not included in ISO/PAS 5643 (if applicable);\n- Include others tourism subsectors in the scope of the CWA 5643 that are not included in ISO/PAS 5643 (if applicable);\n- As per the request of the European Commission, include a visual identity that could be displayed by businesses and seen and understood by consumers;\n- The document is to be available by mid-May 2021.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -51,8 +55,15 @@
       "@type": "Source",
       "feed": "cen-apex-register-disbanded",
       "page": "https://standards.cencenelec.eu/ords/f?p=205:6:::::FSP_DISB,FSP_LANG_ID:YES,25",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "41edd8775c5564de6534500d7125452a71c1e772a5fcba1f6e980babb900df53"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "2bba512d31553895cbe9e55086093e4fffcff63b0e790e724feb03263674f24e"
+    },
+    {
+      "@type": "Source",
+      "feed": "cen-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=205:7:::::FSP_ORG_ID:2923574",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "a4b11912fb14c6e41cbc2e79a0b2f93e83dd663794b9ec9884e7faef9a00f5e6"
     },
     {
       "@type": "Source",
@@ -60,6 +71,16 @@
       "page": "https://standards.cencenelec.eu/ords/f?p=205:6:::::FSP_DISB,FSP_LANG_ID:YES,25",
       "at": "2026-12-06T06:11:27Z",
       "sha256": "9a81a911ae9323dfd41dd26318504dc082bef4ace4a18859970270bfcacfd3fe"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/2565",
+        "abbreviation": "UNE"
+      }
     }
   ]
 }

@@ -8,6 +8,10 @@
         "@value": "Framework for the identification of advertising for high-carbon products and services",
         "@language": "en"
       },
+      "description": {
+        "@value": "The objective of this Workshop is to develop a CEN Workshop Agreement (CWA) that will identify a standardized, science-based approach for defining high-carbon goods and services in the context of advertising and commercial communications. At present, there is no harmonized definition or methodological framework for identifying high-carbon goods and services for advertising purposes. This lack of alignment creates inconsistency and uncertainty for organizations seeking to align advertising estates, sponsorships, and commercial partnerships with sustainability objectives, net-zero commitments, and other climate or health-related policies. The absence of a shared framework represents a barrier to coherent climate action, public procurement practices, and commercial governance across jurisdictions. The Workshop aims to address this gap by providing clear, transparent, and evidence-based criteria and processes that can be applied across diverse advertising contexts . The CWA is intended to support consistent decision-making while remaining adaptable to local or institutional policy priorities.\nThe CWA will complement existing sustainability management frameworks, including possible relevant ISO standards, established industry practices relating to permitted and prohibited advertising content, and applicable national and international legislation. It is intended as a practical tool for organizations that own, manage, or control advertising estates, while also recognizing its broader impacts on advertisers, the advertising value chain, and citizens and consumers.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,15 @@
       "@type": "Source",
       "feed": "cen-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "c4120afcccf1422cea9370034c9ab8a216092336b1d452228a98431351b93b05"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "fc41172573b2650d93f4f64bc35221e04097c775ab37e4f6d824791b07aab041"
+    },
+    {
+      "@type": "Source",
+      "feed": "cen-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=205:7:::::FSP_ORG_ID:3896580",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "10d580f967bd39e1417dfc5df4fa330c2ddcbaeeea599346b21d18765b9e7913"
     },
     {
       "@type": "Source",
@@ -55,6 +66,16 @@
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
       "at": "2026-12-06T06:11:27Z",
       "sha256": "4e8ab5b96ee0a24aaa428f91015c983f99b39efa0d5c3cf44348bf6aba0b958b"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/4616",
+        "abbreviation": "UNI"
+      }
     }
   ]
 }

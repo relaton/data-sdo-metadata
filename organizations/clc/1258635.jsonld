@@ -8,6 +8,10 @@
         "@value": "Traction batteries",
         "@language": "en"
       },
+      "description": {
+        "@value": "To prepare a draft standard, as described in BT(DE/NOT)231 (Traction batteries 24 V, 48V, 80V with cells series L) and BT(DE/NOT)232 (Traction batteries 24V, 36V, 48V, 72V, 80V with cells series E)  according to DIN EN 60254-2 for industrial trucks; dimensions, weigths and design.  Participation: FR NC.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -44,8 +48,15 @@
       "@type": "Source",
       "feed": "clc-apex-register-disbanded",
       "page": "https://standards.cencenelec.eu/ords/f?p=305:6:::::FSP_DISB,FSP_LANG_ID:YES,25",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "a72073520ff36e5a57595a7dbdf9b0bbb635a698137305162b8279430020b4fb"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "406023de87155c686d63e31007043627a682dcac4f217f88bdcf43c5a3fb11ca"
+    },
+    {
+      "@type": "Source",
+      "feed": "clc-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=305:7:::::FSP_ORG_ID:1258635",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "63d1a1b48eb4fb0bbae5a213281a403435431c990b897a8c16b2fd1835a6c8ef"
     }
   ]
 }

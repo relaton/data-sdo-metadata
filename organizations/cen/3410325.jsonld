@@ -8,6 +8,10 @@
         "@value": "Administration, Finance and Strategic Planning within Organizations",
         "@language": "en"
       },
+      "description": {
+        "@value": "Standardization in the field of Administration, Finance and Strategic Planning within organizations, with specific focus on the qualification of professions and the definition of process requirements. The committee aims to standardize various topics related to finance, which include:\n- standards on the professional profile of the Credit Manager and on processes related to Credit Management;\n- standards on the professional profile of the Treasury Manager and on processes related to Treasury Management;\n- standards on the professional profile of the CFO and on processes related to Financial Management.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,15 @@
       "@type": "Source",
       "feed": "cen-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "c4120afcccf1422cea9370034c9ab8a216092336b1d452228a98431351b93b05"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "fc41172573b2650d93f4f64bc35221e04097c775ab37e4f6d824791b07aab041"
+    },
+    {
+      "@type": "Source",
+      "feed": "cen-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=205:7:::::FSP_ORG_ID:3410325",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "60d34f777b7e9f28b76cd4a3d32006178c5ba94e28e10b5bf403f020f1d55327"
     },
     {
       "@type": "Source",
@@ -55,6 +66,16 @@
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
       "at": "2026-12-06T06:11:27Z",
       "sha256": "4e8ab5b96ee0a24aaa428f91015c983f99b39efa0d5c3cf44348bf6aba0b958b"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/4616",
+        "abbreviation": "UNI"
+      }
     }
   ]
 }

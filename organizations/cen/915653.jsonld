@@ -8,6 +8,10 @@
         "@value": "Maritime and port security services",
         "@language": "en"
       },
+      "description": {
+        "@value": "This TC specifies requirements for quality in organization, processes, personnel and management of a security services provider and/or its independent branches and establishments under commercial law and trade as a provider with regard to port and maritime security services.\nThis TC will only deal with issues according to the laws and the regulations applicable in the territory of every national CEN member adopting the standard and which have hence no extra-territorial application.\nIt will lay down quality criteria for the delivery of private ports and maritime security services requested by public and private clients or buyers. It will therefore develop criteria suitable for the selection, attribution, awarding and reviewing of the most suitable provider for port and maritime security services.\nThis TC will also deal with yacht harbors.\nThis TC will not consider security on ships of war and troopships, ships not propelled by mechanical means, wooden ships of primitive build.\nThis TC will not deal with security services provided by private security companies that are subject to particular rules and conditions and/or related to a specific high risk situation and/or the use of heavy weapons and/or special training and/or government supervision, such as security services in relation to piracy.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -51,8 +55,15 @@
       "@type": "Source",
       "feed": "cen-apex-register-disbanded",
       "page": "https://standards.cencenelec.eu/ords/f?p=205:6:::::FSP_DISB,FSP_LANG_ID:YES,25",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "41edd8775c5564de6534500d7125452a71c1e772a5fcba1f6e980babb900df53"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "2bba512d31553895cbe9e55086093e4fffcff63b0e790e724feb03263674f24e"
+    },
+    {
+      "@type": "Source",
+      "feed": "cen-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=205:7:::::FSP_ORG_ID:915653",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "8dc4877685261085ad9e5322936eab3f3039beedb5922c8652336fd7b26a9b99"
     },
     {
       "@type": "Source",
@@ -60,6 +71,16 @@
       "page": "https://standards.cencenelec.eu/ords/f?p=205:6:::::FSP_DISB,FSP_LANG_ID:YES,25",
       "at": "2026-12-06T06:11:27Z",
       "sha256": "9a81a911ae9323dfd41dd26318504dc082bef4ace4a18859970270bfcacfd3fe"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/45",
+        "abbreviation": "ASI"
+      }
     }
   ]
 }

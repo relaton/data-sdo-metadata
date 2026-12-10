@@ -8,6 +8,10 @@
         "@value": "Feather and down as filling material for any article, as well as finished articles filled with feather and down",
         "@language": "en"
       },
+      "description": {
+        "@value": "Preparation of standards for feather and down for use as filling material for any article covering: - terms and definitions; - specifications for performance and quality levels; - preparation of sampling methods; - preparation of testing methods. Preparation of standards for finished articles of bedding when filled with feathers and down. Preparation of standards for other finished articles filled with feathers and down, where the performance and specification of the finished article is dependent on both the feather and down filling and the textile fabric (E.G. certain items of clothing). Such standards no to conflict with work of other TCs.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -51,8 +55,15 @@
       "@type": "Source",
       "feed": "cen-apex-register-disbanded",
       "page": "https://standards.cencenelec.eu/ords/f?p=205:6:::::FSP_DISB,FSP_LANG_ID:YES,25",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "41edd8775c5564de6534500d7125452a71c1e772a5fcba1f6e980babb900df53"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "2bba512d31553895cbe9e55086093e4fffcff63b0e790e724feb03263674f24e"
+    },
+    {
+      "@type": "Source",
+      "feed": "cen-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=205:7:::::FSP_ORG_ID:6203",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "9e8528aeb370833c78912aae57d9d77962d547114f1cbf2dcb19d9a1f3ea29c8"
     },
     {
       "@type": "Source",

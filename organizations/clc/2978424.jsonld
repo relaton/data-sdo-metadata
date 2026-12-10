@@ -8,6 +8,10 @@
         "@value": "Smart Energy",
         "@language": "en"
       },
+      "description": {
+        "@value": "Standardization in the field of Smart Energy in order to provide systems level standardization, coordination and guidance in the areas of Smart Grid and Smart Energy, including interaction in the areas of Heat and Gas.\nTo widely consult within the IEC community and the broader stakeholder community to provide overall systems level value, support and guidance to the TCs and other standard development groups, both inside and outside the IEC.\nTo liaise and cooperate with the SEG Smart Cities and future SEGs, as well as the future Systems Resource Group.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,25 @@
       "@type": "Source",
       "feed": "clc-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CENELEC:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "4b38ff4186683563004187a3db64b7be73170c8fa16c75d4bd39ad1eb5d31d47"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "df086dd6832b59313bc395b6b5b6523c30d4f9a5e14e6d26cd7899731763f155"
+    },
+    {
+      "@type": "Source",
+      "feed": "clc-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=305:7:::::FSP_ORG_ID:2978424",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "b6b586bdcb3b7d42b0bce3e765ae18b15dd96cc339d42a28fc69d83c4a38c76a"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/1596",
+        "abbreviation": "DKE"
+      }
     }
   ]
 }

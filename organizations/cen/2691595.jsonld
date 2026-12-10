@@ -8,6 +8,10 @@
         "@value": "Sustainable Cities and Communities",
         "@language": "en"
       },
+      "description": {
+        "@value": "Standardization in the field of Sustainable Cities and Communities, covering the development of requirements, frameworks, guidance and supporting tools and techniques. The proposed standardization plan will be developed to assist cities and community decision making, and support their implementation of sustainability and sustainable development. Standardization will focus on the development of a holistic and integrated approach in response to the needs of European Cities and Communities in both rural and urban areas.\nIt is proposed that the standardization activities focus on:\n•\tthe purposes of urban sustainable development as defined by ISO 37101 related to Sustainable Cities and Communities, namely resilience, attractiveness, well-being, social cohesion, preservation and improvement of environment, responsible resource use, aligned with the main pillars of sustainable development (economic, environmental and social),\n•\tall innovative approaches to solution and service delivery, designed for use by all Cities and Communities, Citizens and their interested parties as a means of achieving the sustainability of urban and rural development, with the aim of continuously improving solutions and services. and rural development, with the aim of continuously improving solutions and services.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,15 @@
       "@type": "Source",
       "feed": "cen-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "c4120afcccf1422cea9370034c9ab8a216092336b1d452228a98431351b93b05"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "fc41172573b2650d93f4f64bc35221e04097c775ab37e4f6d824791b07aab041"
+    },
+    {
+      "@type": "Source",
+      "feed": "cen-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=205:7:::::FSP_ORG_ID:2691595",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "c9414d67120dd365455de87e493b87eb1de3241057985c95f5a1da54bd890fac"
     },
     {
       "@type": "Source",
@@ -55,6 +66,16 @@
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
       "at": "2026-12-06T06:11:27Z",
       "sha256": "4e8ab5b96ee0a24aaa428f91015c983f99b39efa0d5c3cf44348bf6aba0b958b"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/2764",
+        "abbreviation": "AFNOR"
+      }
     }
   ]
 }

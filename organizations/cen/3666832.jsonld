@@ -8,6 +8,10 @@
         "@value": "Thermal Energy Storage (TES) Systems",
         "@language": "en"
       },
+      "description": {
+        "@value": "The Workshop will focus on the semantic modelling and standardization of TES systems to improve their integration and performance within modern energy ecosystems. This includes developing a comprehensive ontology for TES that defines key attributes (e.g., capacity, thermal properties, operational modes) and supports use cases such as renewable energy integration, demand-side management, and smart grid services. The scope includes:\n- Semantic alignment with existing energy and IoT ontologies, including extensions like SAREF4ENER.\n- Validation and testing of the ontology in diverse real-world scenarios, as demonstrated in pilot use cases.\n- Documentation of integration guidelines and best practices for using SAREF4TESS in energy management systems.\nThe scope excludes the physical design or engineering specifications of TES systems, economic or policy frameworks for TES deployment, and aspects unrelated to semantic modelling, such as hardware-specific implementations. The focus remains on semantic interoperability, data standardization, and TES integration within broader energy management systems.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -47,8 +51,15 @@
       "@type": "Source",
       "feed": "cen-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "c4120afcccf1422cea9370034c9ab8a216092336b1d452228a98431351b93b05"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "fc41172573b2650d93f4f64bc35221e04097c775ab37e4f6d824791b07aab041"
+    },
+    {
+      "@type": "Source",
+      "feed": "cen-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=205:7:::::FSP_ORG_ID:3666832",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "6f4152c0cb87b28ec3dcd60a2a13b39a2958ef923be2611a79852cb9155f76ca"
     },
     {
       "@type": "Source",
@@ -56,6 +67,16 @@
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
       "at": "2026-12-06T06:11:27Z",
       "sha256": "4e8ab5b96ee0a24aaa428f91015c983f99b39efa0d5c3cf44348bf6aba0b958b"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/2565",
+        "abbreviation": "UNE"
+      }
     }
   ]
 }

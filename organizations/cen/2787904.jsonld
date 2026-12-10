@@ -8,6 +8,10 @@
         "@value": "Good practice recommendations for making management recommendations tailored for the EU fleet operating outside European waters",
         "@language": "en"
       },
+      "description": {
+        "@value": "The overall purpose and objective of the workshop is to develop consensus-based guidelines for developing MRs tailored for the EU fleet operating outside European waters. The guidelines are to provide a methodology for how to identify important issues that hinder environmental, social and economic sustainability of the fisheries in questions, and a framework on how to develop guidelines for resolving these issues, in cocreation with stakeholders. The guidelines are to follow the Results-Based Management (RBM) approach and draw upon experience from work carried out in the FarFish project, where such guidelines have been developed and tested.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,15 @@
       "@type": "Source",
       "feed": "cen-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "c4120afcccf1422cea9370034c9ab8a216092336b1d452228a98431351b93b05"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "fc41172573b2650d93f4f64bc35221e04097c775ab37e4f6d824791b07aab041"
+    },
+    {
+      "@type": "Source",
+      "feed": "cen-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=205:7:::::FSP_ORG_ID:2787904",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "ff9013fe21af8ec6be8f33d9865d6ec1f34982901bf040ff80ec39bbdf0f922d"
     },
     {
       "@type": "Source",
@@ -55,6 +66,16 @@
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
       "at": "2026-12-06T06:11:27Z",
       "sha256": "4e8ab5b96ee0a24aaa428f91015c983f99b39efa0d5c3cf44348bf6aba0b958b"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/5356",
+        "abbreviation": "SN"
+      }
     }
   ]
 }

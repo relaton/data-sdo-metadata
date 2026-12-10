@@ -8,6 +8,10 @@
         "@value": "Springs",
         "@language": "en"
       },
+      "description": {
+        "@value": "To develop a European Standard based on the text put forward by the European Spring Federation",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -51,8 +55,15 @@
       "@type": "Source",
       "feed": "cen-apex-register-disbanded",
       "page": "https://standards.cencenelec.eu/ords/f?p=205:6:::::FSP_DISB,FSP_LANG_ID:YES,25",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "41edd8775c5564de6534500d7125452a71c1e772a5fcba1f6e980babb900df53"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "2bba512d31553895cbe9e55086093e4fffcff63b0e790e724feb03263674f24e"
+    },
+    {
+      "@type": "Source",
+      "feed": "cen-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=205:7:::::FSP_ORG_ID:628928",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "23ad7e5d6504b14021cf4dac978491f6266528159cbc9431ee36d62c78368846"
     },
     {
       "@type": "Source",

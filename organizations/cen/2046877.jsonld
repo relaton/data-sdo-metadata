@@ -8,6 +8,10 @@
         "@value": "Environmental characterization of solid matrices",
         "@language": "en"
       },
+      "description": {
+        "@value": "Standardization of methods for the environmental characterization of soil, solid and liquid waste, biowaste and sludge.\nThis covers:\no Sampling, assessment methods and vocabulary\no Digestion / extraction, chemical analysis, physical methods, quality assurance and quality control (laboratories);\no Where appropriate and decided by matrix specific environmental Technical Committees: leaching tests, screening methods, sample pretreatment, biological and microbiological analysis, reporting.\nExcluded are:\no Sampling, assessment methods and vocabulary related to sludge, which are covered by CEN/TC 308 'Characterization and management of sludges'",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,15 @@
       "@type": "Source",
       "feed": "cen-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "c4120afcccf1422cea9370034c9ab8a216092336b1d452228a98431351b93b05"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "fc41172573b2650d93f4f64bc35221e04097c775ab37e4f6d824791b07aab041"
+    },
+    {
+      "@type": "Source",
+      "feed": "cen-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=205:7:::::FSP_ORG_ID:2046877",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "520088493839bcf2069cc98e837b9aaebc74ab9e884823d73a6aa2af9f18acec"
     },
     {
       "@type": "Source",
@@ -55,6 +66,16 @@
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
       "at": "2026-12-06T06:11:27Z",
       "sha256": "4e8ab5b96ee0a24aaa428f91015c983f99b39efa0d5c3cf44348bf6aba0b958b"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/5050",
+        "abbreviation": "NEN"
+      }
     }
   ]
 }

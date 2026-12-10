@@ -8,6 +8,10 @@
         "@value": "Assessment of the resilience of transport infrastructure to potentially disruptive events",
         "@language": "en"
       },
+      "description": {
+        "@value": "The purpose of this CEN-CENELEC Workshop is to provide guidelines to:\n-\tMeasure Levels of Service and resilience in infrastructures\n-\tSet target levels of service and resilience for infrastructures\nThe tentative title is: Levels of service and resilience of transport infrastructure — Guidelines for the assessment\nThe tentative scope is:\nThese guidelines are to be used to determine 1) how to measure, the service provided by, and the resilience of, transport infrastructure, and 2) how to set service and resilience targets of transport infrastructure.  It includes:\n-         the concepts of how service and resilience can be measured, \n-         the concepts of how service and resilience targets can be set,\n-         the steps to determine how to measure service and resilience, and\n-         the steps to set service and resilience targets.\nThe agreement will be formalized by one CEN-CENELEC Workshop agreements (CWA), which is intended to be available free of charge.\nThe proposed CWAs will not define requirements related to safety aspects.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -47,8 +51,15 @@
       "@type": "Source",
       "feed": "cen-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "c4120afcccf1422cea9370034c9ab8a216092336b1d452228a98431351b93b05"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "fc41172573b2650d93f4f64bc35221e04097c775ab37e4f6d824791b07aab041"
+    },
+    {
+      "@type": "Source",
+      "feed": "cen-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=205:7:::::FSP_ORG_ID:2857081",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "0731c53de0f224e044297057a5ec2880ae2c154975828c007b2ec96cf50ed318"
     },
     {
       "@type": "Source",
@@ -56,6 +67,16 @@
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
       "at": "2026-12-06T06:11:27Z",
       "sha256": "4e8ab5b96ee0a24aaa428f91015c983f99b39efa0d5c3cf44348bf6aba0b958b"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/2565",
+        "abbreviation": "UNE"
+      }
     }
   ]
 }

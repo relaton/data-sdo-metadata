@@ -8,6 +8,10 @@
         "@value": "Climate Services - Guidance for Co-production",
         "@language": "en"
       },
+      "description": {
+        "@value": "This CEN Workshop Agreement (CWA) provides guidelines to support the implementation of co-production processes in the development of climate services. Co-production processes are understood as active and sustained collaboration between climate service providers and users across relevant stages of the climate services lifecycle, involving the intentional integration of relevant knowledge and users’ needs and requirements. Additional actors such as intermediaries (e.g. consultancies or boundary organizations), and other affected or concerned groups, may also participate in co-production processes. The co-production processes addressed aim to foster mutual learning, build trust, and increase the likelihood that climate services are relevant, credible, and usable within their intended contexts of use. Climate service users are defined as organizations or individuals that use climate service outputs for multiple purposes, including analysis, planning, decision-making, reporting, communication, capacity building, or the development of other services or products. An entity may act as a user, provider, or intermediary depending on its context and role within a given climate service. In line with this understanding of co-production, these guidelines are intended to be primarily used by those responsible for implementing co-production processes, while also being relevant to all actors potentially involved in co-production processes across the climate service lifecycle.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,15 @@
       "@type": "Source",
       "feed": "cen-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "c4120afcccf1422cea9370034c9ab8a216092336b1d452228a98431351b93b05"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "fc41172573b2650d93f4f64bc35221e04097c775ab37e4f6d824791b07aab041"
+    },
+    {
+      "@type": "Source",
+      "feed": "cen-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=205:7:::::FSP_ORG_ID:3831534",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "113fe600719a23587aa217f0021054983c4c07741579c899e9258d7724778194"
     },
     {
       "@type": "Source",
@@ -55,6 +66,16 @@
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
       "at": "2026-12-06T06:11:27Z",
       "sha256": "4e8ab5b96ee0a24aaa428f91015c983f99b39efa0d5c3cf44348bf6aba0b958b"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/1615",
+        "abbreviation": "DIN"
+      }
     }
   ]
 }

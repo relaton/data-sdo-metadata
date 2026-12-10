@@ -8,6 +8,10 @@
         "@value": "Electrical installations and protection against electric shock",
         "@language": "en"
       },
+      "description": {
+        "@value": "To prepare International standards -\tconcerning protection against electric shock arising from equipment, from installations and from systems without limit of voltage, -\tfor the design, erection foreseeable correct use and verification of all kind of electrical installations at supply voltage up to 1 kV a.c or 1,5 kV d.c., except those installations covered by the following IEC committees: TC 9X, TC 18X, TC 44X, TC 97, TC 99X, -\tin co-ordination with TC 99X, concerning requirements additional to those of TC 99X for the design, erection and verification of electrical installations of buildings above 1 kV up to 35 kV. The object of the standards shall be: - \tto lay down requirements for installation and co-ordination of electrical equipment, - \tto lay down basic safety requirements for protection against electric shock for use by technical committees, - \tto lay down safety requirements for protection against other hazards arising from the use of electricity, - \tto give general guidance to IEC member countries that may have need of such requirements, and - \tto facilitate international exchanges that may be hampered by differences in national regulations. The standards will not cover individual items of electrical equipment other than their selection for use.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,25 @@
       "@type": "Source",
       "feed": "clc-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CENELEC:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "4b38ff4186683563004187a3db64b7be73170c8fa16c75d4bd39ad1eb5d31d47"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "df086dd6832b59313bc395b6b5b6523c30d4f9a5e14e6d26cd7899731763f155"
+    },
+    {
+      "@type": "Source",
+      "feed": "clc-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=305:7:::::FSP_ORG_ID:1257163",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "b028b84615fde85be1e00b435c821214d756f7e411ec57c1035cc90210033b22"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/1596",
+        "abbreviation": "DKE"
+      }
     }
   ]
 }

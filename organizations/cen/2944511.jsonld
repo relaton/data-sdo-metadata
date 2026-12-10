@@ -8,6 +8,10 @@
         "@value": "City Resilience Development - Framework and guidance for implementation in historic areas",
         "@language": "en"
       },
+      "description": {
+        "@value": "The aim of the workshop is to develop a management framework that helps, for example, heritage managers, public administrators, and other actors in the field of climate change adaptation planning (CCA) and disaster risk management (DRM) and heritage management:\n\n-to go beyond the system definition of resilience and acknowledge the need for socially just resilience building\n-to understand which steps are necessary to develop a combined DRM/CCA action plan that takes needs and opportunities of historic areas into account when building resilience\n-to provide guidance on how to operationalize the different steps of the DRM/CCA management framework\n-to provide guidance on which stakeholders to involve in each step of the management process and\n-to provide a conceptual structure for different tools and methods as well as for indicating where and how these can support end-users in a DRM/CCA framework.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,15 @@
       "@type": "Source",
       "feed": "cen-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "c4120afcccf1422cea9370034c9ab8a216092336b1d452228a98431351b93b05"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "fc41172573b2650d93f4f64bc35221e04097c775ab37e4f6d824791b07aab041"
+    },
+    {
+      "@type": "Source",
+      "feed": "cen-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=205:7:::::FSP_ORG_ID:2944511",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "70832d873e018432cc1dd745bc2b7f2ceaf86e7d004b7369ba44bf206eb164de"
     },
     {
       "@type": "Source",
@@ -55,6 +66,16 @@
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
       "at": "2026-12-06T06:11:27Z",
       "sha256": "4e8ab5b96ee0a24aaa428f91015c983f99b39efa0d5c3cf44348bf6aba0b958b"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/1615",
+        "abbreviation": "DIN"
+      }
     }
   ]
 }

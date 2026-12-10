@@ -8,6 +8,10 @@
         "@value": "Fossil Free Products - Guidelines and Requirements for Fossil Fuel Free Supply Chains",
         "@language": "en"
       },
+      "description": {
+        "@value": "The goal of this CEN/WS is the development of a CWA which provides clear guidelines and criteria for products produced without burning fossil fuels. It is intended to specify:\n•\tGuidelines for all elements and materials of a product to be created without burning oil, fossil gas, coal (or peat) in their supply chains.      \n•\tWays to show the operation of manufacturing sites, including suppliers and subcontractors, entirely on renewable energy sources during production.\n•\tMethods for demonstrating energy used in manufacturing processes.\n•\tMethods for demonstrating the use of renewable energy for transport of the product and its component materials.\nThe guidelines and criteria set forth by the CEN/CENELEC Workshop are applicable to and intended to be used by:\n•\tManufacturers which intend to eliminate the burning of fossil fuels in their supply chain or have already done so.\n•\tEnvironmental organizations and consumer groups advocating for sustainable production practices.\n•\tIndustry associations adopting and promoting standardized guidelines within their sectors.\nThe CWA can also be of interest for:\n•\tCertification bodies verifying compliance with fossil free product standards.\n•\tRegulatory authorities implementing policies promoting fossil free supply chains.\nThe CEN/CENELEC Workshop guidelines are not applicable to and not intended to be used by:\n•\tCompanies not able to eliminate the burning of fossil fuels in their supply chains.\n•\tHydrocarbon-based products.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,15 @@
       "@type": "Source",
       "feed": "cen-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "c4120afcccf1422cea9370034c9ab8a216092336b1d452228a98431351b93b05"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "fc41172573b2650d93f4f64bc35221e04097c775ab37e4f6d824791b07aab041"
+    },
+    {
+      "@type": "Source",
+      "feed": "cen-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=205:7:::::FSP_ORG_ID:3495922",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "dce92047f04f399ebb45cbbc8220b74924e4db125ae3d2d17126e7c9fa222501"
     },
     {
       "@type": "Source",
@@ -55,6 +66,16 @@
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
       "at": "2026-12-06T06:11:27Z",
       "sha256": "4e8ab5b96ee0a24aaa428f91015c983f99b39efa0d5c3cf44348bf6aba0b958b"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/4616",
+        "abbreviation": "UNI"
+      }
     }
   ]
 }

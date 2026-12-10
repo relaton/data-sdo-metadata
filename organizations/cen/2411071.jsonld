@@ -8,6 +8,10 @@
         "@value": "Gas Appliances with Combined Heat and Power",
         "@language": "en"
       },
+      "description": {
+        "@value": "Product standards are to be elaborated for gas appliances with combined heat and power and to be harmonized with the essential requirements of\n- the Gas Appliance Regulation (EU/2016/426) and \n- the Commission Regulations (EU) No 813/2013 implementing EcoDesign Directive (2009/125/EC) and \n- the Commission Regulations (EU) No. 811/2013 supplementing Energy Labelling Regulation (EU/2017/1369). \nTo avoid overlapping with projects of other technical bodies, the focus of the standards to be elaborated by JTC 17 is on the requirements and test methods for construction, safety, fitness for purpose, rational use of energy, sound power measurement and also on marking and advice at the end of life disposal.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -47,8 +51,15 @@
       "@type": "Source",
       "feed": "cen-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "c4120afcccf1422cea9370034c9ab8a216092336b1d452228a98431351b93b05"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "fc41172573b2650d93f4f64bc35221e04097c775ab37e4f6d824791b07aab041"
+    },
+    {
+      "@type": "Source",
+      "feed": "cen-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=205:7:::::FSP_ORG_ID:2411071",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "201adca773394ed85938f1b9e4fa55b7e3978f56686e25f68df3855654a0ed97"
     },
     {
       "@type": "Source",
@@ -56,6 +67,16 @@
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
       "at": "2026-12-06T06:11:27Z",
       "sha256": "4e8ab5b96ee0a24aaa428f91015c983f99b39efa0d5c3cf44348bf6aba0b958b"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/1596",
+        "abbreviation": "DKE"
+      }
     }
   ]
 }

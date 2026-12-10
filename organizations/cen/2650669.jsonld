@@ -8,6 +8,10 @@
         "@value": "CEN Workshop on guidelines for introducing tele-medical and pervasive monitoring technologies balancing privacy protection against the need for oversight and care",
         "@language": "en"
       },
+      "description": {
+        "@value": "This Workshop will develop a CEN Workshop Agreement (CWA), which will define guidelines  for introducing, implementing and operating sensor monitoring technologies into the private homes of citizens who are in need of care and for the purpose of detecting critical events and trends.\nThe guidelines will describe and exemplify the processes and procedures to support an ethically responsible balance between, on the one hand, respect for the autonomy and privacy of the citizens in need of care and, on the other, the obligation to provide quality care of typically frail citizens. The guidelines will not include issues of security or technical requirements for availability of information to relevant parties. The guidelines will not include management of or procedures for handling monitoring data.\nThe primary target groups of the workshop are care organizations (public or private) that are responsible for delivering social care and health care to citizens",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,15 @@
       "@type": "Source",
       "feed": "cen-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "c4120afcccf1422cea9370034c9ab8a216092336b1d452228a98431351b93b05"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "fc41172573b2650d93f4f64bc35221e04097c775ab37e4f6d824791b07aab041"
+    },
+    {
+      "@type": "Source",
+      "feed": "cen-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=205:7:::::FSP_ORG_ID:2650669",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "8b6a8741cf3e25536c4ff7841d9f0e2ab9cfffbb5f0e6c93f320202f0a39ecd3"
     },
     {
       "@type": "Source",
@@ -55,6 +66,16 @@
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
       "at": "2026-12-06T06:11:27Z",
       "sha256": "4e8ab5b96ee0a24aaa428f91015c983f99b39efa0d5c3cf44348bf6aba0b958b"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/1615",
+        "abbreviation": "DIN"
+      }
     }
   ]
 }

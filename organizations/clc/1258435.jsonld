@@ -8,6 +8,10 @@
         "@value": "Usability and safety of electrical products with reference to people with special needs",
         "@language": "en"
       },
+      "description": {
+        "@value": "To prepare a CENELEC response to EC study mandates for the production of guidance documents in the field of safety and usability of electrical products with reference to people with special needs (e.g. children, elderly and people with disabilities).  To define general guidelines to ensure that Design for All and Assistive Technologies requirements are taken into account when performing standardization work in CENELEC.  To comment to the list of recommendations if appropriate.  To identify where CENELEC standardization is needed and define a work programme in response to the mandate.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -44,8 +48,25 @@
       "@type": "Source",
       "feed": "clc-apex-register-disbanded",
       "page": "https://standards.cencenelec.eu/ords/f?p=305:6:::::FSP_DISB,FSP_LANG_ID:YES,25",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "a72073520ff36e5a57595a7dbdf9b0bbb635a698137305162b8279430020b4fb"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "406023de87155c686d63e31007043627a682dcac4f217f88bdcf43c5a3fb11ca"
+    },
+    {
+      "@type": "Source",
+      "feed": "clc-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=305:7:::::FSP_ORG_ID:1258435",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "594b40acd9be18aa030baecdb5af5de165c40def4715a58e75d6d9b4593090f6"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/2565",
+        "abbreviation": "UNE"
+      }
     }
   ]
 }

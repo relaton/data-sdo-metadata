@@ -8,6 +8,10 @@
         "@value": "Environment",
         "@language": "en"
       },
+      "description": {
+        "@value": "To deal with environmental aspects for electrical and electronic products and systems. To promote activities in CENELEC relevant to reducing detrimental impacts of electrotechnical activities/products/systems on the natural environment (In this context \"reducing\" means a process of continual environment improvement aimed towards an optimum balance with social, economic, safety and performance requirements). To enhance CENELEC's environmental links with the European legal framework, particularly in the context of standardization aspects of EU environmental regulations and directives.  To improve energy and resource efficiency of electrotechnical products and systems as important aspects in order to reduce impacts on the environment (for example climate changes and resource depletion) To prepare the necessary standards framework and in co-operation with other CENELEC Technical Bodies co-ordinate the development of, or when necessary produce, the needed standardization deliverables. Product TCs remain autonomous in dealing with environmental aspects relevant to the products included in their scope. To assist product committees in the elaboration of environmental requirements of product standards in order to foster common technical approaches and solutions for similar problems and thus promote consistency in CENELEC standards. To cooperate with recognized standardization bodies and other relevant organizations for matters of common environmental interest. To communicate with and to give advice to CENELEC BT and Technical Committees on questions related to work on environmental issues. EMC and EMF aspects are excluded, but relevant developments will be noted.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,25 @@
       "@type": "Source",
       "feed": "clc-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CENELEC:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "4b38ff4186683563004187a3db64b7be73170c8fa16c75d4bd39ad1eb5d31d47"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "df086dd6832b59313bc395b6b5b6523c30d4f9a5e14e6d26cd7899731763f155"
+    },
+    {
+      "@type": "Source",
+      "feed": "clc-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=305:7:::::FSP_ORG_ID:1258637",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "5da16bc022899cd7956e16f26e537da804d9e17addb479dbc8483565a3a37a55"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/5060",
+        "abbreviation": "NEC"
+      }
     }
   ]
 }

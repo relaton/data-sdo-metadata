@@ -8,6 +8,10 @@
         "@value": "Sustainability of construction works",
         "@language": "en"
       },
+      "description": {
+        "@value": "The committee is responsible for the development of horizontal standardized methods for the assessment of the sustainability aspects of new and existing construction works (buildings and civil engineering works) in the context of the UN Sustainable Development Goals and of the circular economy. The methodological basis will be developed in the context of current needs, European strategies, such as mitigation, adaptation and resilience to climate change, and life cycle thinking.\nThe standards describe coherent methodologies for the assessment of sustainability of construction works covering the assessment of environmental, social and economic performance (aspect and impacts) of buildings and civil engineering works, and the provision of construction product environmental information (EPD). \nThis covers:\n- Environmental performance assessment; circularity principles (the circular economy in the construction sector), energy efficiency and decarbonization, sustainable use of resources (resource efficiency, waste minimization), protection of the environment and biodiversity;\n- Social performance assessment; health and comfort, safety and security, adaptability and accessibility in response to user needs, resilience against external events such impact of climate change, sourcing of materials;\n- Economic performance assessment; life cycle cost, whole life costs and impact on economic value, ‘green finance’ initiatives (taxonomy)\n- The implementation of the standards in response to trends in digitalization (e,g. BIM, CAD).\nNote: The committee is also entrusted with an advisory function to CEN committees to ensure the effective implementation of horizontal core rules regarding the development a specific Product Category Rules based on EN 15804.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,15 @@
       "@type": "Source",
       "feed": "cen-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "c4120afcccf1422cea9370034c9ab8a216092336b1d452228a98431351b93b05"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "fc41172573b2650d93f4f64bc35221e04097c775ab37e4f6d824791b07aab041"
+    },
+    {
+      "@type": "Source",
+      "feed": "cen-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=205:7:::::FSP_ORG_ID:481830",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "c6a5b019262868403160c8a9392011cca6b962bce6d627a98400223f595003d3"
     },
     {
       "@type": "Source",
@@ -55,6 +66,16 @@
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
       "at": "2026-12-06T06:11:27Z",
       "sha256": "4e8ab5b96ee0a24aaa428f91015c983f99b39efa0d5c3cf44348bf6aba0b958b"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/2764",
+        "abbreviation": "AFNOR"
+      }
     }
   ]
 }

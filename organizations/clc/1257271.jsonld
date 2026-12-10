@@ -8,6 +8,10 @@
         "@value": "Low voltage fuses",
         "@language": "en"
       },
+      "description": {
+        "@value": "To prepare a draft standard, based on IEC 60269-2-1 (Low voltage fuses for use by authorized persons). Remarks 57 BT referred the PQ results on IEC 60269-3 to BTTF 56-2. BTTF 56-2 finalized a CENELEC Report based on IEC 60269-2-1, which was in its final form approved by 75 BT. 76 BT decided to start 3MV on IEC 60269-2 and IEC 60269-3. 76 BT invited BTTF 56-2 to prepare a CENELEC report on the basis of IEC 60269-3-1.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -44,8 +48,15 @@
       "@type": "Source",
       "feed": "clc-apex-register-disbanded",
       "page": "https://standards.cencenelec.eu/ords/f?p=305:6:::::FSP_DISB,FSP_LANG_ID:YES,25",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "a72073520ff36e5a57595a7dbdf9b0bbb635a698137305162b8279430020b4fb"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "406023de87155c686d63e31007043627a682dcac4f217f88bdcf43c5a3fb11ca"
+    },
+    {
+      "@type": "Source",
+      "feed": "clc-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=305:7:::::FSP_ORG_ID:1257271",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "c3235c3a95ca393e2d925330df3b46a3a6ee779c2a5509bbb5b2516d277341b3"
     }
   ]
 }

@@ -8,6 +8,10 @@
         "@value": "Rare Earth Elements",
         "@language": "en"
       },
+      "description": {
+        "@value": "Standardization in the field of REE mining, concentration, extraction, separation and  conversion  to  useful  REE  compounds/materials  (including  oxides,  salts,  metals, master alloys, etc.) which are key inputs to manufacturing and further production process. In  addition  to  test  methods  and  terminology,  aspects  such  as  sustainability,  traceability and recycling are covered.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,15 @@
       "@type": "Source",
       "feed": "cen-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "c4120afcccf1422cea9370034c9ab8a216092336b1d452228a98431351b93b05"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "fc41172573b2650d93f4f64bc35221e04097c775ab37e4f6d824791b07aab041"
+    },
+    {
+      "@type": "Source",
+      "feed": "cen-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=205:7:::::FSP_ORG_ID:3307816",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "2f8d2d5a8f69ad977543381436b6e49067f30459b510b75706a6a465c03d386d"
     },
     {
       "@type": "Source",
@@ -55,6 +66,16 @@
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
       "at": "2026-12-06T06:11:27Z",
       "sha256": "4e8ab5b96ee0a24aaa428f91015c983f99b39efa0d5c3cf44348bf6aba0b958b"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/1615",
+        "abbreviation": "DIN"
+      }
     }
   ]
 }

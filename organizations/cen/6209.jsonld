@@ -8,6 +8,10 @@
         "@value": "Heating systems and water based cooling systems in buildings",
         "@language": "en"
       },
+      "description": {
+        "@value": "Standardisation of functional requirements for all types of heating systems, including domestic hot water production, water based cooling emission and distribution systems in buildings and powe generation systems in the direct environment of the building. Furthermore standardisation in relation to energy performance of buildings.\n\nThe work includes:\n- General performance requirements for heating systems,\n- General requirements for design of heating systems, water based cooling systems and power generation systems;\n- Requirements for installation and commissioning, including system tests on the heating and water based cooling system as a whole;\n- Requirements for preparation of instructions for operation, maintenance and use of heating and water based cooling systems;\n- Requirements for inspection of heating systems;\n- Methods for calculation of design heat loads, as basis for sizing of heating equipment;\n- Methods for calculation of energy use of heating systems, water based cooling systems and power generation systems in the direct environment of the building (e.g. wind power, thermo solar and photovoltaic), including energy economy and environmental impact, as basis for supporting energy performance criteria and/or energy certification of heating systems, water based cooling systems and power generation systems on building or building unit level;\n- Assessment of energy performance of district heating and cooling systems;\n- Co-operation with other CEN/TCs (such as CEN/TC 156) responsible for related systems and products in order to establish a common terminology and a common set of technical parameters that can be used for both product declaration and design information.\n\nThe wind turbines handled by CEN/TC 228 are small plants as they may occur in domestic production and use of electricity in connection with buildings. The same applies to photovoltaic, CEN/TC 228 describes a process by which electrical energy, which is produced by building integrated or additive photovoltaic systems in the direct environment of the building, is determined.\n\nNot covered are:\n- requirements on products such as heating and cooling units, wind power units and photovoltaic units which are in the responsibility of dedicated Technical Committees (such as CEN/TC 57, CEN/TC 109, CEN/TC 113, CEN/TC 130, CEN/TC 182, CEN/TC 312 CLC/TC 82 and CLC/TC 88);\n- cooling generation systems (covered by CEN/TC 156);\n- calculation of cooling load (covered by CEN/TC 156).",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,15 @@
       "@type": "Source",
       "feed": "cen-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "c4120afcccf1422cea9370034c9ab8a216092336b1d452228a98431351b93b05"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "fc41172573b2650d93f4f64bc35221e04097c775ab37e4f6d824791b07aab041"
+    },
+    {
+      "@type": "Source",
+      "feed": "cen-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=205:7:::::FSP_ORG_ID:6209",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "67d1d741396706d5f544c4378759915b0080cb68130f2056723f22961cded931"
     },
     {
       "@type": "Source",
@@ -55,6 +66,16 @@
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
       "at": "2026-12-06T06:11:27Z",
       "sha256": "4e8ab5b96ee0a24aaa428f91015c983f99b39efa0d5c3cf44348bf6aba0b958b"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/1615",
+        "abbreviation": "DIN"
+      }
     }
   ]
 }

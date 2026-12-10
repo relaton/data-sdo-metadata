@@ -8,6 +8,10 @@
         "@value": "Methods for enhancing industrial human-robot collaboration and cooperation",
         "@language": "en"
       },
+      "description": {
+        "@value": "This workshop will provide industrial users with human-centred assessment methodologies for the design of production systems to promote a more efficient, resilient, digital, sustainable and high-quality European manufacturing industry. The methodologies set out in this workshop will focus on understanding how to evaluate human-robot interaction, and the key factors that affect it, via quantitative and qualitative techniques. These methodologies will enable designers and managers of production work systems enhance the efficiency, safety, and satisfaction of operators working with robotic applications. To this end, this workshop proposes the development of two different CWAs: -CWA Methodology for human-centred design of industrial human-robot applications -CWA Methodology for the identification of human skills requirements for work in industrial human-robot collaboration.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,15 @@
       "@type": "Source",
       "feed": "cen-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "c4120afcccf1422cea9370034c9ab8a216092336b1d452228a98431351b93b05"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "fc41172573b2650d93f4f64bc35221e04097c775ab37e4f6d824791b07aab041"
+    },
+    {
+      "@type": "Source",
+      "feed": "cen-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=205:7:::::FSP_ORG_ID:3651459",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "c7c1f9224883c7aeed596a7754b20266d162489c8fb3fdb8419c7c34e46a2215"
     },
     {
       "@type": "Source",
@@ -55,6 +66,16 @@
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
       "at": "2026-12-06T06:11:27Z",
       "sha256": "4e8ab5b96ee0a24aaa428f91015c983f99b39efa0d5c3cf44348bf6aba0b958b"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/2565",
+        "abbreviation": "UNE"
+      }
     }
   ]
 }

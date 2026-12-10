@@ -8,6 +8,10 @@
         "@value": "Biomethane and other renewable and low-carbon methane rich gases",
         "@language": "en"
       },
+      "description": {
+        "@value": "‘Standardization of specification for renewable and low-carbon methane rich gases for injection in the gas network. Standardization of specification for natural gas, renewable and low-carbon methane rich gases and mixtures thereof as fuel for engine. Standardization of necessary related methods for sampling, analysis, and testing. Standardization for production of renewable and low-carbon methane rich gases (e.g. anaerobic digestion, pyrolysis, gasification, methanation, power-to-gas). Compressed and liquefied forms of these gases are covered in this scope. Mirror committee of ISO/TC 255, Biogas, ISO/TC 193/SC 1/WG25, Biomethane, ISO/TC 193/WG8, Knock resistance, and ISO/TC 28/SC 4/WG17, Specifications of liquefied natural gas for marine applications.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,15 @@
       "@type": "Source",
       "feed": "cen-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "c4120afcccf1422cea9370034c9ab8a216092336b1d452228a98431351b93b05"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "fc41172573b2650d93f4f64bc35221e04097c775ab37e4f6d824791b07aab041"
+    },
+    {
+      "@type": "Source",
+      "feed": "cen-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=205:7:::::FSP_ORG_ID:853454",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "ebf27b79e21583347a1e699a0a8055e78807e4f1615b883d1acb6fe3605c47cd"
     },
     {
       "@type": "Source",
@@ -55,6 +66,16 @@
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
       "at": "2026-12-06T06:11:27Z",
       "sha256": "4e8ab5b96ee0a24aaa428f91015c983f99b39efa0d5c3cf44348bf6aba0b958b"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/2764",
+        "abbreviation": "AFNOR"
+      }
     }
   ]
 }

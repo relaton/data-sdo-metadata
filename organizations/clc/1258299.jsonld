@@ -8,6 +8,10 @@
         "@value": "Gas detectors",
         "@language": "en"
       },
+      "description": {
+        "@value": "To standardize general and specific requirements for the construction, safety, performance and testing for electrical apparatus for sensing the presence of gas or vapour and for providing an indication, alarm and/or other output function, the purpose of which is to give a warning of explosion hazard, fire hazard or health hazard. The standardization work of TC 216 concerns domestic gas detectors and those industrial and commercial gas detectors that are not included in the scope of CLC/SC 31-9.  To provide information and guidance, as appropriate, on the selection, installation and operation of such apparatus.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,25 @@
       "@type": "Source",
       "feed": "clc-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CENELEC:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "4b38ff4186683563004187a3db64b7be73170c8fa16c75d4bd39ad1eb5d31d47"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "df086dd6832b59313bc395b6b5b6523c30d4f9a5e14e6d26cd7899731763f155"
+    },
+    {
+      "@type": "Source",
+      "feed": "clc-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=305:7:::::FSP_ORG_ID:1258299",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "48b8037233a3933baf9e2e3a8b448601ae6d9b5b30d6545077489a88579b299e"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/3578",
+        "abbreviation": "BSI"
+      }
     }
   ]
 }

@@ -8,6 +8,10 @@
         "@value": "Fuel labelling",
         "@language": "en"
       },
+      "description": {
+        "@value": "Development of standards that provide a harmonized identifier of marketed liquid and gaseous fuels. The requirements set in the standard shall be based on real information needs of consumers regarding the fuel- and vehicle-compatibility. The identifier shall consist of a graphical expression, defined also in term of colour and shape, and be simple and easy to understand while ensuring clear and consistent labelling of existing and new market fuels. Marketed fuels include petroleum-derived fuel blends, synthetic fuels, biofuels, natural gas, petroleum gas and biogas based fuels and hydrogen delivered to non-stationary applications",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,15 @@
       "@type": "Source",
       "feed": "cen-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "c4120afcccf1422cea9370034c9ab8a216092336b1d452228a98431351b93b05"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "fc41172573b2650d93f4f64bc35221e04097c775ab37e4f6d824791b07aab041"
+    },
+    {
+      "@type": "Source",
+      "feed": "cen-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=205:7:::::FSP_ORG_ID:1976652",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "1fc8f974fdc001b0e6e6de2187dd8608662ccd799750d25f7b178afd12d551b9"
     },
     {
       "@type": "Source",
@@ -55,6 +66,16 @@
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
       "at": "2026-12-06T06:11:27Z",
       "sha256": "4e8ab5b96ee0a24aaa428f91015c983f99b39efa0d5c3cf44348bf6aba0b958b"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/5050",
+        "abbreviation": "NEN"
+      }
     }
   ]
 }

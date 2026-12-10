@@ -8,6 +8,10 @@
         "@value": "Smart Manufacturing",
         "@language": "en"
       },
+      "description": {
+        "@value": "To provide coordination and advice in the domain of Smart Manufacturing to harmonize and advance Smart Manufacturing activities in the IEC, other SDOs and Consortia according to clause 2 in AC/22/2017 superseded by the AC/17/2018.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,25 @@
       "@type": "Source",
       "feed": "clc-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CENELEC:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "4b38ff4186683563004187a3db64b7be73170c8fa16c75d4bd39ad1eb5d31d47"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "df086dd6832b59313bc395b6b5b6523c30d4f9a5e14e6d26cd7899731763f155"
+    },
+    {
+      "@type": "Source",
+      "feed": "clc-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=305:7:::::FSP_ORG_ID:2978421",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "9d7b663bdfbff36d4d85fe366e1fba0b2abe48a629d84d429b8499d579e91f42"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/3578",
+        "abbreviation": "BSI"
+      }
     }
   ]
 }

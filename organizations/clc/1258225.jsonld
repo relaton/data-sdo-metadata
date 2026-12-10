@@ -8,6 +8,10 @@
         "@value": "Standardization of Electronic Components",
         "@language": "en"
       },
+      "description": {
+        "@value": "To manage all aspects related to standardization in the field of electronic components, including: - Decisions on all strategic and technical issues; - Management of its sub-committees and working groups; - Responding of the expressed need of User Groups; - Co-ordination with CECC Certification through the Liaison Body; - Reporting to the CENELEC Technical Board. TC CECC Membership: - Chairman, Vice-Chairman, Secretary - Two representatives nominated by each NC with fully delegated authority - The Chairmen of WG-QAP and the User Groups - The Chairmen of the SCs (this will probably have to be managed on an agreed representation basis) - Other representatives by invitation, with Observer status",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,15 @@
       "@type": "Source",
       "feed": "clc-apex-register-disbanded",
       "page": "https://standards.cencenelec.eu/ords/f?p=305:6:::::FSP_DISB,FSP_LANG_ID:YES,25",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "a72073520ff36e5a57595a7dbdf9b0bbb635a698137305162b8279430020b4fb"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "406023de87155c686d63e31007043627a682dcac4f217f88bdcf43c5a3fb11ca"
+    },
+    {
+      "@type": "Source",
+      "feed": "clc-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=305:7:::::FSP_ORG_ID:1258225",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "4ddf2c2a8232bff5de9f34cc79af7fcc7cb8c96900e10e0222cdd568198991d3"
     }
   ]
 }

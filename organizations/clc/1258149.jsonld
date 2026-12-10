@@ -8,6 +8,10 @@
         "@value": "Lead-acid batteries",
         "@language": "en"
       },
+      "description": {
+        "@value": "To prepare draft standards as described in : * BT(DE/REV)19 (Leadacid batteries - Stationary cells with positive grid plates - Cells in plastic containers - Rated capacities - Main dimensions, weights) * BT(DE/REV)20 (Lead-acid batteries - Traction batteries 48 V for industrial trucks - Dimensions, weights, electrical characteristics) * BT(DE/REV)21 (Lead-acid batteries - Traction batteries 24 V for industrial trucks - Dimensions, weights, electrical characteristics) * BT(DE/REV)22 (Lead-acid batteries - Traction batteries 80 V for industrial trucks - Dimensions, weights, electrical characteristics) Participation: DE + CH",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -44,8 +48,15 @@
       "@type": "Source",
       "feed": "clc-apex-register-disbanded",
       "page": "https://standards.cencenelec.eu/ords/f?p=305:6:::::FSP_DISB,FSP_LANG_ID:YES,25",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "a72073520ff36e5a57595a7dbdf9b0bbb635a698137305162b8279430020b4fb"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "406023de87155c686d63e31007043627a682dcac4f217f88bdcf43c5a3fb11ca"
+    },
+    {
+      "@type": "Source",
+      "feed": "clc-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=305:7:::::FSP_ORG_ID:1258149",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "92e83d732d86d25b9d1d8a729257396a2d88a3a34133194445e8703368354124"
     }
   ]
 }

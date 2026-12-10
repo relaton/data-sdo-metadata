@@ -8,6 +8,10 @@
         "@value": "Mitigation of Urban Heat Island effects with cool materials",
         "@language": "en"
       },
+      "description": {
+        "@value": "The CEN Workshop will focus on boosting the appropriation by cities of cool materials to mitigate the Urban Heat Island effects. By facilitating the use of cool material, the local actors will be able to reach their objectives in term of carbon emission while ensuring the comfort of their users.\n\nThe CEN Workshop will also improve the cross-border cooperation in European Union (and beyond). For these purposes, this CEN Workshop on cool materials will:\n\ndevelop a common terminology,\nEncourage exchange of experience and know-how\nIdentify good practices and produce methods to implement cool materials on territories and mitigate the Urban Heat Island effects.\nThe workshop will propose a first European document on cool materials to inform the European Commission, local authorities and users about the cool materials and their uses to pave the way for future standardization of cool materials and their implementation\n\nThe proposer and secretariat holder of this workshop is the French national organization for standardization, AFNOR.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,15 @@
       "@type": "Source",
       "feed": "cen-apex-register",
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "c4120afcccf1422cea9370034c9ab8a216092336b1d452228a98431351b93b05"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "fc41172573b2650d93f4f64bc35221e04097c775ab37e4f6d824791b07aab041"
+    },
+    {
+      "@type": "Source",
+      "feed": "cen-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=205:7:::::FSP_ORG_ID:2773181",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "2e0894da97d93ce923eb77f831cba2dfa494463d9d4711bf57c0860386f85d96"
     },
     {
       "@type": "Source",
@@ -55,6 +66,16 @@
       "page": "https://standards.cencenelec.eu/ords/f?p=CEN:6",
       "at": "2026-12-06T06:11:27Z",
       "sha256": "4e8ab5b96ee0a24aaa428f91015c983f99b39efa0d5c3cf44348bf6aba0b958b"
+    }
+  ],
+  "relaton:secretariats": [
+    {
+      "@type": "Secretariat",
+      "organization": {
+        "@type": "Agent",
+        "ref": "https://relaton.org/orgs/cen/2764",
+        "abbreviation": "AFNOR"
+      }
     }
   ]
 }

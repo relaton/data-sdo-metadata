@@ -8,6 +8,10 @@
         "@value": "Automatic operating analytical appliances including In-Vitro-Diagnostic Medical Devices",
         "@language": "en"
       },
+      "description": {
+        "@value": "To prepare a series of publications under IEC/EN 61010-2-08x for automatic and semi-automatic analytical equipment, and in addition - as mandated by the EU Commission - a series of Amendments or a General Amendment for laboratory equipment of series IEC/EN 61010 intended for the use in the medical field (covering the Essential Requirements of the In-Vitro-Diagnostic Medical Device Directive and of the Medical Devices Directive, reduced to the production of one collateral standard, which should list all the relevant essential requirements of the MDD applicable to the series of standards IEC 61010-2-041 through -045, but only if their intended application covers the usage in the medical field).  BTTF 88-1 shall develop the above mentioned standards in close co-operation with IEC/TC 66 / SR 66 and particular with Working Group 10, and CLC/TC 62 and other organisations such as CEN TC 140 and EDMA, as both are involved in the IVD medical field or CEN TC 102 and its Working Groups involved in the medical field.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -44,8 +48,15 @@
       "@type": "Source",
       "feed": "clc-apex-register-disbanded",
       "page": "https://standards.cencenelec.eu/ords/f?p=305:6:::::FSP_DISB,FSP_LANG_ID:YES,25",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "a72073520ff36e5a57595a7dbdf9b0bbb635a698137305162b8279430020b4fb"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "406023de87155c686d63e31007043627a682dcac4f217f88bdcf43c5a3fb11ca"
+    },
+    {
+      "@type": "Source",
+      "feed": "clc-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=305:7:::::FSP_ORG_ID:1258333",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "ee4bb4ac414bd4ecc58cc42d0270240f647d0b48ae925b087b2731fa4a647158"
     }
   ]
 }

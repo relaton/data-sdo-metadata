@@ -8,6 +8,10 @@
         "@value": "Competences of hotel general manager",
         "@language": "en"
       },
+      "description": {
+        "@value": "The CEN Workshop intends to develop a CWA (CEN Workshop Agreement) which will define the professional requirements (in terms of competences) of the general manager in the accommodation and hospitality industry, i.e. the top manager who is in charge of the overall management of a hotel, regardless of its size or facilities and who can be regarded as the \"guardian\" of service quality standards and hotel reputation. \n\nIn particular, the CWA will provide competence requirements in the following areas:\n\n1. Global vision, such as: definition of overall commercial, e-commerce and sales strategies; position of the facility on the market; position and visibility of the facility on social networks; credit management; definition of agreements and supply control system; definition of hotel management agreements with the various usable options; insurance management; public Relations with Customers, Associations and any other subject strategically relevant for the hotel, etc.\n\n2 Planning and definition of goals, such as: defining short-, medium- and long-term goals; defining a Budget draft to submit to the Ownership/Stakeholder; defining a Business Plan draft to submit to the Ownership/Stakeholder, definition of CAPEX with ROI calculation, etc.\n\n3 Organisation, such as: defining an internal code of conduct and regulations, defining the organisational chart and recruiting principles, etc.\n\n4 Human Resource Management and Leadership, such as: leading the team to achievement of goals through definition of KPIs; promoting professional development of the Staff through definition of KPIs; performance control system; internal customer satisfaction monitoring (Staff), etc.\n\n5 Management and operating control responsibilities, such as: booking, reception/desk and check-in; concierge desk and quality control; event organisation; revenue management; sales & marketing; digital and information technology; restaurant; financial administration, maintenance; housekeeping; security; customer safety and data privacy; accessibility; retail and space optimization; etc.\n6 Control, such as: compliance with tax and accounting regulations in force; compliance with work-related health and safety regulations in force; compliance with privacy and PCI/HACCP regulations in force; checking and driving economic performance; collecting data and controlling financial activities; compliance with quality standards of services provided; etc.",
+        "@language": "en"
+      },
       "type": "group"
     }
   ],
@@ -46,8 +50,15 @@
       "@type": "Source",
       "feed": "cen-apex-register-disbanded",
       "page": "https://standards.cencenelec.eu/ords/f?p=205:6:::::FSP_DISB,FSP_LANG_ID:YES,25",
-      "at": "2026-12-09T12:23:26Z",
-      "sha256": "41edd8775c5564de6534500d7125452a71c1e772a5fcba1f6e980babb900df53"
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "2bba512d31553895cbe9e55086093e4fffcff63b0e790e724feb03263674f24e"
+    },
+    {
+      "@type": "Source",
+      "feed": "cen-apex-record",
+      "page": "https://standards.cencenelec.eu/ords/f?p=205:7:::::FSP_ORG_ID:2418891",
+      "at": "2026-12-10T01:56:11Z",
+      "sha256": "2bcca903274cb8fb50a7b36660fca5dacc653a1aa8391f739f47d1d499527710"
     },
     {
       "@type": "Source",
