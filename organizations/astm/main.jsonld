@@ -4,14 +4,48 @@
   "information": [
     {
       "@type": "OrganizationalInformation",
-      "name": "ASTM International",
+      "name": {
+        "@value": "ASTM International",
+        "@language": "en"
+      },
+      "abbrevName": "ASTM",
       "type": "standards-body",
+      "logo": [
+        {
+          "@type": "Image",
+          "uri": "https://www.astm.org/images/astm_logo_stacked_rgb_PMS2758.png"
+        }
+      ],
       "contacts": [
+        {
+          "@type": "LocatingAddress",
+          "profileId": "https://www.rfc-editor.org/rfc/rfc6350#ADR",
+          "address": "100 Barr Harbor Drive, West Conshohocken, PA, 19428, USA"
+        },
+        {
+          "@type": "PhoneNumber",
+          "number": "tel:+16108329500"
+        },
+        {
+          "@type": "Email",
+          "email": "mailto:service@astm.org"
+        },
         {
           "@type": "Website",
           "uri": "https://www.astm.org"
         }
-      ]
+      ],
+      "validity": {
+        "@type": "Validity",
+        "validFrom": "1995-01-01"
+      }
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "ASTM Website",
+      "page": "https://www.astm.org"
     }
   ]
 }

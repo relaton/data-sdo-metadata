@@ -4,15 +4,48 @@
   "information": [
     {
       "@type": "OrganizationalInformation",
-      "name": "OASIS Open",
+      "name": {
+        "@value": "OASIS Open",
+        "@language": "en"
+      },
       "abbrevName": "OASIS",
       "type": "standards-body",
+      "logo": [
+        {
+          "@type": "Image",
+          "uri": "https://www.oasis-open.org/www/sites/default/files/oasis-logo-300x115.png"
+        }
+      ],
       "contacts": [
         {
+          "@type": "LocatingAddress",
+          "profileId": "https://www.rfc-editor.org/rfc/rfc6350#ADR",
+          "address": "3 Bethesda Metro Center, Suite 1100, Bethesda, MD, 20814, USA"
+        },
+        {
+          "@type": "PhoneNumber",
+          "number": "tel:+1301-351-5817"
+        },
+        {
+          "@type": "Email",
+          "email": "mailto:service@oasis-open.org"
+        },
+        {
           "@type": "Website",
-          "uri": "https://www.oasis-open.org"
+          "uri": "https://www.oasis-open.org/"
         }
-      ]
+      ],
+      "validity": {
+        "@type": "Validity",
+        "validFrom": "1995-01-01"
+      }
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "OASIS Website",
+      "page": "https://www.oasis-open.org/"
     }
   ]
 }

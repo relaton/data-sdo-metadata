@@ -3,7 +3,7 @@
   "@id": "https://relaton.org/manifest",
   "generated_by": {
     "relaton": "3.1.48",
-    "at": "2026-12-11T07:15:57Z"
+    "at": "2026-12-11T07:36:47Z"
   },
   "documents": 8146,
   "directories": [
@@ -12,6 +12,7 @@
       "documents": 35,
       "organizations": 1,
       "feeds": [
+        "3GPP Website",
         "3gpp-groups-page",
         "3gpp-officials-history"
       ],
@@ -22,6 +23,7 @@
       "documents": 209,
       "organizations": 1,
       "feeds": [
+        "ASTM Website",
         "astm-committee-listing",
         "astm-committee-page",
         "astm-committee-scope",
@@ -66,6 +68,7 @@
       "documents": 35,
       "organizations": 1,
       "feeds": [
+        "CalConnect Website",
         "calconnect-closed-tcs-page",
         "calconnect-liaisons-page",
         "calconnect-structure-page",
@@ -93,6 +96,7 @@
       "documents": 33,
       "organizations": 1,
       "feeds": [
+        "CIE Website",
         "cie-web"
       ],
       "fetched_at": "2026-12-06T07:44:53Z"
@@ -138,6 +142,7 @@
       "documents": 143,
       "organizations": 1,
       "feeds": [
+        "ETSI Website",
         "etsi-closed-tbs",
         "etsi-tb-selector",
         "etsi-technical-groups"
@@ -158,6 +163,7 @@
       "documents": 373,
       "organizations": 1,
       "feeds": [
+        "IEC Website",
         "iec-committee-list"
       ],
       "fetched_at": "2026-12-06T06:33:34Z"
@@ -167,6 +173,7 @@
       "documents": 91,
       "organizations": 1,
       "feeds": [
+        "IEEE Website",
         "ieee-802",
         "ieee-ic-groups",
         "ieee-sasb",
@@ -200,6 +207,7 @@
       "documents": 811,
       "organizations": 1,
       "feeds": [
+        "ISO Website",
         "iso-open-data"
       ],
       "fetched_at": "2026-12-09T12:23:27Z"
@@ -219,6 +227,7 @@
       "documents": 277,
       "organizations": 1,
       "feeds": [
+        "ITU Website",
         "itu-list-mgmt",
         "itu-list-sgstructure",
         "itu-t-focusgroups",
@@ -256,6 +265,7 @@
       "documents": 210,
       "organizations": 1,
       "feeds": [
+        "OASIS Website",
         "oasis-rest-committee",
         "oasis-rest-committee-status",
         "oasis-rest-project-type"

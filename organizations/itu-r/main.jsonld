@@ -4,14 +4,24 @@
   "information": [
     {
       "@type": "OrganizationalInformation",
-      "name": "ITU",
+      "name": [
+        {
+          "@value": "International Telecommunication Union - Radiocommunication Sector",
+          "@language": "en"
+        },
+        {
+          "@value": "Union internationale des télécommunications - Secteur des radiocommunications",
+          "@language": "fr"
+        }
+      ],
       "type": "standards-body",
       "contacts": [
         {
           "@type": "Website",
           "uri": "https://www.itu.int"
         }
-      ]
+      ],
+      "abbrevName": "ITU-R"
     }
   ]
 }
