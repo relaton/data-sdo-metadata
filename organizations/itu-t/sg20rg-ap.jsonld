@@ -63,15 +63,15 @@
       "@type": "Source",
       "feed": "itu-list-sgstructure",
       "page": "https://www.itu.int/net4/ITU-T/lists/sgstructure.aspx?Group=20&Period=18",
-      "at": "2026-12-07T03:02:34Z",
-      "sha256": "9bfd5db43d4434eac1fba40207f7e639f846070e91ef0cc628fbbaa06d5b6478"
+      "at": "2026-12-11T05:39:46Z",
+      "sha256": "bb65b507a6326240ed1312a99585b04ceee1aa6b8dfb26bf53bc876e00faf448"
     },
     {
       "@type": "Source",
       "feed": "itu-list-sgstructure",
       "page": "https://www.itu.int/net4/ITU-T/lists/sgstructure.aspx?Group=20&Period=17",
-      "at": "2026-12-07T03:02:34Z",
-      "sha256": "2cf515dc7712ee01e2815a992757f2102fbeae538d5dfc5bc11f3ce27be750ae"
+      "at": "2026-12-11T05:39:46Z",
+      "sha256": "271bb3416cbd47cb87d9e810bf288fc9b9c06ab29ecff77f8c4ba87d51747b30"
     }
   ]
 }

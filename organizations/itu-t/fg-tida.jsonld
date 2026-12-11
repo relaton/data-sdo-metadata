@@ -85,22 +85,22 @@
       "@type": "Source",
       "feed": "itu-list-sgstructure",
       "page": "https://www.itu.int/net4/ITU-T/lists/sgstructure.aspx?Group=17&Period=18",
-      "at": "2026-12-07T03:02:34Z",
-      "sha256": "6c35b1799ae72d4eea607c3d6a2d460451a2c5b3aafca779874b47d5a85ecbf5"
-    },
-    {
-      "@type": "Source",
-      "feed": "itu-list-sgstructure",
-      "page": "https://www.itu.int/net4/ITU-T/lists/sgstructure.aspx?Group=17&Period=17",
-      "at": "2026-12-07T03:02:34Z",
-      "sha256": "7a9e5dd4544a4ab9ffa055bae6941e9ca0f0608ce65112842dd4f8ccc34fbe71"
+      "at": "2026-12-11T05:39:46Z",
+      "sha256": "5a23a6d3ae0d3dee0ca2e85115bdc226a52bb26d295ef5ac7dd32a25fc5eb3a9"
     },
     {
       "@type": "Source",
       "feed": "itu-t-focusgroups",
       "page": "https://www.itu.int/en/ITU-T/focusgroups/Pages/default.aspx",
-      "at": "2026-12-07T03:02:34Z",
-      "sha256": "09b77ad88efe4bf98e750a520ecfd4719200ddcbbe14e28f5c7d72338d5c53a6"
+      "at": "2026-12-11T05:39:46Z",
+      "sha256": "66a606ab227bbabc492f9d3655fb6d78a3bcdcbd29fefb9bd5f48dc06d7bf973"
+    },
+    {
+      "@type": "Source",
+      "feed": "itu-list-sgstructure",
+      "page": "https://www.itu.int/net4/ITU-T/lists/sgstructure.aspx?Group=17&Period=17",
+      "at": "2026-12-11T05:39:46Z",
+      "sha256": "5131ffa8c60d186f090800cd567d3374ebb2531e4649a89fe3b41f71d8d085f5"
     }
   ]
 }

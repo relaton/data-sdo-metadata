@@ -54,8 +54,8 @@
       "@type": "Source",
       "feed": "itu-list-sgstructure",
       "page": "https://www.itu.int/net4/ITU-T/lists/sgstructure.aspx?Group=11&Period=17",
-      "at": "2026-12-07T03:02:34Z",
-      "sha256": "341fd97cdd8b2b0f08719341592ce8d600bd1a25504cb90f8fe9a78f4b643fdb"
+      "at": "2026-12-11T05:39:46Z",
+      "sha256": "4b7d0740a97717f0d51c4825d61e9262c79b4e2f0ff7ee583f218ba758e00f3c"
     }
   ]
 }
