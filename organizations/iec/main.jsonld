@@ -4,14 +4,54 @@
   "information": [
     {
       "@type": "OrganizationalInformation",
-      "name": "IEC",
+      "name": [
+        {
+          "@value": "International Electrotechnical Commission",
+          "@language": "en"
+        },
+        {
+          "@value": "Commission électrotechnique internationale",
+          "@language": "fr"
+        }
+      ],
+      "abbrevName": "IEC",
       "type": "standards-body",
+      "logo": [
+        {
+          "@type": "Image",
+          "uri": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/IEC_logo.svg/1024px-IEC_logo.svg.png"
+        }
+      ],
       "contacts": [
+        {
+          "@type": "LocatingAddress",
+          "profileId": "https://www.rfc-editor.org/rfc/rfc6350#ADR",
+          "address": "Rue de Varembé 3, Geneva, 1211, Switzerland"
+        },
+        {
+          "@type": "PhoneNumber",
+          "number": "tel:+41229190211"
+        },
+        {
+          "@type": "Email",
+          "email": "mailto:info@iec.ch"
+        },
         {
           "@type": "Website",
           "uri": "https://www.iec.ch"
         }
-      ]
+      ],
+      "validity": {
+        "@type": "Validity",
+        "validFrom": "2010-01-01"
+      }
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "IEC Website",
+      "page": "https://www.iec.ch"
     }
   ]
 }

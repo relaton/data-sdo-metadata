@@ -4,14 +4,48 @@
   "information": [
     {
       "@type": "OrganizationalInformation",
-      "name": "3GPP",
+      "name": {
+        "@value": "3rd Generation Partnership Project",
+        "@language": "en"
+      },
+      "abbrevName": "3GPP",
       "type": "standards-body",
+      "logo": [
+        {
+          "@type": "Image",
+          "uri": "https://www.3gpp.org/img/3gpp-logo.jpg"
+        }
+      ],
       "contacts": [
+        {
+          "@type": "LocatingAddress",
+          "profileId": "https://www.rfc-editor.org/rfc/rfc6350#ADR",
+          "address": "ETSI, 650 Route des Lucioles, Sophia Antipolis, 06921, France"
+        },
+        {
+          "@type": "PhoneNumber",
+          "number": "tel:+33492944200"
+        },
+        {
+          "@type": "Email",
+          "email": "mailto:info@3gpp.org"
+        },
         {
           "@type": "Website",
           "uri": "https://www.3gpp.org"
         }
-      ]
+      ],
+      "validity": {
+        "@type": "Validity",
+        "validFrom": "1998-12-01"
+      }
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "3GPP Website",
+      "page": "https://www.3gpp.org"
     }
   ]
 }

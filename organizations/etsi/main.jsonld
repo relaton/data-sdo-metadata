@@ -4,15 +4,54 @@
   "information": [
     {
       "@type": "OrganizationalInformation",
-      "name": "ETSI",
+      "name": [
+        {
+          "@value": "European Telecommunications Standards Institute",
+          "@language": "en"
+        },
+        {
+          "@value": "Institut européen des normes de télécommunication",
+          "@language": "fr"
+        }
+      ],
       "abbrevName": "ETSI",
       "type": "standards-body",
+      "logo": [
+        {
+          "@type": "Image",
+          "uri": "https://www.etsi.org/images/logos/etsi_header_logo.svg"
+        }
+      ],
       "contacts": [
         {
+          "@type": "LocatingAddress",
+          "profileId": "https://www.rfc-editor.org/rfc/rfc6350#ADR",
+          "address": "650 Route des Lucioles, Sophia Antipolis, 06921, France"
+        },
+        {
+          "@type": "PhoneNumber",
+          "number": "tel:+33492944200"
+        },
+        {
+          "@type": "Email",
+          "email": "mailto:info@etsi.org"
+        },
+        {
           "@type": "Website",
-          "uri": "https://relaton.org/orgs/etsi"
+          "uri": "https://www.etsi.org"
         }
-      ]
+      ],
+      "validity": {
+        "@type": "Validity",
+        "validFrom": "2005-01-01"
+      }
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "ETSI Website",
+      "page": "https://www.etsi.org"
     }
   ]
 }

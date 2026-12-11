@@ -4,14 +4,24 @@
   "information": [
     {
       "@type": "OrganizationalInformation",
-      "name": "OIML",
+      "name": [
+        {
+          "@value": "International Organization of Legal Metrology",
+          "@language": "en"
+        },
+        {
+          "@value": "Organisation Internationale de Métrologie Légale",
+          "@language": "fr"
+        }
+      ],
       "type": "standards-body",
       "contacts": [
         {
           "@type": "Website",
           "uri": "https://www.oiml.org"
         }
-      ]
+      ],
+      "abbrevName": "OIML"
     }
   ]
 }

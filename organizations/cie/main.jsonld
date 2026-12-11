@@ -4,15 +4,48 @@
   "information": [
     {
       "@type": "OrganizationalInformation",
-      "name": "CIE",
+      "name": {
+        "@value": "International Commission on Illumination",
+        "@language": "en"
+      },
       "abbrevName": "CIE",
       "type": "standards-body",
+      "logo": [
+        {
+          "@type": "Image",
+          "uri": "https://cie.co.at/sites/default/files/logo.png"
+        }
+      ],
       "contacts": [
         {
+          "@type": "LocatingAddress",
+          "profileId": "https://www.rfc-editor.org/rfc/rfc6350#ADR",
+          "address": "Rennweg 44, Vienna, 1030, Austria"
+        },
+        {
+          "@type": "PhoneNumber",
+          "number": "tel:+4317143187"
+        },
+        {
+          "@type": "Email",
+          "email": "mailto:ciecb@cie.co.at"
+        },
+        {
           "@type": "Website",
-          "uri": "https://www.cie.co.at"
+          "uri": "https://cie.co.at/"
         }
-      ]
+      ],
+      "validity": {
+        "@type": "Validity",
+        "validFrom": "1913-01-01"
+      }
+    }
+  ],
+  "relaton:sources": [
+    {
+      "@type": "Source",
+      "feed": "CIE Website",
+      "page": "https://cie.co.at/"
     }
   ]
 }
