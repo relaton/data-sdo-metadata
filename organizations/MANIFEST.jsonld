@@ -3,7 +3,7 @@
   "@id": "https://relaton.org/manifest",
   "generated_by": {
     "relaton": "3.1.48",
-    "at": "2026-12-10T03:13:20Z"
+    "at": "2026-12-11T07:15:57Z"
   },
   "documents": 8146,
   "directories": [
@@ -225,7 +225,7 @@
         "itu-t-focusgroups-concluded",
         "itu-t-studygroups"
       ],
-      "fetched_at": "2026-12-07T03:02:34Z"
+      "fetched_at": "2026-12-11T05:39:46Z"
     },
     {
       "dir": "jisc",

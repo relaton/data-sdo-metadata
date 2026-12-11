@@ -68,29 +68,29 @@
       "@type": "Source",
       "feed": "itu-t-studygroups",
       "page": "https://www.itu.int/en/ITU-T/studygroups/Pages/default.aspx",
-      "at": "2026-12-07T03:02:34Z",
-      "sha256": "421b86bf05766f5cdede1eb0246bbd02ecf8c22b001700266ddf7e240ec64318"
+      "at": "2026-12-11T05:39:46Z",
+      "sha256": "3c396b63994d484fa47c6cfe276f77aab9a3f6a70f59ab3329044e5f30c32c21"
     },
     {
       "@type": "Source",
       "feed": "itu-list-mgmt",
       "page": "https://www.itu.int/net4/ITU-T/lists/mgmt.aspx?Group=17&Period=18",
-      "at": "2026-12-07T03:02:34Z",
-      "sha256": "e13aa88015d48d8334047cabfa83becaf0f93081c5edc4b1f58b39513364c5c0"
+      "at": "2026-12-11T05:39:46Z",
+      "sha256": "953f2b95a6728dbe1b8dbd961727014e0bc23bb11f69320b5fe68c2af9c44e7c"
     },
     {
       "@type": "Source",
       "feed": "itu-list-mgmt",
       "page": "https://www.itu.int/net4/ITU-T/lists/mgmt.aspx?Group=17&Period=17",
-      "at": "2026-12-07T03:02:34Z",
-      "sha256": "daddff5463d8b394cec4acfd125e8fd2eda06a9508c908c42e4a08de66e7f411"
+      "at": "2026-12-11T05:39:46Z",
+      "sha256": "f68e7c5d7f0d79f9d1e88136dc0f8b26f2ab2c0a7c056e087a16afb9317fec11"
     },
     {
       "@type": "Source",
       "feed": "itu-t-studygroups",
       "page": "https://www.itu.int/en/ITU-T/studygroups/2022-2024/Pages/default.aspx",
-      "at": "2026-12-07T03:02:34Z",
-      "sha256": "3f082efac8f177069de5bc56d8bd9494442bb996b8da64270555cda4ed7a40d6"
+      "at": "2026-12-11T05:39:46Z",
+      "sha256": "257ede6397abd0a63fa0c5285d6741459c7cdf357ac705e41640227ab6888046"
     }
   ]
 }
